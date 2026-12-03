@@ -5,7 +5,7 @@ flagged parts**, scores every segment with **explainable rules**, recommends **U
 re-edits, issues a **digital certificate PDF** and powers a **Kids-Safe streaming player** that mutes, blurs or skips
 flagged segments live without re-encoding the movie.
 
-**Live app:** _LIVE_APP_URL_  ·  **Domain:** Media & Entertainment / OTT / Content moderation
+**Live app:** https://ai-censor-kids-safe.streamlit.app/  ·  **Domain:** Media & Entertainment / OTT / Content moderation
 
 ![architecture](reports/figures/architecture.png)
 
