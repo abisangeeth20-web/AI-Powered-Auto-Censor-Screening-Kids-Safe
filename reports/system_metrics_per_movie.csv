@@ -1,0 +1,8 @@
+movie,expected,predicted,duration,processing_sec,sec_per_hour,flags_before,flags_after,match,fp_before,fp_after,fp_rate_before,fp_rate_after,abuse_words_truth,abuse_words_flagged_within_1s,word_timestamp_recall_1s,mean_word_start_error_s,violent_events_truth,violent_events_flagged,violence_start_error_s,reanalysed_fraction,removed_segments
+reel_U,U,U,45.0,81.09,6487.2,7,0,True,7.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,
+reel_UA,UA,UA,55.0,39.24,2568.4,15,7,True,9.0,1.0,0.6,0.143,11.0,10.0,0.909,0.318,1.0,1.0,0.0,,
+reel_A,A,A,78.0,55.29,2551.8,29,14,True,11.0,2.0,0.379,0.143,18.0,12.0,0.667,0.355,1.0,1.0,0.0,,
+big_buck_bunny_3min,U,U,180.0,106.39,2127.8,29,0,True,,,,,,,,,,,,,
+sintel_trailer,UA,UA,52.208,34.65,2389.3,5,2,True,,,,,,,,,,,,,
+tears_of_steel,UA,Cuts required,734.167,404.65,1984.2,128,76,False,,,,,,,,,,,,,
+reel_A_reedit,UA,UA,58.0,20.78,1289.8,13,4,True,9.0,0.0,0.692,0.0,6.0,6.0,1.0,0.407,0.0,0.0,,0.448,15.0

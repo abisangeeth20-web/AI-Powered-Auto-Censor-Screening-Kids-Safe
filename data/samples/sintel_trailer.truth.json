@@ -1,0 +1,9 @@
+{
+  "name": "sintel_trailer",
+  "file": "sintel_trailer.mp4",
+  "expected_certificate": "UA",
+  "note": "Fantasy sword fight, dragon attack, blood",
+  "audio_events": [],
+  "visual_events": [],
+  "human_rating_only": true
+}

@@ -1,0 +1,366 @@
+{
+  "name": "reel_U",
+  "file": "reel_U.mp4",
+  "duration": 45.0,
+  "expected_certificate": "U",
+  "note": "Clean dialogue (EN/TA/HI) over cartoon footage",
+  "audio_events": [
+    {
+      "key": "clean_en1",
+      "text": "Welcome back everyone, the train to Chennai leaves at seven tonight.",
+      "label": "clean",
+      "lang": "en",
+      "start": 3,
+      "end": 8.23,
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 3.1,
+          "end": 3.65,
+          "severity": null
+        },
+        {
+          "word": "back",
+          "start": 3.66,
+          "end": 3.99,
+          "severity": null
+        },
+        {
+          "word": "everyone",
+          "start": 4.0,
+          "end": 4.67,
+          "severity": null
+        },
+        {
+          "word": "the",
+          "start": 4.8,
+          "end": 4.92,
+          "severity": null
+        },
+        {
+          "word": "train",
+          "start": 4.94,
+          "end": 5.31,
+          "severity": null
+        },
+        {
+          "word": "to",
+          "start": 5.33,
+          "end": 5.42,
+          "severity": null
+        },
+        {
+          "word": "Chennai",
+          "start": 5.44,
+          "end": 5.83,
+          "severity": null
+        },
+        {
+          "word": "leaves",
+          "start": 5.84,
+          "end": 6.2,
+          "severity": null
+        },
+        {
+          "word": "at",
+          "start": 6.21,
+          "end": 6.38,
+          "severity": null
+        },
+        {
+          "word": "seven",
+          "start": 6.39,
+          "end": 6.78,
+          "severity": null
+        },
+        {
+          "word": "tonight",
+          "start": 6.79,
+          "end": 7.36,
+          "severity": null
+        }
+      ]
+    },
+    {
+      "key": "clean_ta",
+      "text": "இன்னைக்கு வானிலை ரொம்ப நல்லா இருக்கு, எல்லாரும் வெளியே போகலாம்.",
+      "label": "clean",
+      "lang": "ta",
+      "start": 11,
+      "end": 15.54,
+      "words": [
+        {
+          "word": "இன்னைக்கு",
+          "start": 11.1,
+          "end": 11.59,
+          "severity": null
+        },
+        {
+          "word": "வானிலை",
+          "start": 11.6,
+          "end": 12.14,
+          "severity": null
+        },
+        {
+          "word": "ரொம்ப",
+          "start": 12.15,
+          "end": 12.51,
+          "severity": null
+        },
+        {
+          "word": "நல்லா",
+          "start": 12.53,
+          "end": 12.86,
+          "severity": null
+        },
+        {
+          "word": "இருக்கு",
+          "start": 12.88,
+          "end": 13.44,
+          "severity": null
+        },
+        {
+          "word": "எல்லாரும்",
+          "start": 13.69,
+          "end": 14.28,
+          "severity": null
+        },
+        {
+          "word": "வெளியே",
+          "start": 14.29,
+          "end": 14.7,
+          "severity": null
+        },
+        {
+          "word": "போகலாம்",
+          "start": 14.71,
+          "end": 15.38,
+          "severity": null
+        }
+      ]
+    },
+    {
+      "key": "clean_en2",
+      "text": "Please keep your tickets ready and enjoy the journey with your family.",
+      "label": "clean",
+      "lang": "en",
+      "start": 20,
+      "end": 25.33,
+      "words": [
+        {
+          "word": "Please",
+          "start": 20.1,
+          "end": 20.41,
+          "severity": null
+        },
+        {
+          "word": "keep",
+          "start": 20.41,
+          "end": 20.71,
+          "severity": null
+        },
+        {
+          "word": "your",
+          "start": 20.71,
+          "end": 21.01,
+          "severity": null
+        },
+        {
+          "word": "tickets",
+          "start": 21.01,
+          "end": 21.46,
+          "severity": null
+        },
+        {
+          "word": "ready",
+          "start": 21.46,
+          "end": 21.89,
+          "severity": null
+        },
+        {
+          "word": "and",
+          "start": 21.99,
+          "end": 22.24,
+          "severity": null
+        },
+        {
+          "word": "enjoy",
+          "start": 22.27,
+          "end": 22.73,
+          "severity": null
+        },
+        {
+          "word": "the",
+          "start": 22.73,
+          "end": 22.88,
+          "severity": null
+        },
+        {
+          "word": "journey",
+          "start": 22.88,
+          "end": 23.4,
+          "severity": null
+        },
+        {
+          "word": "with",
+          "start": 23.4,
+          "end": 23.66,
+          "severity": null
+        },
+        {
+          "word": "your",
+          "start": 23.66,
+          "end": 23.94,
+          "severity": null
+        },
+        {
+          "word": "family",
+          "start": 23.94,
+          "end": 24.44,
+          "severity": null
+        }
+      ]
+    },
+    {
+      "key": "clean_hi",
+      "text": "आज मौसम बहुत अच्छा है, चलो बाहर घूमने चलते हैं।",
+      "label": "clean",
+      "lang": "hi",
+      "start": 29,
+      "end": 34.4,
+      "words": [
+        {
+          "word": "आज",
+          "start": 29.1,
+          "end": 29.35,
+          "severity": null
+        },
+        {
+          "word": "मौसम",
+          "start": 29.38,
+          "end": 29.86,
+          "severity": null
+        },
+        {
+          "word": "बहुत",
+          "start": 29.86,
+          "end": 30.21,
+          "severity": null
+        },
+        {
+          "word": "अच्छा",
+          "start": 30.24,
+          "end": 30.65,
+          "severity": null
+        },
+        {
+          "word": "है",
+          "start": 30.65,
+          "end": 30.91,
+          "severity": null
+        },
+        {
+          "word": "चलो",
+          "start": 31.19,
+          "end": 31.48,
+          "severity": null
+        },
+        {
+          "word": "बाहर",
+          "start": 31.48,
+          "end": 31.85,
+          "severity": null
+        },
+        {
+          "word": "घूमने",
+          "start": 31.85,
+          "end": 32.29,
+          "severity": null
+        },
+        {
+          "word": "चलते",
+          "start": 32.3,
+          "end": 32.7,
+          "severity": null
+        },
+        {
+          "word": "हैं",
+          "start": 32.73,
+          "end": 33.48,
+          "severity": null
+        }
+      ]
+    },
+    {
+      "key": "clean_en3",
+      "text": "The rabbit found a beautiful butterfly near the old tree.",
+      "label": "clean",
+      "lang": "en",
+      "start": 37,
+      "end": 41.49,
+      "words": [
+        {
+          "word": "The",
+          "start": 37.1,
+          "end": 37.3,
+          "severity": null
+        },
+        {
+          "word": "rabbit",
+          "start": 37.31,
+          "end": 37.73,
+          "severity": null
+        },
+        {
+          "word": "found",
+          "start": 37.74,
+          "end": 38.12,
+          "severity": null
+        },
+        {
+          "word": "a",
+          "start": 38.14,
+          "end": 38.2,
+          "severity": null
+        },
+        {
+          "word": "beautiful",
+          "start": 38.21,
+          "end": 38.79,
+          "severity": null
+        },
+        {
+          "word": "butterfly",
+          "start": 38.8,
+          "end": 39.44,
+          "severity": null
+        },
+        {
+          "word": "near",
+          "start": 39.45,
+          "end": 39.71,
+          "severity": null
+        },
+        {
+          "word": "the",
+          "start": 39.73,
+          "end": 39.85,
+          "severity": null
+        },
+        {
+          "word": "old",
+          "start": 39.86,
+          "end": 40.17,
+          "severity": null
+        },
+        {
+          "word": "tree",
+          "start": 40.19,
+          "end": 40.59,
+          "severity": null
+        }
+      ]
+    }
+  ],
+  "visual_events": []
+}

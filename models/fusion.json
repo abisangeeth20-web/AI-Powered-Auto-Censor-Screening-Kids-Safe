@@ -1,0 +1,10 @@
+{
+  "violence": {
+    "w": 0.6,
+    "threshold": 0.65
+  },
+  "smoking_drugs": {
+    "w": 0.8,
+    "threshold": 0.43
+  }
+}

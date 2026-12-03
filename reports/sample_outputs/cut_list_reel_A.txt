@@ -1,0 +1,8 @@
+CUT LIST - Reel A (v1)
+Recommendation: A
+
+SEG-0002	00:00:09.4 - 00:00:10.0	strong_abuse	severity 8.1	action: cut / mute
+SEG-0018	00:00:45.5 - 00:00:46.0	strong_abuse	severity 8.1	action: cut / mute
+SEG-0019	00:00:46.9 - 00:00:47.6	strong_abuse	severity 8.2	action: cut / mute
+SEG-0024	00:00:57.0 - 00:00:58.2	strong_abuse	severity 8.2	action: cut / mute
+SEG-0025	00:00:58.3 - 00:00:59.6	strong_abuse	severity 8.2	action: cut / mute

@@ -1,0 +1,126 @@
+{
+  "violence": {
+    "w": 0.6,
+    "threshold": 0.65,
+    "test_lstm_only": {
+      "accuracy": 0.9589,
+      "precision": 0.9313,
+      "recall": 0.9933,
+      "f1": 0.9613,
+      "n": 292,
+      "roc_auc": 0.9959,
+      "confusion_matrix": [
+        [
+          131,
+          11
+        ],
+        [
+          1,
+          149
+        ]
+      ]
+    },
+    "test_clip_only": {
+      "accuracy": 0.9075,
+      "precision": 0.9073,
+      "recall": 0.9133,
+      "f1": 0.9103,
+      "n": 292,
+      "roc_auc": 0.9772,
+      "confusion_matrix": [
+        [
+          128,
+          14
+        ],
+        [
+          13,
+          137
+        ]
+      ]
+    },
+    "test_fused": {
+      "accuracy": 0.9589,
+      "precision": 0.9313,
+      "recall": 0.9933,
+      "f1": 0.9613,
+      "n": 292,
+      "roc_auc": 0.996,
+      "confusion_matrix": [
+        [
+          131,
+          11
+        ],
+        [
+          1,
+          149
+        ]
+      ]
+    }
+  },
+  "smoking": {
+    "w": 0.8,
+    "threshold": 0.43,
+    "threshold_rule": "lowest threshold with validation precision >= 0.95",
+    "test_detector_only": {
+      "accuracy": 0.8144,
+      "precision": 0.8564,
+      "recall": 0.8564,
+      "f1": 0.8564,
+      "n": 291,
+      "roc_auc": 0.8741,
+      "confusion_matrix": [
+        [
+          76,
+          27
+        ],
+        [
+          27,
+          161
+        ]
+      ]
+    },
+    "test_clip_only": {
+      "accuracy": 0.8454,
+      "precision": 0.8357,
+      "recall": 0.9468,
+      "f1": 0.8878,
+      "n": 291,
+      "roc_auc": 0.9271,
+      "confusion_matrix": [
+        [
+          68,
+          35
+        ],
+        [
+          10,
+          178
+        ]
+      ]
+    },
+    "test_fused": {
+      "accuracy": 0.8351,
+      "precision": 0.9605,
+      "recall": 0.7766,
+      "f1": 0.8588,
+      "n": 291,
+      "roc_auc": 0.9296,
+      "confusion_matrix": [
+        [
+          97,
+          6
+        ],
+        [
+          42,
+          146
+        ]
+      ]
+    }
+  },
+  "cartoon_false_alarm": {
+    "seconds": 180,
+    "violence_flagged_before": 0.6277777777777778,
+    "violence_flagged_after": 0.0,
+    "smoking_flagged_before": 0.7555555555555555,
+    "smoking_flagged_after": 0.05
+  }
+}

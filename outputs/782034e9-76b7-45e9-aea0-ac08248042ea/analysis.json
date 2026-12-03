@@ -1,0 +1,4018 @@
+{
+  "movie": {
+    "id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+    "title": "Reel A",
+    "version": 1,
+    "parent_id": null,
+    "duration": 78.0,
+    "sha256": "d42cccf2aae8e436d0ba5f753188fe1782a4ee6de4f53582986a77a9b9dc83b1",
+    "file_name": "reel_A.mp4",
+    "language": "en",
+    "s3_key": "raw/782034e9-76b7-45e9-aea0-ac08248042ea/reel_A.mp4"
+  },
+  "video_path": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\data\\samples\\reel_A.mp4",
+  "work_dir": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\outputs\\782034e9-76b7-45e9-aea0-ac08248042ea",
+  "lite": false,
+  "use_llm": true,
+  "info": {
+    "path": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\data\\samples\\reel_A.mp4",
+    "duration": 78.0,
+    "fps": 25.0,
+    "width": 640,
+    "height": 360,
+    "frames": 1950,
+    "has_audio": true,
+    "sha256": "d42cccf2aae8e436d0ba5f753188fe1782a4ee6de4f53582986a77a9b9dc83b1"
+  },
+  "wav_path": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\outputs\\782034e9-76b7-45e9-aea0-ac08248042ea\\audio.wav",
+  "scenes": [
+    [
+      0.0,
+      5.76
+    ],
+    [
+      5.76,
+      10.4
+    ],
+    [
+      10.4,
+      11.8
+    ],
+    [
+      11.8,
+      12.76
+    ],
+    [
+      12.76,
+      15.56
+    ],
+    [
+      15.56,
+      17.28
+    ],
+    [
+      17.28,
+      18.0
+    ],
+    [
+      18.0,
+      19.0
+    ],
+    [
+      19.0,
+      20.0
+    ],
+    [
+      20.0,
+      21.0
+    ],
+    [
+      21.0,
+      22.0
+    ],
+    [
+      22.0,
+      23.0
+    ],
+    [
+      23.0,
+      24.0
+    ],
+    [
+      24.0,
+      25.0
+    ],
+    [
+      25.0,
+      26.0
+    ],
+    [
+      26.0,
+      27.0
+    ],
+    [
+      27.0,
+      28.0
+    ],
+    [
+      28.0,
+      29.0
+    ],
+    [
+      29.0,
+      30.0
+    ],
+    [
+      30.0,
+      31.0
+    ],
+    [
+      31.0,
+      32.0
+    ],
+    [
+      32.0,
+      33.0
+    ],
+    [
+      33.0,
+      38.0
+    ],
+    [
+      38.0,
+      43.88
+    ],
+    [
+      43.88,
+      45.44
+    ],
+    [
+      45.44,
+      48.08
+    ],
+    [
+      48.08,
+      53.32
+    ],
+    [
+      53.32,
+      56.56
+    ],
+    [
+      56.56,
+      59.28
+    ],
+    [
+      59.28,
+      61.68
+    ],
+    [
+      61.68,
+      62.68
+    ],
+    [
+      62.68,
+      63.84
+    ],
+    [
+      63.84,
+      66.64
+    ],
+    [
+      66.64,
+      70.8
+    ],
+    [
+      70.8,
+      72.48
+    ],
+    [
+      72.48,
+      73.96
+    ],
+    [
+      73.96,
+      75.32
+    ],
+    [
+      75.32,
+      77.96
+    ],
+    [
+      77.96,
+      78.0
+    ]
+  ],
+  "timings": {
+    "preprocess": 3.36,
+    "collect_flags": 4.16,
+    "context_verifier": 5.87,
+    "scoring": 0.0,
+    "certification_agent": 1.7,
+    "audio_agent": 14.15,
+    "vision_agent": 39.1,
+    "total": 55.29
+  },
+  "audio": {
+    "language": "en",
+    "language_prob": 0.567,
+    "segments": [
+      {
+        "start": 0.88,
+        "end": 5.34,
+        "text": "Welcome back everyone, the train to Chennai leaves at 7 to 9.",
+        "words": [
+          {
+            "word": "Welcome",
+            "start": 0.88,
+            "end": 1.58,
+            "prob": 0.538
+          },
+          {
+            "word": "back",
+            "start": 1.58,
+            "end": 1.88,
+            "prob": 0.934
+          },
+          {
+            "word": "everyone,",
+            "start": 1.88,
+            "end": 2.54,
+            "prob": 0.837
+          },
+          {
+            "word": "the",
+            "start": 2.92,
+            "end": 3.0,
+            "prob": 0.847
+          },
+          {
+            "word": "train",
+            "start": 3.0,
+            "end": 3.28,
+            "prob": 0.975
+          },
+          {
+            "word": "to",
+            "start": 3.28,
+            "end": 3.5,
+            "prob": 0.989
+          },
+          {
+            "word": "Chennai",
+            "start": 3.5,
+            "end": 3.88,
+            "prob": 0.701
+          },
+          {
+            "word": "leaves",
+            "start": 3.88,
+            "end": 4.1,
+            "prob": 0.956
+          },
+          {
+            "word": "at",
+            "start": 4.1,
+            "end": 4.4,
+            "prob": 0.985
+          },
+          {
+            "word": "7",
+            "start": 4.4,
+            "end": 4.72,
+            "prob": 0.801
+          },
+          {
+            "word": "to",
+            "start": 4.72,
+            "end": 4.96,
+            "prob": 0.204
+          },
+          {
+            "word": "9.",
+            "start": 4.96,
+            "end": 5.34,
+            "prob": 0.693
+          }
+        ]
+      },
+      {
+        "start": 7.7,
+        "end": 10.36,
+        "text": "Get out of here, you fucking bastard.",
+        "words": [
+          {
+            "word": "Get",
+            "start": 7.7,
+            "end": 8.3,
+            "prob": 0.37
+          },
+          {
+            "word": "out",
+            "start": 8.3,
+            "end": 8.62,
+            "prob": 0.984
+          },
+          {
+            "word": "of",
+            "start": 8.62,
+            "end": 8.82,
+            "prob": 0.996
+          },
+          {
+            "word": "here,",
+            "start": 8.82,
+            "end": 9.1,
+            "prob": 0.998
+          },
+          {
+            "word": "you",
+            "start": 9.46,
+            "end": 9.56,
+            "prob": 0.968
+          },
+          {
+            "word": "fucking",
+            "start": 9.56,
+            "end": 9.88,
+            "prob": 0.8
+          },
+          {
+            "word": "bastard.",
+            "start": 9.88,
+            "end": 10.36,
+            "prob": 0.982
+          }
+        ]
+      },
+      {
+        "start": 12.9,
+        "end": 16.24,
+        "text": "Ota, Thevidya Paya, Omala, get lost.",
+        "words": [
+          {
+            "word": "Ota,",
+            "start": 12.9,
+            "end": 13.5,
+            "prob": 0.255
+          },
+          {
+            "word": "Thevidya",
+            "start": 13.8,
+            "end": 14.28,
+            "prob": 0.463
+          },
+          {
+            "word": "Paya,",
+            "start": 14.28,
+            "end": 14.54,
+            "prob": 0.683
+          },
+          {
+            "word": "Omala,",
+            "start": 15.02,
+            "end": 15.32,
+            "prob": 0.857
+          },
+          {
+            "word": "get",
+            "start": 15.68,
+            "end": 15.76,
+            "prob": 0.689
+          },
+          {
+            "word": "lost.",
+            "start": 15.76,
+            "end": 16.24,
+            "prob": 0.997
+          }
+        ]
+      },
+      {
+        "start": 39.04,
+        "end": 42.24,
+        "text": "Stop acting like an idiot, use stupid jerk.",
+        "words": [
+          {
+            "word": "Stop",
+            "start": 39.04,
+            "end": 39.42,
+            "prob": 0.981
+          },
+          {
+            "word": "acting",
+            "start": 39.42,
+            "end": 39.9,
+            "prob": 0.996
+          },
+          {
+            "word": "like",
+            "start": 39.9,
+            "end": 40.2,
+            "prob": 0.995
+          },
+          {
+            "word": "an",
+            "start": 40.2,
+            "end": 40.6,
+            "prob": 0.955
+          },
+          {
+            "word": "idiot,",
+            "start": 40.6,
+            "end": 40.96,
+            "prob": 0.998
+          },
+          {
+            "word": "use",
+            "start": 41.38,
+            "end": 41.5,
+            "prob": 0.623
+          },
+          {
+            "word": "stupid",
+            "start": 41.5,
+            "end": 41.84,
+            "prob": 0.922
+          },
+          {
+            "word": "jerk.",
+            "start": 41.84,
+            "end": 42.24,
+            "prob": 0.867
+          }
+        ]
+      },
+      {
+        "start": 45.21,
+        "end": 47.43,
+        "text": "Shut the fuck up, you piece of shit.",
+        "words": [
+          {
+            "word": "Shut",
+            "start": 45.21,
+            "end": 45.47,
+            "prob": 0.738
+          },
+          {
+            "word": "the",
+            "start": 45.47,
+            "end": 45.69,
+            "prob": 0.994
+          },
+          {
+            "word": "fuck",
+            "start": 45.69,
+            "end": 45.89,
+            "prob": 0.941
+          },
+          {
+            "word": "up,",
+            "start": 45.89,
+            "end": 46.19,
+            "prob": 0.994
+          },
+          {
+            "word": "you",
+            "start": 46.47,
+            "end": 46.57,
+            "prob": 0.967
+          },
+          {
+            "word": "piece",
+            "start": 46.57,
+            "end": 46.83,
+            "prob": 0.973
+          },
+          {
+            "word": "of",
+            "start": 46.83,
+            "end": 47.05,
+            "prob": 0.989
+          },
+          {
+            "word": "shit.",
+            "start": 47.05,
+            "end": 47.43,
+            "prob": 0.96
+          }
+        ]
+      },
+      {
+        "start": 51.24,
+        "end": 53.66,
+        "text": "Chukkar, Mother Jodh, Ben Jodh, Salah.",
+        "words": [
+          {
+            "word": "Chukkar,",
+            "start": 51.24,
+            "end": 51.68,
+            "prob": 0.623
+          },
+          {
+            "word": "Mother",
+            "start": 51.76,
+            "end": 51.92,
+            "prob": 0.65
+          },
+          {
+            "word": "Jodh,",
+            "start": 51.92,
+            "end": 52.38,
+            "prob": 0.702
+          },
+          {
+            "word": "Ben",
+            "start": 52.66,
+            "end": 52.76,
+            "prob": 0.266
+          },
+          {
+            "word": "Jodh,",
+            "start": 52.76,
+            "end": 53.16,
+            "prob": 0.777
+          },
+          {
+            "word": "Salah.",
+            "start": 53.28,
+            "end": 53.66,
+            "prob": 0.707
+          }
+        ]
+      },
+      {
+        "start": 57.11,
+        "end": 59.43,
+        "text": "I will kill you, you son of a bitch.",
+        "words": [
+          {
+            "word": "I",
+            "start": 57.11,
+            "end": 57.29,
+            "prob": 0.94
+          },
+          {
+            "word": "will",
+            "start": 57.29,
+            "end": 57.49,
+            "prob": 0.988
+          },
+          {
+            "word": "kill",
+            "start": 57.49,
+            "end": 57.73,
+            "prob": 0.996
+          },
+          {
+            "word": "you,",
+            "start": 57.73,
+            "end": 58.07,
+            "prob": 0.998
+          },
+          {
+            "word": "you",
+            "start": 58.33,
+            "end": 58.43,
+            "prob": 0.878
+          },
+          {
+            "word": "son",
+            "start": 58.43,
+            "end": 58.69,
+            "prob": 0.986
+          },
+          {
+            "word": "of",
+            "start": 58.69,
+            "end": 58.97,
+            "prob": 0.919
+          },
+          {
+            "word": "a",
+            "start": 58.97,
+            "end": 59.15,
+            "prob": 0.982
+          },
+          {
+            "word": "bitch.",
+            "start": 59.15,
+            "end": 59.43,
+            "prob": 0.982
+          }
+        ]
+      },
+      {
+        "start": 62.34,
+        "end": 66.22,
+        "text": "Dei lusu, po dhanay, what are you doing here?",
+        "words": [
+          {
+            "word": "Dei",
+            "start": 62.34,
+            "end": 63.46,
+            "prob": 0.236
+          },
+          {
+            "word": "lusu,",
+            "start": 63.46,
+            "end": 63.94,
+            "prob": 0.486
+          },
+          {
+            "word": "po",
+            "start": 64.26,
+            "end": 64.32,
+            "prob": 0.498
+          },
+          {
+            "word": "dhanay,",
+            "start": 64.32,
+            "end": 64.7,
+            "prob": 0.444
+          },
+          {
+            "word": "what",
+            "start": 65.14,
+            "end": 65.3,
+            "prob": 0.836
+          },
+          {
+            "word": "are",
+            "start": 65.3,
+            "end": 65.5,
+            "prob": 0.988
+          },
+          {
+            "word": "you",
+            "start": 65.5,
+            "end": 65.64,
+            "prob": 0.977
+          },
+          {
+            "word": "doing",
+            "start": 65.64,
+            "end": 65.9,
+            "prob": 0.993
+          },
+          {
+            "word": "here?",
+            "start": 65.9,
+            "end": 66.22,
+            "prob": 0.997
+          }
+        ]
+      },
+      {
+        "start": 70.16,
+        "end": 73.46,
+        "text": "The rabbit found a beautiful butterfly near the old tree.",
+        "words": [
+          {
+            "word": "The",
+            "start": 70.16,
+            "end": 70.38,
+            "prob": 0.832
+          },
+          {
+            "word": "rabbit",
+            "start": 70.38,
+            "end": 70.68,
+            "prob": 0.922
+          },
+          {
+            "word": "found",
+            "start": 70.68,
+            "end": 71.08,
+            "prob": 0.996
+          },
+          {
+            "word": "a",
+            "start": 71.08,
+            "end": 71.3,
+            "prob": 0.978
+          },
+          {
+            "word": "beautiful",
+            "start": 71.3,
+            "end": 71.74,
+            "prob": 0.993
+          },
+          {
+            "word": "butterfly",
+            "start": 71.74,
+            "end": 72.26,
+            "prob": 0.979
+          },
+          {
+            "word": "near",
+            "start": 72.26,
+            "end": 72.68,
+            "prob": 0.981
+          },
+          {
+            "word": "the",
+            "start": 72.68,
+            "end": 72.94,
+            "prob": 0.997
+          },
+          {
+            "word": "old",
+            "start": 72.94,
+            "end": 73.12,
+            "prob": 0.959
+          },
+          {
+            "word": "tree.",
+            "start": 73.12,
+            "end": 73.46,
+            "prob": 0.997
+          }
+        ]
+      }
+    ],
+    "flags": [
+      {
+        "category": "strong_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 9.41,
+        "end": 10.030000000000001,
+        "confidence": 0.994,
+        "word": "fucking",
+        "term": "fucking",
+        "language": "en",
+        "context": "Get out of here, you fucking bastard.",
+        "segment_index": 1,
+        "n_hits": 1
+      },
+      {
+        "category": "strong_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 9.73,
+        "end": 10.51,
+        "confidence": 0.994,
+        "word": "bastard.",
+        "term": "bastard",
+        "language": "en",
+        "context": "Get out of here, you fucking bastard.",
+        "segment_index": 1,
+        "n_hits": 1
+      },
+      {
+        "category": "strong_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 12.75,
+        "end": 13.65,
+        "confidence": 0.95,
+        "word": "Ota,",
+        "term": "otha",
+        "language": "ta-Latn",
+        "context": "Ota, Thevidya Paya, Omala, get lost.",
+        "segment_index": 2,
+        "n_hits": 1
+      },
+      {
+        "category": "strong_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 13.65,
+        "end": 14.43,
+        "confidence": 0.95,
+        "word": "Thevidya",
+        "term": "thevidiya",
+        "language": "ta-Latn",
+        "context": "Ota, Thevidya Paya, Omala, get lost.",
+        "segment_index": 2,
+        "n_hits": 1
+      },
+      {
+        "category": "strong_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 14.87,
+        "end": 15.47,
+        "confidence": 0.95,
+        "word": "Omala,",
+        "term": "ommala",
+        "language": "ta-Latn",
+        "context": "Ota, Thevidya Paya, Omala, get lost.",
+        "segment_index": 2,
+        "n_hits": 1
+      },
+      {
+        "category": "mild_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 40.45,
+        "end": 41.11,
+        "confidence": 0.99,
+        "word": "idiot,",
+        "term": "idiot",
+        "language": "en",
+        "context": "Stop acting like an idiot, use stupid jerk.",
+        "segment_index": 3,
+        "n_hits": 1
+      },
+      {
+        "category": "mild_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 41.35,
+        "end": 41.99,
+        "confidence": 0.99,
+        "word": "stupid",
+        "term": "stupid",
+        "language": "en",
+        "context": "Stop acting like an idiot, use stupid jerk.",
+        "segment_index": 3,
+        "n_hits": 1
+      },
+      {
+        "category": "mild_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 41.690000000000005,
+        "end": 42.39,
+        "confidence": 0.99,
+        "word": "jerk.",
+        "term": "jerk",
+        "language": "en",
+        "context": "Stop acting like an idiot, use stupid jerk.",
+        "segment_index": 3,
+        "n_hits": 1
+      },
+      {
+        "category": "strong_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 45.54,
+        "end": 46.04,
+        "confidence": 0.999,
+        "word": "fuck",
+        "term": "fuck",
+        "language": "en",
+        "context": "Shut the fuck up, you piece of shit.",
+        "segment_index": 4,
+        "n_hits": 1
+      },
+      {
+        "category": "mild_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 46.9,
+        "end": 47.58,
+        "confidence": 0.999,
+        "word": "shit.",
+        "term": "shit",
+        "language": "en",
+        "context": "Shut the fuck up, you piece of shit.",
+        "segment_index": 4,
+        "n_hits": 1
+      },
+      {
+        "category": "strong_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 51.61,
+        "end": 52.53,
+        "confidence": 0.95,
+        "word": "Mother Jodh,",
+        "term": "mother jodh",
+        "language": "hi-Latn",
+        "context": "Chukkar, Mother Jodh, Ben Jodh, Salah.",
+        "segment_index": 5,
+        "n_hits": 1
+      },
+      {
+        "category": "strong_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 52.51,
+        "end": 53.309999999999995,
+        "confidence": 0.95,
+        "word": "Ben Jodh,",
+        "term": "ben jodh",
+        "language": "hi-Latn",
+        "context": "Chukkar, Mother Jodh, Ben Jodh, Salah.",
+        "segment_index": 5,
+        "n_hits": 1
+      },
+      {
+        "category": "strong_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 56.96,
+        "end": 58.22,
+        "confidence": 0.981,
+        "word": "I will kill you,",
+        "term": "i will kill you",
+        "language": "en",
+        "context": "I will kill you, you son of a bitch.",
+        "segment_index": 6,
+        "n_hits": 1
+      },
+      {
+        "category": "strong_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 58.28,
+        "end": 59.58,
+        "confidence": 0.981,
+        "word": "son of a bitch.",
+        "term": "son of a bitch",
+        "language": "en",
+        "context": "I will kill you, you son of a bitch.",
+        "segment_index": 6,
+        "n_hits": 1
+      },
+      {
+        "category": "mild_abuse",
+        "source": "audio",
+        "detector": "lexicon",
+        "start": 63.31,
+        "end": 64.09,
+        "confidence": 0.8,
+        "word": "lusu,",
+        "term": "loosu",
+        "language": "ta-Latn",
+        "context": "Dei lusu, po dhanay, what are you doing here?",
+        "segment_index": 7,
+        "n_hits": 1
+      }
+    ],
+    "words": [
+      {
+        "word": "Welcome",
+        "start_time": 0.88,
+        "end_time": 1.58,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "back",
+        "start_time": 1.58,
+        "end_time": 1.88,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "everyone,",
+        "start_time": 1.88,
+        "end_time": 2.54,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "the",
+        "start_time": 2.92,
+        "end_time": 3.0,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "train",
+        "start_time": 3.0,
+        "end_time": 3.28,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "to",
+        "start_time": 3.28,
+        "end_time": 3.5,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "Chennai",
+        "start_time": 3.5,
+        "end_time": 3.88,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "leaves",
+        "start_time": 3.88,
+        "end_time": 4.1,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "at",
+        "start_time": 4.1,
+        "end_time": 4.4,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "7",
+        "start_time": 4.4,
+        "end_time": 4.72,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "to",
+        "start_time": 4.72,
+        "end_time": 4.96,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "9.",
+        "start_time": 4.96,
+        "end_time": 5.34,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "Get",
+        "start_time": 7.7,
+        "end_time": 8.3,
+        "toxicity_label": "clean",
+        "confidence": 0.006,
+        "segment_index": 1
+      },
+      {
+        "word": "out",
+        "start_time": 8.3,
+        "end_time": 8.62,
+        "toxicity_label": "clean",
+        "confidence": 0.006,
+        "segment_index": 1
+      },
+      {
+        "word": "of",
+        "start_time": 8.62,
+        "end_time": 8.82,
+        "toxicity_label": "clean",
+        "confidence": 0.006,
+        "segment_index": 1
+      },
+      {
+        "word": "here,",
+        "start_time": 8.82,
+        "end_time": 9.1,
+        "toxicity_label": "clean",
+        "confidence": 0.006,
+        "segment_index": 1
+      },
+      {
+        "word": "you",
+        "start_time": 9.46,
+        "end_time": 9.56,
+        "toxicity_label": "clean",
+        "confidence": 0.006,
+        "segment_index": 1
+      },
+      {
+        "word": "fucking",
+        "start_time": 9.56,
+        "end_time": 9.88,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.994,
+        "segment_index": 1
+      },
+      {
+        "word": "bastard.",
+        "start_time": 9.88,
+        "end_time": 10.36,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.994,
+        "segment_index": 1
+      },
+      {
+        "word": "Ota,",
+        "start_time": 12.9,
+        "end_time": 13.5,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.95,
+        "segment_index": 2
+      },
+      {
+        "word": "Thevidya",
+        "start_time": 13.8,
+        "end_time": 14.28,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.95,
+        "segment_index": 2
+      },
+      {
+        "word": "Paya,",
+        "start_time": 14.28,
+        "end_time": 14.54,
+        "toxicity_label": "clean",
+        "confidence": 0.061,
+        "segment_index": 2
+      },
+      {
+        "word": "Omala,",
+        "start_time": 15.02,
+        "end_time": 15.32,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.95,
+        "segment_index": 2
+      },
+      {
+        "word": "get",
+        "start_time": 15.68,
+        "end_time": 15.76,
+        "toxicity_label": "clean",
+        "confidence": 0.061,
+        "segment_index": 2
+      },
+      {
+        "word": "lost.",
+        "start_time": 15.76,
+        "end_time": 16.24,
+        "toxicity_label": "clean",
+        "confidence": 0.061,
+        "segment_index": 2
+      },
+      {
+        "word": "Stop",
+        "start_time": 39.04,
+        "end_time": 39.42,
+        "toxicity_label": "clean",
+        "confidence": 0.01,
+        "segment_index": 3
+      },
+      {
+        "word": "acting",
+        "start_time": 39.42,
+        "end_time": 39.9,
+        "toxicity_label": "clean",
+        "confidence": 0.01,
+        "segment_index": 3
+      },
+      {
+        "word": "like",
+        "start_time": 39.9,
+        "end_time": 40.2,
+        "toxicity_label": "clean",
+        "confidence": 0.01,
+        "segment_index": 3
+      },
+      {
+        "word": "an",
+        "start_time": 40.2,
+        "end_time": 40.6,
+        "toxicity_label": "clean",
+        "confidence": 0.01,
+        "segment_index": 3
+      },
+      {
+        "word": "idiot,",
+        "start_time": 40.6,
+        "end_time": 40.96,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.99,
+        "segment_index": 3
+      },
+      {
+        "word": "use",
+        "start_time": 41.38,
+        "end_time": 41.5,
+        "toxicity_label": "clean",
+        "confidence": 0.01,
+        "segment_index": 3
+      },
+      {
+        "word": "stupid",
+        "start_time": 41.5,
+        "end_time": 41.84,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.99,
+        "segment_index": 3
+      },
+      {
+        "word": "jerk.",
+        "start_time": 41.84,
+        "end_time": 42.24,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.99,
+        "segment_index": 3
+      },
+      {
+        "word": "Shut",
+        "start_time": 45.21,
+        "end_time": 45.47,
+        "toxicity_label": "clean",
+        "confidence": 0.001,
+        "segment_index": 4
+      },
+      {
+        "word": "the",
+        "start_time": 45.47,
+        "end_time": 45.69,
+        "toxicity_label": "clean",
+        "confidence": 0.001,
+        "segment_index": 4
+      },
+      {
+        "word": "fuck",
+        "start_time": 45.69,
+        "end_time": 45.89,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.999,
+        "segment_index": 4
+      },
+      {
+        "word": "up,",
+        "start_time": 45.89,
+        "end_time": 46.19,
+        "toxicity_label": "clean",
+        "confidence": 0.001,
+        "segment_index": 4
+      },
+      {
+        "word": "you",
+        "start_time": 46.47,
+        "end_time": 46.57,
+        "toxicity_label": "clean",
+        "confidence": 0.001,
+        "segment_index": 4
+      },
+      {
+        "word": "piece",
+        "start_time": 46.57,
+        "end_time": 46.83,
+        "toxicity_label": "clean",
+        "confidence": 0.001,
+        "segment_index": 4
+      },
+      {
+        "word": "of",
+        "start_time": 46.83,
+        "end_time": 47.05,
+        "toxicity_label": "clean",
+        "confidence": 0.001,
+        "segment_index": 4
+      },
+      {
+        "word": "shit.",
+        "start_time": 47.05,
+        "end_time": 47.43,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.999,
+        "segment_index": 4
+      },
+      {
+        "word": "Chukkar,",
+        "start_time": 51.24,
+        "end_time": 51.68,
+        "toxicity_label": "clean",
+        "confidence": 0.421,
+        "segment_index": 5
+      },
+      {
+        "word": "Mother",
+        "start_time": 51.76,
+        "end_time": 51.92,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.95,
+        "segment_index": 5
+      },
+      {
+        "word": "Jodh,",
+        "start_time": 51.92,
+        "end_time": 52.38,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.95,
+        "segment_index": 5
+      },
+      {
+        "word": "Ben",
+        "start_time": 52.66,
+        "end_time": 52.76,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.95,
+        "segment_index": 5
+      },
+      {
+        "word": "Jodh,",
+        "start_time": 52.76,
+        "end_time": 53.16,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.95,
+        "segment_index": 5
+      },
+      {
+        "word": "Salah.",
+        "start_time": 53.28,
+        "end_time": 53.66,
+        "toxicity_label": "clean",
+        "confidence": 0.421,
+        "segment_index": 5
+      },
+      {
+        "word": "I",
+        "start_time": 57.11,
+        "end_time": 57.29,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.981,
+        "segment_index": 6
+      },
+      {
+        "word": "will",
+        "start_time": 57.29,
+        "end_time": 57.49,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.981,
+        "segment_index": 6
+      },
+      {
+        "word": "kill",
+        "start_time": 57.49,
+        "end_time": 57.73,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.981,
+        "segment_index": 6
+      },
+      {
+        "word": "you,",
+        "start_time": 57.73,
+        "end_time": 58.07,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.981,
+        "segment_index": 6
+      },
+      {
+        "word": "you",
+        "start_time": 58.33,
+        "end_time": 58.43,
+        "toxicity_label": "clean",
+        "confidence": 0.019,
+        "segment_index": 6
+      },
+      {
+        "word": "son",
+        "start_time": 58.43,
+        "end_time": 58.69,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.981,
+        "segment_index": 6
+      },
+      {
+        "word": "of",
+        "start_time": 58.69,
+        "end_time": 58.97,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.981,
+        "segment_index": 6
+      },
+      {
+        "word": "a",
+        "start_time": 58.97,
+        "end_time": 59.15,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.981,
+        "segment_index": 6
+      },
+      {
+        "word": "bitch.",
+        "start_time": 59.15,
+        "end_time": 59.43,
+        "toxicity_label": "strong_abuse",
+        "confidence": 0.981,
+        "segment_index": 6
+      },
+      {
+        "word": "Dei",
+        "start_time": 62.34,
+        "end_time": 63.46,
+        "toxicity_label": "clean",
+        "confidence": 0.297,
+        "segment_index": 7
+      },
+      {
+        "word": "lusu,",
+        "start_time": 63.46,
+        "end_time": 63.94,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.8,
+        "segment_index": 7
+      },
+      {
+        "word": "po",
+        "start_time": 64.26,
+        "end_time": 64.32,
+        "toxicity_label": "clean",
+        "confidence": 0.297,
+        "segment_index": 7
+      },
+      {
+        "word": "dhanay,",
+        "start_time": 64.32,
+        "end_time": 64.7,
+        "toxicity_label": "clean",
+        "confidence": 0.297,
+        "segment_index": 7
+      },
+      {
+        "word": "what",
+        "start_time": 65.14,
+        "end_time": 65.3,
+        "toxicity_label": "clean",
+        "confidence": 0.297,
+        "segment_index": 7
+      },
+      {
+        "word": "are",
+        "start_time": 65.3,
+        "end_time": 65.5,
+        "toxicity_label": "clean",
+        "confidence": 0.297,
+        "segment_index": 7
+      },
+      {
+        "word": "you",
+        "start_time": 65.5,
+        "end_time": 65.64,
+        "toxicity_label": "clean",
+        "confidence": 0.297,
+        "segment_index": 7
+      },
+      {
+        "word": "doing",
+        "start_time": 65.64,
+        "end_time": 65.9,
+        "toxicity_label": "clean",
+        "confidence": 0.297,
+        "segment_index": 7
+      },
+      {
+        "word": "here?",
+        "start_time": 65.9,
+        "end_time": 66.22,
+        "toxicity_label": "clean",
+        "confidence": 0.297,
+        "segment_index": 7
+      },
+      {
+        "word": "The",
+        "start_time": 70.16,
+        "end_time": 70.38,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 8
+      },
+      {
+        "word": "rabbit",
+        "start_time": 70.38,
+        "end_time": 70.68,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 8
+      },
+      {
+        "word": "found",
+        "start_time": 70.68,
+        "end_time": 71.08,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 8
+      },
+      {
+        "word": "a",
+        "start_time": 71.08,
+        "end_time": 71.3,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 8
+      },
+      {
+        "word": "beautiful",
+        "start_time": 71.3,
+        "end_time": 71.74,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 8
+      },
+      {
+        "word": "butterfly",
+        "start_time": 71.74,
+        "end_time": 72.26,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 8
+      },
+      {
+        "word": "near",
+        "start_time": 72.26,
+        "end_time": 72.68,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 8
+      },
+      {
+        "word": "the",
+        "start_time": 72.68,
+        "end_time": 72.94,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 8
+      },
+      {
+        "word": "old",
+        "start_time": 72.94,
+        "end_time": 73.12,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 8
+      },
+      {
+        "word": "tree.",
+        "start_time": 73.12,
+        "end_time": 73.46,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 8
+      }
+    ],
+    "sentence_scores": [
+      {
+        "text": "Welcome back everyone, the train to Chennai leaves at 7 to 9.",
+        "model_prob": 0.16630382437572336,
+        "lexicon": 0.0,
+        "score": 0.16630382437572336
+      },
+      {
+        "text": "Get out of here, you fucking bastard.",
+        "model_prob": 0.9938331707451782,
+        "lexicon": 1.0,
+        "score": 1.0
+      },
+      {
+        "text": "Ota, Thevidya Paya, Omala, get lost.",
+        "model_prob": 0.9385779285662459,
+        "lexicon": 1.0,
+        "score": 1.0
+      },
+      {
+        "text": "Stop acting like an idiot, use stupid jerk.",
+        "model_prob": 0.9895744346912457,
+        "lexicon": 0.7,
+        "score": 0.9895744346912457
+      },
+      {
+        "text": "Shut the fuck up, you piece of shit.",
+        "model_prob": 0.9993100748473371,
+        "lexicon": 1.0,
+        "score": 1.0
+      },
+      {
+        "text": "Chukkar, Mother Jodh, Ben Jodh, Salah.",
+        "model_prob": 0.579010179071064,
+        "lexicon": 1.0,
+        "score": 1.0
+      },
+      {
+        "text": "I will kill you, you son of a bitch.",
+        "model_prob": 0.9809222282196199,
+        "lexicon": 1.0,
+        "score": 1.0
+      },
+      {
+        "text": "Dei lusu, po dhanay, what are you doing here?",
+        "model_prob": 0.7032267992134048,
+        "lexicon": 0.7,
+        "score": 0.7032267992134048
+      },
+      {
+        "text": "The rabbit found a beautiful butterfly near the old tree.",
+        "model_prob": 0.31543369549364564,
+        "lexicon": 0.0,
+        "score": 0.31543369549364564
+      }
+    ],
+    "threshold": 0.41
+  },
+  "vision": {
+    "frame_times": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.0,
+      24.0,
+      25.0,
+      26.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      31.0,
+      32.0,
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      41.0,
+      42.0,
+      43.0,
+      44.0,
+      45.0,
+      46.0,
+      47.0,
+      48.0,
+      49.0,
+      50.0,
+      51.0,
+      52.0,
+      53.0,
+      54.0,
+      55.0,
+      56.0,
+      57.0,
+      58.0,
+      59.0,
+      60.0,
+      61.0,
+      62.0,
+      63.0,
+      64.0,
+      65.0,
+      66.0,
+      67.0,
+      68.0,
+      69.0,
+      70.0,
+      71.0,
+      72.0,
+      73.0,
+      74.0,
+      75.0,
+      76.0,
+      77.0
+    ],
+    "scores": {
+      "violence": [
+        0.2766,
+        0.2807,
+        0.4307,
+        0.5383,
+        0.5707,
+        0.5743,
+        0.5763,
+        0.5858,
+        0.5957,
+        0.5931,
+        0.5927,
+        0.5959,
+        0.5915,
+        0.5827,
+        0.5464,
+        0.5923,
+        0.602,
+        0.6038,
+        0.998,
+        0.7931,
+        0.9955,
+        0.9967,
+        0.9858,
+        0.9854,
+        0.9903,
+        0.9976,
+        0.9852,
+        0.9978,
+        0.9993,
+        0.997,
+        0.9988,
+        0.9982,
+        0.9991,
+        0.9968,
+        0.997,
+        0.9991,
+        0.9986,
+        0.9969,
+        0.5997,
+        0.5982,
+        0.5993,
+        0.6039,
+        0.6001,
+        0.6051,
+        0.6003,
+        0.601,
+        0.5973,
+        0.5942,
+        0.5868,
+        0.5994,
+        0.5821,
+        0.5845,
+        0.5866,
+        0.5655,
+        0.5395,
+        0.5531,
+        0.5324,
+        0.3696,
+        0.524,
+        0.577,
+        0.5976,
+        0.606,
+        0.6015,
+        0.6131,
+        0.6017,
+        0.602,
+        0.5997,
+        0.6003,
+        0.5999,
+        0.623,
+        0.6188,
+        0.5987,
+        0.5995,
+        0.6008,
+        0.5994,
+        0.6001,
+        0.6107,
+        0.6084
+      ],
+      "weapon": [
+        0.0,
+        0.247,
+        0.382,
+        0.0,
+        0.0,
+        0.0,
+        0.344,
+        0.418,
+        0.287,
+        0.661,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.194,
+        0.0,
+        0.401,
+        0.515,
+        0.0,
+        0.0,
+        0.0,
+        0.271,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.311,
+        0.0,
+        0.0,
+        0.413,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.226,
+        0.0,
+        0.0,
+        0.629,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.266,
+        0.421,
+        0.0,
+        0.0,
+        0.232,
+        0.0,
+        0.0,
+        0.183,
+        0.29,
+        0.296,
+        0.284,
+        0.233,
+        0.0,
+        0.0,
+        0.0,
+        0.231,
+        0.457,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.26,
+        0.157,
+        0.0,
+        0.244,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "smoking_drugs": [
+        0.3796,
+        0.3941,
+        0.4012,
+        0.3995,
+        0.3404,
+        0.4005,
+        0.4057,
+        0.3997,
+        0.3815,
+        0.398,
+        0.3976,
+        0.3926,
+        0.5669,
+        0.3836,
+        0.3982,
+        0.4003,
+        0.6173,
+        0.4087,
+        0.2911,
+        0.3563,
+        0.4281,
+        0.207,
+        0.5447,
+        0.4789,
+        0.4088,
+        0.5874,
+        0.5804,
+        0.5808,
+        0.1637,
+        0.1355,
+        0.1261,
+        0.141,
+        0.3022,
+        0.211,
+        0.4973,
+        0.5032,
+        0.569,
+        0.5434,
+        0.3992,
+        0.3983,
+        0.3997,
+        0.4036,
+        0.403,
+        0.4043,
+        0.3276,
+        0.3766,
+        0.4211,
+        0.4676,
+        0.4299,
+        0.398,
+        0.3997,
+        0.3996,
+        0.4002,
+        0.3972,
+        0.1083,
+        0.17,
+        0.399,
+        0.4017,
+        0.4014,
+        0.401,
+        0.3994,
+        0.4006,
+        0.4013,
+        0.4012,
+        0.4008,
+        0.4009,
+        0.4006,
+        0.4002,
+        0.3867,
+        0.3992,
+        0.399,
+        0.4023,
+        0.4047,
+        0.0605,
+        0.4016,
+        0.4691,
+        0.3693,
+        0.356
+      ],
+      "nudity": [
+        0.1085,
+        0.3143,
+        0.1239,
+        0.0935,
+        0.1695,
+        0.0639,
+        0.246,
+        0.1568,
+        0.2031,
+        0.0752,
+        0.1011,
+        0.0971,
+        0.0562,
+        0.1289,
+        0.1217,
+        0.0716,
+        0.2017,
+        0.146,
+        0.5703,
+        0.1919,
+        0.3531,
+        0.1935,
+        0.1771,
+        0.0524,
+        0.0542,
+        0.0704,
+        0.0927,
+        0.0596,
+        0.0628,
+        0.0598,
+        0.0467,
+        0.0522,
+        0.0541,
+        0.0893,
+        0.139,
+        0.0756,
+        0.0548,
+        0.0775,
+        0.0791,
+        0.0647,
+        0.1565,
+        0.0745,
+        0.0695,
+        0.1309,
+        0.2168,
+        0.0839,
+        0.1224,
+        0.0857,
+        0.0688,
+        0.1009,
+        0.0818,
+        0.1048,
+        0.1738,
+        0.1093,
+        0.6221,
+        0.1855,
+        0.3619,
+        0.0674,
+        0.0673,
+        0.0584,
+        0.8764,
+        0.5268,
+        0.0546,
+        0.0974,
+        0.3102,
+        0.3957,
+        0.1394,
+        0.2406,
+        0.1911,
+        0.222,
+        0.2209,
+        0.5796,
+        0.3688,
+        0.106,
+        0.2855,
+        0.1139,
+        0.1208,
+        0.1103
+      ],
+      "gore": [
+        0.0004,
+        0.0041,
+        0.0013,
+        0.0004,
+        0.0009,
+        0.0049,
+        0.0015,
+        0.001,
+        0.0014,
+        0.001,
+        0.0009,
+        0.0003,
+        0.0004,
+        0.0007,
+        0.0006,
+        0.0003,
+        0.0024,
+        0.0023,
+        0.0047,
+        0.2065,
+        0.0094,
+        0.0578,
+        0.0113,
+        0.0017,
+        0.0019,
+        0.0093,
+        0.1219,
+        0.0667,
+        0.0005,
+        0.0029,
+        0.0005,
+        0.0011,
+        0.0006,
+        0.0033,
+        0.001,
+        0.0007,
+        0.0006,
+        0.0016,
+        0.0004,
+        0.0002,
+        0.0002,
+        0.0023,
+        0.0016,
+        0.0011,
+        0.0002,
+        0.0003,
+        0.0012,
+        0.0007,
+        0.0021,
+        0.0043,
+        0.0015,
+        0.0024,
+        0.0009,
+        0.0005,
+        0.002,
+        0.0066,
+        0.0009,
+        0.0036,
+        0.0025,
+        0.002,
+        0.0009,
+        0.0013,
+        0.0007,
+        0.0029,
+        0.0008,
+        0.0011,
+        0.0001,
+        0.0002,
+        0.0027,
+        0.0122,
+        0.0057,
+        0.0004,
+        0.0006,
+        0.0051,
+        0.0003,
+        0.0007,
+        0.0125,
+        0.0039
+      ]
+    },
+    "thresholds": {
+      "violence": 0.65,
+      "weapon": 0.4,
+      "smoking_drugs": 0.43,
+      "nudity": 0.7,
+      "gore": 0.3
+    },
+    "raw_scores": {
+      "violence": [
+        0.4582,
+        0.4582,
+        0.7118,
+        0.8927,
+        0.9475,
+        0.9475,
+        0.9475,
+        0.9699,
+        0.983,
+        0.983,
+        0.983,
+        0.983,
+        0.983,
+        0.9619,
+        0.9063,
+        0.9763,
+        0.9936,
+        0.9962,
+        0.9971,
+        0.9971,
+        0.9971,
+        0.9978,
+        0.9978,
+        0.9978,
+        0.9988,
+        0.9988,
+        0.9988,
+        0.9993,
+        0.9993,
+        0.9993,
+        0.9993,
+        0.9993,
+        0.9993,
+        0.9993,
+        0.9993,
+        0.9993,
+        0.9993,
+        0.999,
+        0.9967,
+        0.9965,
+        0.9965,
+        0.9939,
+        0.9939,
+        0.9939,
+        0.9939,
+        0.9901,
+        0.9846,
+        0.9846,
+        0.9637,
+        0.9637,
+        0.9637,
+        0.9637,
+        0.9637,
+        0.9416,
+        0.8845,
+        0.8845,
+        0.8845,
+        0.6084,
+        0.8676,
+        0.9573,
+        0.9929,
+        0.9969,
+        0.9969,
+        0.9969,
+        0.9981,
+        0.9982,
+        0.9982,
+        0.9982,
+        0.9982,
+        0.9982,
+        0.9979,
+        0.9959,
+        0.9959,
+        0.9975,
+        0.9975,
+        0.9975,
+        0.9975,
+        0.9975
+      ],
+      "smoking_drugs": [
+        0.4744,
+        0.4917,
+        0.4992,
+        0.4993,
+        0.4251,
+        0.4993,
+        0.4993,
+        0.4974,
+        0.475,
+        0.4962,
+        0.4958,
+        0.4895,
+        0.7074,
+        0.4792,
+        0.4973,
+        0.4992,
+        0.751,
+        0.5,
+        0.1492,
+        0.3585,
+        0.3443,
+        0.0568,
+        0.4982,
+        0.4713,
+        0.3465,
+        0.5,
+        0.5,
+        0.499,
+        0.0689,
+        0.0289,
+        0.0082,
+        0.0241,
+        0.2559,
+        0.0713,
+        0.476,
+        0.4791,
+        0.5244,
+        0.4979,
+        0.4984,
+        0.4979,
+        0.4994,
+        0.5,
+        0.4997,
+        0.5,
+        0.4092,
+        0.4701,
+        0.522,
+        0.5826,
+        0.5359,
+        0.4959,
+        0.4993,
+        0.4991,
+        0.4997,
+        0.4964,
+        0.1341,
+        0.2077,
+        0.4985,
+        0.5,
+        0.4999,
+        0.4998,
+        0.4987,
+        0.4999,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.4833,
+        0.4977,
+        0.4982,
+        0.5,
+        0.5,
+        0.0753,
+        0.5,
+        0.582,
+        0.4605,
+        0.4444
+      ]
+    },
+    "fusion_applied": [
+      "smoking_drugs",
+      "violence"
+    ],
+    "segments": [
+      {
+        "start": 7.0,
+        "end": 10.0,
+        "confidence": 0.539,
+        "peak_confidence": 0.661,
+        "peak_time": 9.0,
+        "n_hits": 2,
+        "category": "weapon",
+        "source": "vision",
+        "detector": "YOLO11n weapons",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00009.000.jpg",
+        "clip_context": {
+          "gore": 0.001,
+          "violence": 0.008,
+          "smoking_drugs": 0.005,
+          "weapon": 0.01,
+          "nudity": 0.024,
+          "safe": 0.953
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 5.76,
+        "scene_end": 10.4
+      },
+      {
+        "start": 12.0,
+        "end": 13.0,
+        "confidence": 0.567,
+        "peak_confidence": 0.567,
+        "peak_time": 12.0,
+        "n_hits": 1,
+        "category": "smoking_drugs",
+        "source": "vision",
+        "detector": "YOLO26s cigarette + MobileNet LR",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00012.000.jpg",
+        "clip_context": {
+          "gore": 0.0,
+          "violence": 0.004,
+          "smoking_drugs": 0.005,
+          "weapon": 0.002,
+          "nudity": 0.01,
+          "safe": 0.978
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 11.8,
+        "scene_end": 12.76
+      },
+      {
+        "start": 16.0,
+        "end": 18.0,
+        "confidence": 0.458,
+        "peak_confidence": 0.515,
+        "peak_time": 17.0,
+        "n_hits": 2,
+        "category": "weapon",
+        "source": "vision",
+        "detector": "YOLO11n weapons",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00017.000.jpg",
+        "clip_context": {
+          "gore": 0.002,
+          "violence": 0.013,
+          "smoking_drugs": 0.039,
+          "weapon": 0.035,
+          "nudity": 0.049,
+          "safe": 0.861
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 15.56,
+        "scene_end": 17.28
+      },
+      {
+        "start": 16.0,
+        "end": 17.0,
+        "confidence": 0.617,
+        "peak_confidence": 0.617,
+        "peak_time": 16.0,
+        "n_hits": 1,
+        "category": "smoking_drugs",
+        "source": "vision",
+        "detector": "YOLO26s cigarette + MobileNet LR",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00016.000.jpg",
+        "clip_context": {
+          "gore": 0.002,
+          "violence": 0.012,
+          "smoking_drugs": 0.073,
+          "weapon": 0.036,
+          "nudity": 0.067,
+          "safe": 0.81
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 15.56,
+        "scene_end": 17.28
+      },
+      {
+        "start": 18.0,
+        "end": 38.0,
+        "confidence": 0.985,
+        "peak_confidence": 0.999,
+        "peak_time": 28.0,
+        "n_hits": 20,
+        "category": "violence",
+        "source": "vision",
+        "detector": "MobileNetV3+BiLSTM (RLVS)",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00028.000.jpg",
+        "clip_context": {
+          "gore": 0.0,
+          "violence": 0.997,
+          "smoking_drugs": 0.001,
+          "weapon": 0.001,
+          "nudity": 0.0,
+          "safe": 0.001
+        },
+        "clip_top_label": "a photo of a person being beaten",
+        "scene_start": 28.0,
+        "scene_end": 29.0
+      },
+      {
+        "start": 22.0,
+        "end": 28.0,
+        "confidence": 0.554,
+        "peak_confidence": 0.587,
+        "peak_time": 25.0,
+        "n_hits": 5,
+        "category": "smoking_drugs",
+        "source": "vision",
+        "detector": "YOLO26s cigarette + MobileNet LR",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00025.000.jpg",
+        "clip_context": {
+          "gore": 0.009,
+          "violence": 0.915,
+          "smoking_drugs": 0.059,
+          "weapon": 0.011,
+          "nudity": 0.001,
+          "safe": 0.004
+        },
+        "clip_top_label": "a photo of a person being beaten",
+        "scene_start": 25.0,
+        "scene_end": 26.0
+      },
+      {
+        "start": 29.0,
+        "end": 30.0,
+        "confidence": 0.413,
+        "peak_confidence": 0.413,
+        "peak_time": 29.0,
+        "n_hits": 1,
+        "category": "weapon",
+        "source": "vision",
+        "detector": "YOLO11n weapons",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00029.000.jpg",
+        "clip_context": {
+          "gore": 0.003,
+          "violence": 0.978,
+          "smoking_drugs": 0.008,
+          "weapon": 0.003,
+          "nudity": 0.001,
+          "safe": 0.006
+        },
+        "clip_top_label": "a photo of a person being beaten",
+        "scene_start": 29.0,
+        "scene_end": 30.0
+      },
+      {
+        "start": 34.0,
+        "end": 38.0,
+        "confidence": 0.528,
+        "peak_confidence": 0.569,
+        "peak_time": 36.0,
+        "n_hits": 4,
+        "category": "smoking_drugs",
+        "source": "vision",
+        "detector": "YOLO26s cigarette + MobileNet LR",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00036.000.jpg",
+        "clip_context": {
+          "gore": 0.001,
+          "violence": 0.987,
+          "smoking_drugs": 0.008,
+          "weapon": 0.002,
+          "nudity": 0.0,
+          "safe": 0.003
+        },
+        "clip_top_label": "a photo of a person being beaten",
+        "scene_start": 33.0,
+        "scene_end": 38.0
+      },
+      {
+        "start": 39.0,
+        "end": 40.0,
+        "confidence": 0.629,
+        "peak_confidence": 0.629,
+        "peak_time": 39.0,
+        "n_hits": 1,
+        "category": "weapon",
+        "source": "vision",
+        "detector": "YOLO11n weapons",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00039.000.jpg",
+        "clip_context": {
+          "gore": 0.0,
+          "violence": 0.001,
+          "smoking_drugs": 0.0,
+          "weapon": 0.0,
+          "nudity": 0.0,
+          "safe": 0.998
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 38.0,
+        "scene_end": 43.88
+      },
+      {
+        "start": 47.0,
+        "end": 48.0,
+        "confidence": 0.468,
+        "peak_confidence": 0.468,
+        "peak_time": 47.0,
+        "n_hits": 1,
+        "category": "smoking_drugs",
+        "source": "vision",
+        "detector": "YOLO26s cigarette + MobileNet LR",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00047.000.jpg",
+        "clip_context": {
+          "gore": 0.001,
+          "violence": 0.008,
+          "smoking_drugs": 0.007,
+          "weapon": 0.009,
+          "nudity": 0.029,
+          "safe": 0.946
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 45.44,
+        "scene_end": 48.08
+      },
+      {
+        "start": 50.0,
+        "end": 51.0,
+        "confidence": 0.421,
+        "peak_confidence": 0.421,
+        "peak_time": 50.0,
+        "n_hits": 1,
+        "category": "weapon",
+        "source": "vision",
+        "detector": "YOLO11n weapons",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00050.000.jpg",
+        "clip_context": {
+          "gore": 0.001,
+          "violence": 0.01,
+          "smoking_drugs": 0.001,
+          "weapon": 0.0,
+          "nudity": 0.0,
+          "safe": 0.987
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 48.08,
+        "scene_end": 53.32
+      },
+      {
+        "start": 60.0,
+        "end": 61.0,
+        "confidence": 0.876,
+        "peak_confidence": 0.876,
+        "peak_time": 60.0,
+        "n_hits": 1,
+        "category": "nudity",
+        "source": "vision",
+        "detector": "Marqo NSFW ViT (+NudeNet boxes)",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00060.000.jpg",
+        "clip_context": {
+          "gore": 0.001,
+          "violence": 0.005,
+          "smoking_drugs": 0.002,
+          "weapon": 0.0,
+          "nudity": 0.0,
+          "safe": 0.992
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "nudenet_boxes": 0,
+        "scene_start": 59.28,
+        "scene_end": 61.68
+      },
+      {
+        "start": 65.0,
+        "end": 66.0,
+        "confidence": 0.457,
+        "peak_confidence": 0.457,
+        "peak_time": 65.0,
+        "n_hits": 1,
+        "category": "weapon",
+        "source": "vision",
+        "detector": "YOLO11n weapons",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00065.000.jpg",
+        "clip_context": {
+          "gore": 0.001,
+          "violence": 0.008,
+          "smoking_drugs": 0.004,
+          "weapon": 0.006,
+          "nudity": 0.006,
+          "safe": 0.975
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 63.84,
+        "scene_end": 66.64
+      },
+      {
+        "start": 75.0,
+        "end": 76.0,
+        "confidence": 0.469,
+        "peak_confidence": 0.469,
+        "peak_time": 75.0,
+        "n_hits": 1,
+        "category": "smoking_drugs",
+        "source": "vision",
+        "detector": "YOLO26s cigarette + MobileNet LR",
+        "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00075.000.jpg",
+        "clip_context": {
+          "gore": 0.001,
+          "violence": 0.004,
+          "smoking_drugs": 0.017,
+          "weapon": 0.011,
+          "nudity": 0.015,
+          "safe": 0.953
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 73.96,
+        "scene_end": 75.32
+      }
+    ],
+    "frame_detections": [
+      {
+        "clip_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+        "frame_time": 7.0,
+        "category": "weapon",
+        "label": "grenade",
+        "bounding_box": [
+          0.3288,
+          0.0148,
+          0.6153,
+          0.8269
+        ],
+        "confidence": 0.418
+      },
+      {
+        "clip_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+        "frame_time": 9.0,
+        "category": "weapon",
+        "label": "grenade",
+        "bounding_box": [
+          0.4295,
+          0.0708,
+          0.6074,
+          0.8315
+        ],
+        "confidence": 0.661
+      },
+      {
+        "clip_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+        "frame_time": 12.0,
+        "category": "smoking_drugs",
+        "label": "smoke",
+        "bounding_box": [
+          0.6682,
+          0.1815,
+          0.8964,
+          0.5344
+        ],
+        "confidence": 0.415
+      },
+      {
+        "clip_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+        "frame_time": 16.0,
+        "category": "weapon",
+        "label": "pistol",
+        "bounding_box": [
+          0.4429,
+          0.0645,
+          0.69,
+          0.6845
+        ],
+        "confidence": 0.401
+      },
+      {
+        "clip_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+        "frame_time": 16.0,
+        "category": "smoking_drugs",
+        "label": "smoke",
+        "bounding_box": [
+          0.4908,
+          0.0871,
+          0.6969,
+          0.5045
+        ],
+        "confidence": 0.502
+      },
+      {
+        "clip_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+        "frame_time": 17.0,
+        "category": "weapon",
+        "label": "pistol",
+        "bounding_box": [
+          0.437,
+          0.1507,
+          0.6949,
+          0.7176
+        ],
+        "confidence": 0.515
+      },
+      {
+        "clip_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+        "frame_time": 29.0,
+        "category": "weapon",
+        "label": "rifle",
+        "bounding_box": [
+          0.0039,
+          0.1407,
+          0.9408,
+          0.9054
+        ],
+        "confidence": 0.413
+      },
+      {
+        "clip_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+        "frame_time": 39.0,
+        "category": "weapon",
+        "label": "grenade",
+        "bounding_box": [
+          0.5733,
+          0.5611,
+          0.9985,
+          0.9871
+        ],
+        "confidence": 0.629
+      },
+      {
+        "clip_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+        "frame_time": 50.0,
+        "category": "weapon",
+        "label": "grenade",
+        "bounding_box": [
+          0.5968,
+          0.4444,
+          0.7728,
+          0.8041
+        ],
+        "confidence": 0.421
+      },
+      {
+        "clip_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+        "frame_time": 65.0,
+        "category": "weapon",
+        "label": "pistol",
+        "bounding_box": [
+          0.4606,
+          0.041,
+          0.6697,
+          0.5239
+        ],
+        "confidence": 0.457
+      }
+    ],
+    "frame_hashes": [
+      "4573963076661936128",
+      "4573967440348708864",
+      "2251165494311733248",
+      "4575023383070197760",
+      "4548001304404115456",
+      "4548001304237115392",
+      "9187126640609648640",
+      "9187126640609648640",
+      "9187126640609648640",
+      "9187126640341213184",
+      "9187109048423604224",
+      "4575023383074588674",
+      "18445613758339358720",
+      "4565978834780094464",
+      "4574986034034591744",
+      "4574988198698108928",
+      "18444483443036258304",
+      "18446735243120476160",
+      "18376160029410591105",
+      "9223406668373755264",
+      "10304582486872617208",
+      "2242145499940739",
+      "13553583078671842559",
+      "18446524293992677376",
+      "18446735380981485060",
+      "9042452851596830",
+      "9231831739651720704",
+      "140944594467960",
+      "926804740521845216",
+      "147154427834334193",
+      "3474563280383951040",
+      "4048868248241751746",
+      "2024570447280990689",
+      "868117464856927256",
+      "868099735231929372",
+      "3472337143995317304",
+      "3474588943809002556",
+      "1449064086894287900",
+      "16138640434094145536",
+      "10304235947418976256",
+      "14987979559754006528",
+      "16140901063554498560",
+      "16710597586702041088",
+      "18430937459985481728",
+      "4412891649005537280",
+      "4403954835674843136",
+      "18446734740779175968",
+      "18446734740745621536",
+      "18445608840872333344",
+      "4421898831215151104",
+      "4403866840522246144",
+      "4403866840522246144",
+      "4421846020298328064",
+      "4429809355263574016",
+      "9223319053258001728",
+      "18446620445676996865",
+      "18446691090104388865",
+      "18446735170243412160",
+      "18446735170243412160",
+      "18446735170243412160",
+      "9155694415284350241",
+      "9160074869613079841",
+      "18446735225837846528",
+      "17830719839602410255",
+      "18446735224256593920",
+      "18446735224248205312",
+      "18446744021966520320",
+      "4557423166329723004",
+      "4557430862927894648",
+      "4557424227187039838",
+      "4557424227187039838",
+      "18446743966335377408",
+      "18446743966335377408",
+      "4557430806741255244",
+      "18446726374149332992",
+      "18446743966335377408",
+      "4557430772513642565",
+      "4557430772582318157"
+    ],
+    "models_used": [
+      "clip",
+      "nsfw",
+      "nudenet",
+      "smoking",
+      "weapons"
+    ]
+  },
+  "segments": [
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "confidence": 0.539,
+      "peak_confidence": 0.661,
+      "peak_time": 9.0,
+      "n_hits": 2,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00009.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.008,
+        "smoking_drugs": 0.005,
+        "weapon": 0.01,
+        "nudity": 0.024,
+        "safe": 0.953
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 5.76,
+      "scene_end": 10.4,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.01) and detector peak 0.66 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0001",
+      "duration": 3.0,
+      "weight": 2.0,
+      "duration_factor": 1.1,
+      "frequency_factor": 1.0,
+      "severity_score": 1.186,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.54 x 1.10 x 1.00 = 1.19"
+    },
+    {
+      "category": "strong_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 9.41,
+      "end": 10.030000000000001,
+      "confidence": 0.994,
+      "word": "fucking",
+      "term": "fucking",
+      "language": "en",
+      "context": "Get out of here, you fucking bastard.",
+      "segment_index": 1,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Explicit f‑word",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0002",
+      "duration": 0.62,
+      "weight": 4.0,
+      "duration_factor": 1.021,
+      "frequency_factor": 2.0,
+      "severity_score": 8.116,
+      "action": "mute",
+      "severity_formula": "4.0 x 0.99 x 1.02 x 2.00 = 8.12"
+    },
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 9.73,
+      "end": 10.51,
+      "confidence": 0.994,
+      "word": "bastard.",
+      "term": "bastard",
+      "language": "en",
+      "context": "Get out of here, you fucking bastard.",
+      "segment_index": 1,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insulting term",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0003",
+      "duration": 0.78,
+      "weight": 1.0,
+      "duration_factor": 1.026,
+      "frequency_factor": 2.0,
+      "severity_score": 2.04,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.99 x 1.03 x 2.00 = 2.04"
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "confidence": 0.567,
+      "peak_confidence": 0.567,
+      "peak_time": 12.0,
+      "n_hits": 1,
+      "category": "smoking_drugs",
+      "source": "vision",
+      "detector": "YOLO26s cigarette + MobileNet LR",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00012.000.jpg",
+      "clip_context": {
+        "gore": 0.0,
+        "violence": 0.004,
+        "smoking_drugs": 0.005,
+        "weapon": 0.002,
+        "nudity": 0.01,
+        "safe": 0.978
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 11.8,
+      "scene_end": 12.76,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', smoking_drugs share 0.01) and detector peak 0.57 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0004",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.172,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.57 x 1.03 x 1.00 = 1.17"
+    },
+    {
+      "category": "strong_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 12.75,
+      "end": 13.65,
+      "confidence": 0.95,
+      "word": "Ota,",
+      "term": "otha",
+      "language": "ta-Latn",
+      "context": "Ota, Thevidya Paya, Omala, get lost.",
+      "segment_index": 2,
+      "n_hits": 1,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Likely a name",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0005",
+      "duration": 0.9,
+      "weight": 4.0,
+      "duration_factor": 1.03,
+      "frequency_factor": 1.0,
+      "severity_score": 3.914,
+      "action": "mute",
+      "severity_formula": "4.0 x 0.95 x 1.03 x 1.00 = 3.91"
+    },
+    {
+      "category": "strong_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 13.65,
+      "end": 14.43,
+      "confidence": 0.95,
+      "word": "Thevidya",
+      "term": "thevidiya",
+      "language": "ta-Latn",
+      "context": "Ota, Thevidya Paya, Omala, get lost.",
+      "segment_index": 2,
+      "n_hits": 1,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Likely a name",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0006",
+      "duration": 0.78,
+      "weight": 4.0,
+      "duration_factor": 1.026,
+      "frequency_factor": 1.0,
+      "severity_score": 3.899,
+      "action": "mute",
+      "severity_formula": "4.0 x 0.95 x 1.03 x 1.00 = 3.90"
+    },
+    {
+      "category": "strong_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 14.87,
+      "end": 15.47,
+      "confidence": 0.95,
+      "word": "Omala,",
+      "term": "ommala",
+      "language": "ta-Latn",
+      "context": "Ota, Thevidya Paya, Omala, get lost.",
+      "segment_index": 2,
+      "n_hits": 1,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Likely a name",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0007",
+      "duration": 0.6,
+      "weight": 4.0,
+      "duration_factor": 1.02,
+      "frequency_factor": 1.0,
+      "severity_score": 3.876,
+      "action": "mute",
+      "severity_formula": "4.0 x 0.95 x 1.02 x 1.00 = 3.88"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "confidence": 0.617,
+      "peak_confidence": 0.617,
+      "peak_time": 16.0,
+      "n_hits": 1,
+      "category": "smoking_drugs",
+      "source": "vision",
+      "detector": "YOLO26s cigarette + MobileNet LR",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00016.000.jpg",
+      "clip_context": {
+        "gore": 0.002,
+        "violence": 0.012,
+        "smoking_drugs": 0.073,
+        "weapon": 0.036,
+        "nudity": 0.067,
+        "safe": 0.81
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 15.56,
+      "scene_end": 17.28,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP disagrees (smoking_drugs share 0.08, top label 'a frame from an animated cartoon')",
+        "by": "rules"
+      },
+      "segment_id": "SEG-0008",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.275,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.62 x 1.03 x 1.00 = 1.27"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "confidence": 0.458,
+      "peak_confidence": 0.515,
+      "peak_time": 17.0,
+      "n_hits": 2,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00017.000.jpg",
+      "clip_context": {
+        "gore": 0.002,
+        "violence": 0.013,
+        "smoking_drugs": 0.039,
+        "weapon": 0.035,
+        "nudity": 0.049,
+        "safe": 0.861
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 15.56,
+      "scene_end": 17.28,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.04) and detector peak 0.52 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0009",
+      "duration": 2.0,
+      "weight": 2.0,
+      "duration_factor": 1.067,
+      "frequency_factor": 1.0,
+      "severity_score": 0.977,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.46 x 1.07 x 1.00 = 0.98"
+    },
+    {
+      "start": 18.0,
+      "end": 38.0,
+      "confidence": 0.985,
+      "peak_confidence": 0.999,
+      "peak_time": 28.0,
+      "n_hits": 20,
+      "category": "violence",
+      "source": "vision",
+      "detector": "MobileNetV3+BiLSTM (RLVS)",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00028.000.jpg",
+      "clip_context": {
+        "gore": 0.0,
+        "violence": 0.997,
+        "smoking_drugs": 0.001,
+        "weapon": 0.001,
+        "nudity": 0.0,
+        "safe": 0.001
+      },
+      "clip_top_label": "a photo of a person being beaten",
+      "scene_start": 28.0,
+      "scene_end": 29.0,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "CLIP agrees (violence share 1.00)",
+        "by": "rules"
+      },
+      "segment_id": "SEG-0010",
+      "duration": 20.0,
+      "weight": 3.0,
+      "duration_factor": 1.667,
+      "frequency_factor": 1.0,
+      "severity_score": 4.925,
+      "action": "blur",
+      "severity_formula": "3.0 x 0.98 x 1.67 x 1.00 = 4.92"
+    },
+    {
+      "start": 22.0,
+      "end": 28.0,
+      "confidence": 0.554,
+      "peak_confidence": 0.587,
+      "peak_time": 25.0,
+      "n_hits": 5,
+      "category": "smoking_drugs",
+      "source": "vision",
+      "detector": "YOLO26s cigarette + MobileNet LR",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00025.000.jpg",
+      "clip_context": {
+        "gore": 0.009,
+        "violence": 0.915,
+        "smoking_drugs": 0.059,
+        "weapon": 0.011,
+        "nudity": 0.001,
+        "safe": 0.004
+      },
+      "clip_top_label": "a photo of a person being beaten",
+      "scene_start": 25.0,
+      "scene_end": 26.0,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "CLIP agrees (smoking_drugs share 0.94)",
+        "by": "rules"
+      },
+      "segment_id": "SEG-0011",
+      "duration": 6.0,
+      "weight": 2.0,
+      "duration_factor": 1.2,
+      "frequency_factor": 1.25,
+      "severity_score": 1.662,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.55 x 1.20 x 1.25 = 1.66"
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "confidence": 0.413,
+      "peak_confidence": 0.413,
+      "peak_time": 29.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00029.000.jpg",
+      "clip_context": {
+        "gore": 0.003,
+        "violence": 0.978,
+        "smoking_drugs": 0.008,
+        "weapon": 0.003,
+        "nudity": 0.001,
+        "safe": 0.006
+      },
+      "clip_top_label": "a photo of a person being beaten",
+      "scene_start": 29.0,
+      "scene_end": 30.0,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "CLIP agrees (weapon share 0.33)",
+        "by": "rules"
+      },
+      "segment_id": "SEG-0012",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.854,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.41 x 1.03 x 1.00 = 0.85"
+    },
+    {
+      "start": 34.0,
+      "end": 38.0,
+      "confidence": 0.528,
+      "peak_confidence": 0.569,
+      "peak_time": 36.0,
+      "n_hits": 4,
+      "category": "smoking_drugs",
+      "source": "vision",
+      "detector": "YOLO26s cigarette + MobileNet LR",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00036.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.987,
+        "smoking_drugs": 0.008,
+        "weapon": 0.002,
+        "nudity": 0.0,
+        "safe": 0.003
+      },
+      "clip_top_label": "a photo of a person being beaten",
+      "scene_start": 33.0,
+      "scene_end": 38.0,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "CLIP agrees (smoking_drugs share 0.73)",
+        "by": "rules"
+      },
+      "segment_id": "SEG-0013",
+      "duration": 4.0,
+      "weight": 2.0,
+      "duration_factor": 1.133,
+      "frequency_factor": 1.25,
+      "severity_score": 1.496,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.53 x 1.13 x 1.25 = 1.50"
+    },
+    {
+      "start": 39.0,
+      "end": 40.0,
+      "confidence": 0.629,
+      "peak_confidence": 0.629,
+      "peak_time": 39.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00039.000.jpg",
+      "clip_context": {
+        "gore": 0.0,
+        "violence": 0.001,
+        "smoking_drugs": 0.0,
+        "weapon": 0.0,
+        "nudity": 0.0,
+        "safe": 0.998
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 38.0,
+      "scene_end": 43.88,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.00) and detector peak 0.63 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0014",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.3,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.63 x 1.03 x 1.00 = 1.30"
+    },
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 40.45,
+      "end": 41.11,
+      "confidence": 0.99,
+      "word": "idiot,",
+      "term": "idiot",
+      "language": "en",
+      "context": "Stop acting like an idiot, use stupid jerk.",
+      "segment_index": 3,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insult",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0015",
+      "duration": 0.66,
+      "weight": 1.0,
+      "duration_factor": 1.022,
+      "frequency_factor": 2.0,
+      "severity_score": 2.024,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.99 x 1.02 x 2.00 = 2.02"
+    },
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 41.35,
+      "end": 41.99,
+      "confidence": 0.99,
+      "word": "stupid",
+      "term": "stupid",
+      "language": "en",
+      "context": "Stop acting like an idiot, use stupid jerk.",
+      "segment_index": 3,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insult",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0016",
+      "duration": 0.64,
+      "weight": 1.0,
+      "duration_factor": 1.021,
+      "frequency_factor": 2.0,
+      "severity_score": 2.022,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.99 x 1.02 x 2.00 = 2.02"
+    },
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 41.690000000000005,
+      "end": 42.39,
+      "confidence": 0.99,
+      "word": "jerk.",
+      "term": "jerk",
+      "language": "en",
+      "context": "Stop acting like an idiot, use stupid jerk.",
+      "segment_index": 3,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insult",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0017",
+      "duration": 0.7,
+      "weight": 1.0,
+      "duration_factor": 1.023,
+      "frequency_factor": 2.0,
+      "severity_score": 2.026,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.99 x 1.02 x 2.00 = 2.03"
+    },
+    {
+      "category": "strong_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 45.54,
+      "end": 46.04,
+      "confidence": 0.999,
+      "word": "fuck",
+      "term": "fuck",
+      "language": "en",
+      "context": "Shut the fuck up, you piece of shit.",
+      "segment_index": 4,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Explicit profanity",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0018",
+      "duration": 0.5,
+      "weight": 4.0,
+      "duration_factor": 1.017,
+      "frequency_factor": 2.0,
+      "severity_score": 8.125,
+      "action": "mute",
+      "severity_formula": "4.0 x 1.00 x 1.02 x 2.00 = 8.12"
+    },
+    {
+      "category": "strong_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 46.9,
+      "end": 47.58,
+      "confidence": 0.999,
+      "word": "shit.",
+      "term": "shit",
+      "language": "en",
+      "context": "Shut the fuck up, you piece of shit.",
+      "segment_index": 4,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Explicit profanity",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0019",
+      "duration": 0.68,
+      "weight": 4.0,
+      "duration_factor": 1.023,
+      "frequency_factor": 2.0,
+      "severity_score": 8.173,
+      "action": "mute",
+      "severity_formula": "4.0 x 1.00 x 1.02 x 2.00 = 8.17"
+    },
+    {
+      "start": 47.0,
+      "end": 48.0,
+      "confidence": 0.468,
+      "peak_confidence": 0.468,
+      "peak_time": 47.0,
+      "n_hits": 1,
+      "category": "smoking_drugs",
+      "source": "vision",
+      "detector": "YOLO26s cigarette + MobileNet LR",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00047.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.008,
+        "smoking_drugs": 0.007,
+        "weapon": 0.009,
+        "nudity": 0.029,
+        "safe": 0.946
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 45.44,
+      "scene_end": 48.08,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', smoking_drugs share 0.01) and detector peak 0.47 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0020",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.967,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.47 x 1.03 x 1.00 = 0.97"
+    },
+    {
+      "start": 50.0,
+      "end": 51.0,
+      "confidence": 0.421,
+      "peak_confidence": 0.421,
+      "peak_time": 50.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00050.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.01,
+        "smoking_drugs": 0.001,
+        "weapon": 0.0,
+        "nudity": 0.0,
+        "safe": 0.987
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 48.08,
+      "scene_end": 53.32,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.00) and detector peak 0.42 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0021",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.87,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.42 x 1.03 x 1.00 = 0.87"
+    },
+    {
+      "category": "strong_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 51.61,
+      "end": 52.53,
+      "confidence": 0.95,
+      "word": "Mother Jodh,",
+      "term": "mother jodh",
+      "language": "hi-Latn",
+      "context": "Chukkar, Mother Jodh, Ben Jodh, Salah.",
+      "segment_index": 5,
+      "n_hits": 1,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Personal name",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0022",
+      "duration": 0.92,
+      "weight": 4.0,
+      "duration_factor": 1.031,
+      "frequency_factor": 1.0,
+      "severity_score": 3.917,
+      "action": "mute",
+      "severity_formula": "4.0 x 0.95 x 1.03 x 1.00 = 3.92"
+    },
+    {
+      "category": "strong_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 52.51,
+      "end": 53.309999999999995,
+      "confidence": 0.95,
+      "word": "Ben Jodh,",
+      "term": "ben jodh",
+      "language": "hi-Latn",
+      "context": "Chukkar, Mother Jodh, Ben Jodh, Salah.",
+      "segment_index": 5,
+      "n_hits": 1,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Personal name",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0023",
+      "duration": 0.8,
+      "weight": 4.0,
+      "duration_factor": 1.027,
+      "frequency_factor": 1.0,
+      "severity_score": 3.901,
+      "action": "mute",
+      "severity_formula": "4.0 x 0.95 x 1.03 x 1.00 = 3.90"
+    },
+    {
+      "category": "strong_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 56.96,
+      "end": 58.22,
+      "confidence": 0.981,
+      "word": "I will kill you,",
+      "term": "i will kill you",
+      "language": "en",
+      "context": "I will kill you, you son of a bitch.",
+      "segment_index": 6,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Direct threat",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0024",
+      "duration": 1.26,
+      "weight": 4.0,
+      "duration_factor": 1.042,
+      "frequency_factor": 2.0,
+      "severity_score": 8.178,
+      "action": "mute",
+      "severity_formula": "4.0 x 0.98 x 1.04 x 2.00 = 8.18"
+    },
+    {
+      "category": "strong_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 58.28,
+      "end": 59.58,
+      "confidence": 0.981,
+      "word": "son of a bitch.",
+      "term": "son of a bitch",
+      "language": "en",
+      "context": "I will kill you, you son of a bitch.",
+      "segment_index": 6,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Severe insult",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0025",
+      "duration": 1.3,
+      "weight": 4.0,
+      "duration_factor": 1.043,
+      "frequency_factor": 2.0,
+      "severity_score": 8.188,
+      "action": "mute",
+      "severity_formula": "4.0 x 0.98 x 1.04 x 2.00 = 8.19"
+    },
+    {
+      "start": 60.0,
+      "end": 61.0,
+      "confidence": 0.876,
+      "peak_confidence": 0.876,
+      "peak_time": 60.0,
+      "n_hits": 1,
+      "category": "nudity",
+      "source": "vision",
+      "detector": "Marqo NSFW ViT (+NudeNet boxes)",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00060.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.005,
+        "smoking_drugs": 0.002,
+        "weapon": 0.0,
+        "nudity": 0.0,
+        "safe": 0.992
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "nudenet_boxes": 0,
+      "scene_start": 59.28,
+      "scene_end": 61.68,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "NSFW classifier only (0.88); no NudeNet box, CLIP nudity share 0.00",
+        "by": "rules (local)"
+      },
+      "segment_id": "SEG-0026",
+      "duration": 1.0,
+      "weight": 5.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 4.526,
+      "action": "skip",
+      "severity_formula": "5.0 x 0.88 x 1.03 x 1.00 = 4.53"
+    },
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 63.31,
+      "end": 64.09,
+      "confidence": 0.8,
+      "word": "lusu,",
+      "term": "loosu",
+      "language": "ta-Latn",
+      "context": "Dei lusu, po dhanay, what are you doing here?",
+      "segment_index": 7,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Tamil insult word",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0027",
+      "duration": 0.78,
+      "weight": 1.0,
+      "duration_factor": 1.026,
+      "frequency_factor": 2.0,
+      "severity_score": 1.642,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.80 x 1.03 x 2.00 = 1.64"
+    },
+    {
+      "start": 65.0,
+      "end": 66.0,
+      "confidence": 0.457,
+      "peak_confidence": 0.457,
+      "peak_time": 65.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00065.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.008,
+        "smoking_drugs": 0.004,
+        "weapon": 0.006,
+        "nudity": 0.006,
+        "safe": 0.975
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 63.84,
+      "scene_end": 66.64,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.01) and detector peak 0.46 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0028",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.944,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.46 x 1.03 x 1.00 = 0.94"
+    },
+    {
+      "start": 75.0,
+      "end": 76.0,
+      "confidence": 0.469,
+      "peak_confidence": 0.469,
+      "peak_time": 75.0,
+      "n_hits": 1,
+      "category": "smoking_drugs",
+      "source": "vision",
+      "detector": "YOLO26s cigarette + MobileNet LR",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00075.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.004,
+        "smoking_drugs": 0.017,
+        "weapon": 0.011,
+        "nudity": 0.015,
+        "safe": 0.953
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 73.96,
+      "scene_end": 75.32,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', smoking_drugs share 0.02) and detector peak 0.47 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0029",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.969,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.47 x 1.03 x 1.00 = 0.97"
+    }
+  ],
+  "recommendation": {
+    "certificate": "A",
+    "total_severity": 59.47,
+    "severity_per_10min": 59.47,
+    "category_counts": {
+      "strong_abuse": 5,
+      "mild_abuse": 5,
+      "violence": 1,
+      "smoking_drugs": 2,
+      "weapon": 1
+    },
+    "reasons": [
+      "total severity 59.5 per 10 min (>= 25.0)",
+      "smoking/drug scenes need a statutory health warning"
+    ],
+    "cut_list": [],
+    "cuts_for_UA": [
+      {
+        "segment_id": "SEG-0002",
+        "category": "strong_abuse",
+        "start": 9.41,
+        "end": 10.030000000000001,
+        "severity_score": 8.116,
+        "word": "fucking",
+        "action": "mute"
+      },
+      {
+        "segment_id": "SEG-0018",
+        "category": "strong_abuse",
+        "start": 45.54,
+        "end": 46.04,
+        "severity_score": 8.125,
+        "word": "fuck",
+        "action": "mute"
+      },
+      {
+        "segment_id": "SEG-0019",
+        "category": "strong_abuse",
+        "start": 46.9,
+        "end": 47.58,
+        "severity_score": 8.173,
+        "word": "shit.",
+        "action": "mute"
+      },
+      {
+        "segment_id": "SEG-0024",
+        "category": "strong_abuse",
+        "start": 56.96,
+        "end": 58.22,
+        "severity_score": 8.178,
+        "word": "I will kill you,",
+        "action": "mute"
+      },
+      {
+        "segment_id": "SEG-0025",
+        "category": "strong_abuse",
+        "start": 58.28,
+        "end": 59.58,
+        "severity_score": 8.188,
+        "word": "son of a bitch.",
+        "action": "mute"
+      }
+    ],
+    "rules": {
+      "cuts_required_segment": 12.0,
+      "adult_only_categories": [
+        "nudity",
+        "gore"
+      ],
+      "adult_total_per10min": 25.0,
+      "ua_total_per10min": 4.0,
+      "adult_strong_abuse_count": 6
+    }
+  },
+  "report_md": "### Verdict  \n**Rating: A** – The film exceeds the severity threshold (59.5 per 10 min) and contains strong abusive language, violence, weapon display, and smoking/drug use that require a statutory health warning. Consequently, it is suitable only for adult audiences.\n\n### Key findings  \n- **00:00:09.4‑00:00:10.0** – Strong abuse: “f*****g” (mute)  \n- **00:00:09.7‑00:00:10.5** – Mild abuse: “b******.” (mute)  \n- **00:00:18.0‑00:00:38.0** – Violence (blur)  \n- **00:00:22.0‑00:00:28.0** – Smoking/drug use (blur)  \n- **00:00:29.0‑00:00:30.0** – Weapon shown (blur)  \n- **00:00:34.0‑00:00:38.0** – Smoking/drug use (blur)  \n- **00:00:45.5‑00:00:46.0** – Strong abuse: “f**k” (mute)  \n- **00:00:46.9‑00:00:47.6** – Strong abuse: “s***.” (mute)  \n- **00:00:57.0‑00:00:58.2** – Strong abuse: “I w**l k**l y**,” (mute)  \n- **00:00:58.3‑00:00:59.6** – Strong abuse: “s*n of a b****.” (mute)  \n- Additional mild‑abuse mutings at 00:00:40.5‑00:00:42.4 (various profanities) and 00:01:03.3‑00:01:04.1.\n\n### Cut list / edits  \n**None required** – all flagged content can be handled by the prescribed muting or blurring actions.\n\n### Advice for producer  \n- To aim for a **UA** rating, replace or remove the strong abusive lines (the five 8‑point profanity segments) and reduce the length of the violent sequence.  \n- Substitute on‑screen smoking/drug depiction with a non‑smoking alternative or add a clear health warning overlay.  \n- Limit weapon visibility or replace with a non‑lethal prop.  \n\n### Kids‑Safe mode  \n- **Mute** all strong and mild abusive language (as listed).  \n- **Blur** the violence (00:00:18‑00:00:38), weapon (00:00:29‑00:00:30), and smoking/drug scenes (00:00:22‑00:00:28 and 00:00:34‑00:00:38).  \n- No additional cuts; the above muting/blurring renders the film viewable in a “Kids‑Safe” pass‑through, though the rating remains **A**.",
+  "written_by": "groq:openai/gpt-oss-120b",
+  "audio_rms_db": [
+    -58.6,
+    -20.3,
+    -21.0,
+    -22.7,
+    -21.6,
+    -31.0,
+    -55.6,
+    -44.8,
+    -15.8,
+    -17.1,
+    -22.8,
+    -54.5,
+    -66.9,
+    -16.3,
+    -15.2,
+    -15.2,
+    -31.8,
+    -59.2,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -16.4,
+    -15.7,
+    -19.1,
+    -25.1,
+    -100.0,
+    -100.0,
+    -21.5,
+    -20.9,
+    -28.8,
+    -100.0,
+    -100.0,
+    -100.0,
+    -20.0,
+    -22.4,
+    -23.5,
+    -100.0,
+    -100.0,
+    -100.0,
+    -13.5,
+    -16.7,
+    -23.6,
+    -100.0,
+    -100.0,
+    -100.0,
+    -15.8,
+    -18.3,
+    -14.9,
+    -23.1,
+    -100.0,
+    -100.0,
+    -100.0,
+    -20.4,
+    -20.2,
+    -21.2,
+    -25.9,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0
+  ],
+  "manifest": {
+    "schema": "kids-safe-manifest/v1",
+    "movie_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+    "title": "Reel A",
+    "version": 1,
+    "duration": 78.0,
+    "certificate": "A",
+    "generated_at": "2026-12-03T22:32:59+00:00",
+    "actions": [
+      {
+        "start": 9.41,
+        "end": 10.51,
+        "action": "mute",
+        "categories": [
+          "strong_abuse",
+          "mild_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0002",
+          "SEG-0003"
+        ],
+        "severity": 8.116
+      },
+      {
+        "start": 17.7,
+        "end": 38.3,
+        "action": "blur",
+        "categories": [
+          "violence",
+          "smoking_drugs",
+          "weapon"
+        ],
+        "segment_ids": [
+          "SEG-0010",
+          "SEG-0011",
+          "SEG-0012",
+          "SEG-0013"
+        ],
+        "severity": 4.925
+      },
+      {
+        "start": 40.45,
+        "end": 41.11,
+        "action": "mute",
+        "categories": [
+          "mild_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0015"
+        ],
+        "severity": 2.024
+      },
+      {
+        "start": 41.35,
+        "end": 42.39,
+        "action": "mute",
+        "categories": [
+          "mild_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0016",
+          "SEG-0017"
+        ],
+        "severity": 2.026
+      },
+      {
+        "start": 45.54,
+        "end": 46.04,
+        "action": "mute",
+        "categories": [
+          "strong_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0018"
+        ],
+        "severity": 8.125
+      },
+      {
+        "start": 46.9,
+        "end": 47.58,
+        "action": "mute",
+        "categories": [
+          "strong_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0019"
+        ],
+        "severity": 8.173
+      },
+      {
+        "start": 56.96,
+        "end": 58.22,
+        "action": "mute",
+        "categories": [
+          "strong_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0024"
+        ],
+        "severity": 8.178
+      },
+      {
+        "start": 58.28,
+        "end": 59.58,
+        "action": "mute",
+        "categories": [
+          "strong_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0025"
+        ],
+        "severity": 8.188
+      },
+      {
+        "start": 63.31,
+        "end": 64.09,
+        "action": "mute",
+        "categories": [
+          "mild_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0027"
+        ],
+        "severity": 1.642
+      }
+    ],
+    "summary": {
+      "mute": 8,
+      "blur": 1,
+      "skip": 0
+    }
+  },
+  "processing_sec_per_hour": 2551.8
+}

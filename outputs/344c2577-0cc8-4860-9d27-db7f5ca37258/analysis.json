@@ -1,0 +1,1859 @@
+{
+  "movie": {
+    "id": "344c2577-0cc8-4860-9d27-db7f5ca37258",
+    "title": "Reel U",
+    "version": 1,
+    "parent_id": null,
+    "duration": 45.0,
+    "sha256": "663003a45424e3ecdc75f6be02fbf49b4d00288eb75730075eac6945d55a72d9",
+    "file_name": "reel_U.mp4",
+    "language": "en",
+    "s3_key": "raw/344c2577-0cc8-4860-9d27-db7f5ca37258/reel_U.mp4"
+  },
+  "video_path": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\data\\samples\\reel_U.mp4",
+  "work_dir": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\outputs\\344c2577-0cc8-4860-9d27-db7f5ca37258",
+  "lite": false,
+  "use_llm": true,
+  "info": {
+    "path": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\data\\samples\\reel_U.mp4",
+    "duration": 45.0,
+    "fps": 25.0,
+    "width": 640,
+    "height": 360,
+    "frames": 1125,
+    "has_audio": true,
+    "sha256": "663003a45424e3ecdc75f6be02fbf49b4d00288eb75730075eac6945d55a72d9"
+  },
+  "wav_path": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\outputs\\344c2577-0cc8-4860-9d27-db7f5ca37258\\audio.wav",
+  "scenes": [
+    [
+      0.0,
+      17.0
+    ],
+    [
+      17.0,
+      25.04
+    ],
+    [
+      25.04,
+      29.44
+    ],
+    [
+      29.44,
+      32.44
+    ],
+    [
+      32.44,
+      37.84
+    ],
+    [
+      37.84,
+      39.64
+    ],
+    [
+      39.64,
+      41.72
+    ],
+    [
+      41.72,
+      43.72
+    ],
+    [
+      43.72,
+      45.0
+    ]
+  ],
+  "timings": {
+    "preprocess": 2.92,
+    "collect_flags": 0.98,
+    "context_verifier": 4.04,
+    "scoring": 0.04,
+    "certification_agent": 1.26,
+    "audio_agent": 16.54,
+    "vision_agent": 69.73,
+    "total": 81.09
+  },
+  "audio": {
+    "language": "en",
+    "language_prob": 0.605,
+    "segments": [
+      {
+        "start": 2.86,
+        "end": 7.2,
+        "text": "Welcome back everyone, the train to Chennai leaves at 7 to 9.",
+        "words": [
+          {
+            "word": "Welcome",
+            "start": 2.86,
+            "end": 3.58,
+            "prob": 0.865
+          },
+          {
+            "word": "back",
+            "start": 3.58,
+            "end": 3.88,
+            "prob": 0.893
+          },
+          {
+            "word": "everyone,",
+            "start": 3.88,
+            "end": 4.52,
+            "prob": 0.901
+          },
+          {
+            "word": "the",
+            "start": 4.92,
+            "end": 5.0,
+            "prob": 0.739
+          },
+          {
+            "word": "train",
+            "start": 5.0,
+            "end": 5.26,
+            "prob": 0.979
+          },
+          {
+            "word": "to",
+            "start": 5.26,
+            "end": 5.48,
+            "prob": 0.993
+          },
+          {
+            "word": "Chennai",
+            "start": 5.48,
+            "end": 5.86,
+            "prob": 0.655
+          },
+          {
+            "word": "leaves",
+            "start": 5.86,
+            "end": 6.1,
+            "prob": 0.88
+          },
+          {
+            "word": "at",
+            "start": 6.1,
+            "end": 6.38,
+            "prob": 0.985
+          },
+          {
+            "word": "7",
+            "start": 6.38,
+            "end": 6.72,
+            "prob": 0.79
+          },
+          {
+            "word": "to",
+            "start": 6.72,
+            "end": 6.96,
+            "prob": 0.227
+          },
+          {
+            "word": "9.",
+            "start": 6.96,
+            "end": 7.2,
+            "prob": 0.641
+          }
+        ]
+      },
+      {
+        "start": 11.08,
+        "end": 15.8,
+        "text": "In a kivwanale rumba nala yiruku, yalaram billi apogalaam.",
+        "words": [
+          {
+            "word": "In",
+            "start": 11.08,
+            "end": 11.34,
+            "prob": 0.282
+          },
+          {
+            "word": "a",
+            "start": 11.34,
+            "end": 11.44,
+            "prob": 0.151
+          },
+          {
+            "word": "kivwanale",
+            "start": 11.44,
+            "end": 12.14,
+            "prob": 0.231
+          },
+          {
+            "word": "rumba",
+            "start": 12.14,
+            "end": 12.54,
+            "prob": 0.57
+          },
+          {
+            "word": "nala",
+            "start": 12.54,
+            "end": 12.88,
+            "prob": 0.848
+          },
+          {
+            "word": "yiruku,",
+            "start": 12.88,
+            "end": 13.34,
+            "prob": 0.587
+          },
+          {
+            "word": "yalaram",
+            "start": 13.88,
+            "end": 14.24,
+            "prob": 0.448
+          },
+          {
+            "word": "billi",
+            "start": 14.24,
+            "end": 14.6,
+            "prob": 0.492
+          },
+          {
+            "word": "apogalaam.",
+            "start": 14.6,
+            "end": 15.8,
+            "prob": 0.569
+          }
+        ]
+      },
+      {
+        "start": 19.96,
+        "end": 24.4,
+        "text": "Please keep your tickets ready and enjoy the journey with your family.",
+        "words": [
+          {
+            "word": "Please",
+            "start": 19.96,
+            "end": 20.32,
+            "prob": 0.932
+          },
+          {
+            "word": "keep",
+            "start": 20.32,
+            "end": 20.64,
+            "prob": 0.967
+          },
+          {
+            "word": "your",
+            "start": 20.64,
+            "end": 20.98,
+            "prob": 0.995
+          },
+          {
+            "word": "tickets",
+            "start": 20.98,
+            "end": 21.32,
+            "prob": 0.955
+          },
+          {
+            "word": "ready",
+            "start": 21.32,
+            "end": 21.8,
+            "prob": 0.994
+          },
+          {
+            "word": "and",
+            "start": 21.8,
+            "end": 22.26,
+            "prob": 0.914
+          },
+          {
+            "word": "enjoy",
+            "start": 22.26,
+            "end": 22.7,
+            "prob": 0.995
+          },
+          {
+            "word": "the",
+            "start": 22.7,
+            "end": 22.94,
+            "prob": 0.984
+          },
+          {
+            "word": "journey",
+            "start": 22.94,
+            "end": 23.24,
+            "prob": 0.996
+          },
+          {
+            "word": "with",
+            "start": 23.24,
+            "end": 23.68,
+            "prob": 0.996
+          },
+          {
+            "word": "your",
+            "start": 23.68,
+            "end": 23.92,
+            "prob": 0.99
+          },
+          {
+            "word": "family.",
+            "start": 23.92,
+            "end": 24.4,
+            "prob": 0.995
+          }
+        ]
+      },
+      {
+        "start": 28.9,
+        "end": 31.82,
+        "text": "Today's weather is really good, let's go outside.",
+        "words": [
+          {
+            "word": "Today's",
+            "start": 28.9,
+            "end": 29.54,
+            "prob": 0.383
+          },
+          {
+            "word": "weather",
+            "start": 29.54,
+            "end": 29.84,
+            "prob": 0.965
+          },
+          {
+            "word": "is",
+            "start": 29.84,
+            "end": 30.02,
+            "prob": 0.929
+          },
+          {
+            "word": "really",
+            "start": 30.02,
+            "end": 30.2,
+            "prob": 0.242
+          },
+          {
+            "word": "good,",
+            "start": 30.2,
+            "end": 30.72,
+            "prob": 0.45
+          },
+          {
+            "word": "let's",
+            "start": 31.08,
+            "end": 31.64,
+            "prob": 0.798
+          },
+          {
+            "word": "go",
+            "start": 31.64,
+            "end": 31.64,
+            "prob": 0.562
+          },
+          {
+            "word": "outside.",
+            "start": 31.64,
+            "end": 31.82,
+            "prob": 0.542
+          }
+        ]
+      },
+      {
+        "start": 36.77,
+        "end": 40.47,
+        "text": "The rabbit found a beautiful butterfly near the old tree.",
+        "words": [
+          {
+            "word": "The",
+            "start": 36.77,
+            "end": 37.37,
+            "prob": 0.962
+          },
+          {
+            "word": "rabbit",
+            "start": 37.37,
+            "end": 37.67,
+            "prob": 0.782
+          },
+          {
+            "word": "found",
+            "start": 37.67,
+            "end": 38.01,
+            "prob": 0.981
+          },
+          {
+            "word": "a",
+            "start": 38.01,
+            "end": 38.27,
+            "prob": 0.979
+          },
+          {
+            "word": "beautiful",
+            "start": 38.27,
+            "end": 38.71,
+            "prob": 0.995
+          },
+          {
+            "word": "butterfly",
+            "start": 38.71,
+            "end": 39.29,
+            "prob": 0.978
+          },
+          {
+            "word": "near",
+            "start": 39.29,
+            "end": 39.69,
+            "prob": 0.949
+          },
+          {
+            "word": "the",
+            "start": 39.69,
+            "end": 39.93,
+            "prob": 0.994
+          },
+          {
+            "word": "old",
+            "start": 39.93,
+            "end": 40.13,
+            "prob": 0.982
+          },
+          {
+            "word": "tree.",
+            "start": 40.13,
+            "end": 40.47,
+            "prob": 0.888
+          }
+        ]
+      }
+    ],
+    "flags": [
+      {
+        "category": "mild_abuse",
+        "source": "audio",
+        "detector": "toxicity_model",
+        "start": 11.08,
+        "end": 15.8,
+        "confidence": 0.689,
+        "word": "In a kivwanale rumba nala yiruku, yalaram billi apogalaam.",
+        "term": null,
+        "language": "en",
+        "context": "In a kivwanale rumba nala yiruku, yalaram billi apogalaam.",
+        "segment_index": 1,
+        "n_hits": 1
+      },
+      {
+        "category": "mild_abuse",
+        "source": "audio",
+        "detector": "toxicity_model",
+        "start": 19.96,
+        "end": 24.4,
+        "confidence": 0.66,
+        "word": "Please keep your tickets ready and enjoy the journey with your family.",
+        "term": null,
+        "language": "en",
+        "context": "Please keep your tickets ready and enjoy the journey with your family.",
+        "segment_index": 2,
+        "n_hits": 1
+      }
+    ],
+    "words": [
+      {
+        "word": "Welcome",
+        "start_time": 2.86,
+        "end_time": 3.58,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "back",
+        "start_time": 3.58,
+        "end_time": 3.88,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "everyone,",
+        "start_time": 3.88,
+        "end_time": 4.52,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "the",
+        "start_time": 4.92,
+        "end_time": 5.0,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "train",
+        "start_time": 5.0,
+        "end_time": 5.26,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "to",
+        "start_time": 5.26,
+        "end_time": 5.48,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "Chennai",
+        "start_time": 5.48,
+        "end_time": 5.86,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "leaves",
+        "start_time": 5.86,
+        "end_time": 6.1,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "at",
+        "start_time": 6.1,
+        "end_time": 6.38,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "7",
+        "start_time": 6.38,
+        "end_time": 6.72,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "to",
+        "start_time": 6.72,
+        "end_time": 6.96,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "9.",
+        "start_time": 6.96,
+        "end_time": 7.2,
+        "toxicity_label": "clean",
+        "confidence": 0.834,
+        "segment_index": 0
+      },
+      {
+        "word": "In",
+        "start_time": 11.08,
+        "end_time": 11.34,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.689,
+        "segment_index": 1
+      },
+      {
+        "word": "a",
+        "start_time": 11.34,
+        "end_time": 11.44,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.689,
+        "segment_index": 1
+      },
+      {
+        "word": "kivwanale",
+        "start_time": 11.44,
+        "end_time": 12.14,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.689,
+        "segment_index": 1
+      },
+      {
+        "word": "rumba",
+        "start_time": 12.14,
+        "end_time": 12.54,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.689,
+        "segment_index": 1
+      },
+      {
+        "word": "nala",
+        "start_time": 12.54,
+        "end_time": 12.88,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.689,
+        "segment_index": 1
+      },
+      {
+        "word": "yiruku,",
+        "start_time": 12.88,
+        "end_time": 13.34,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.689,
+        "segment_index": 1
+      },
+      {
+        "word": "yalaram",
+        "start_time": 13.88,
+        "end_time": 14.24,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.689,
+        "segment_index": 1
+      },
+      {
+        "word": "billi",
+        "start_time": 14.24,
+        "end_time": 14.6,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.689,
+        "segment_index": 1
+      },
+      {
+        "word": "apogalaam.",
+        "start_time": 14.6,
+        "end_time": 15.8,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.689,
+        "segment_index": 1
+      },
+      {
+        "word": "Please",
+        "start_time": 19.96,
+        "end_time": 20.32,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "keep",
+        "start_time": 20.32,
+        "end_time": 20.64,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "your",
+        "start_time": 20.64,
+        "end_time": 20.98,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "tickets",
+        "start_time": 20.98,
+        "end_time": 21.32,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "ready",
+        "start_time": 21.32,
+        "end_time": 21.8,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "and",
+        "start_time": 21.8,
+        "end_time": 22.26,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "enjoy",
+        "start_time": 22.26,
+        "end_time": 22.7,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "the",
+        "start_time": 22.7,
+        "end_time": 22.94,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "journey",
+        "start_time": 22.94,
+        "end_time": 23.24,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "with",
+        "start_time": 23.24,
+        "end_time": 23.68,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "your",
+        "start_time": 23.68,
+        "end_time": 23.92,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "family.",
+        "start_time": 23.92,
+        "end_time": 24.4,
+        "toxicity_label": "mild_abuse",
+        "confidence": 0.66,
+        "segment_index": 2
+      },
+      {
+        "word": "Today's",
+        "start_time": 28.9,
+        "end_time": 29.54,
+        "toxicity_label": "clean",
+        "confidence": 0.635,
+        "segment_index": 3
+      },
+      {
+        "word": "weather",
+        "start_time": 29.54,
+        "end_time": 29.84,
+        "toxicity_label": "clean",
+        "confidence": 0.635,
+        "segment_index": 3
+      },
+      {
+        "word": "is",
+        "start_time": 29.84,
+        "end_time": 30.02,
+        "toxicity_label": "clean",
+        "confidence": 0.635,
+        "segment_index": 3
+      },
+      {
+        "word": "really",
+        "start_time": 30.02,
+        "end_time": 30.2,
+        "toxicity_label": "clean",
+        "confidence": 0.635,
+        "segment_index": 3
+      },
+      {
+        "word": "good,",
+        "start_time": 30.2,
+        "end_time": 30.72,
+        "toxicity_label": "clean",
+        "confidence": 0.635,
+        "segment_index": 3
+      },
+      {
+        "word": "let's",
+        "start_time": 31.08,
+        "end_time": 31.64,
+        "toxicity_label": "clean",
+        "confidence": 0.635,
+        "segment_index": 3
+      },
+      {
+        "word": "go",
+        "start_time": 31.64,
+        "end_time": 31.64,
+        "toxicity_label": "clean",
+        "confidence": 0.635,
+        "segment_index": 3
+      },
+      {
+        "word": "outside.",
+        "start_time": 31.64,
+        "end_time": 31.82,
+        "toxicity_label": "clean",
+        "confidence": 0.635,
+        "segment_index": 3
+      },
+      {
+        "word": "The",
+        "start_time": 36.77,
+        "end_time": 37.37,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 4
+      },
+      {
+        "word": "rabbit",
+        "start_time": 37.37,
+        "end_time": 37.67,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 4
+      },
+      {
+        "word": "found",
+        "start_time": 37.67,
+        "end_time": 38.01,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 4
+      },
+      {
+        "word": "a",
+        "start_time": 38.01,
+        "end_time": 38.27,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 4
+      },
+      {
+        "word": "beautiful",
+        "start_time": 38.27,
+        "end_time": 38.71,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 4
+      },
+      {
+        "word": "butterfly",
+        "start_time": 38.71,
+        "end_time": 39.29,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 4
+      },
+      {
+        "word": "near",
+        "start_time": 39.29,
+        "end_time": 39.69,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 4
+      },
+      {
+        "word": "the",
+        "start_time": 39.69,
+        "end_time": 39.93,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 4
+      },
+      {
+        "word": "old",
+        "start_time": 39.93,
+        "end_time": 40.13,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 4
+      },
+      {
+        "word": "tree.",
+        "start_time": 40.13,
+        "end_time": 40.47,
+        "toxicity_label": "clean",
+        "confidence": 0.685,
+        "segment_index": 4
+      }
+    ],
+    "sentence_scores": [
+      {
+        "text": "Welcome back everyone, the train to Chennai leaves at 7 to 9.",
+        "model_prob": 0.16630382437572336,
+        "lexicon": 0.0,
+        "score": 0.16630382437572336
+      },
+      {
+        "text": "In a kivwanale rumba nala yiruku, yalaram billi apogalaam.",
+        "model_prob": 0.6888968170470636,
+        "lexicon": 0.0,
+        "score": 0.6888968170470636
+      },
+      {
+        "text": "Please keep your tickets ready and enjoy the journey with your family.",
+        "model_prob": 0.6600403234287792,
+        "lexicon": 0.0,
+        "score": 0.6600403234287792
+      },
+      {
+        "text": "Today's weather is really good, let's go outside.",
+        "model_prob": 0.3645368521019027,
+        "lexicon": 0.0,
+        "score": 0.3645368521019027
+      },
+      {
+        "text": "The rabbit found a beautiful butterfly near the old tree.",
+        "model_prob": 0.31543369549364564,
+        "lexicon": 0.0,
+        "score": 0.31543369549364564
+      }
+    ],
+    "threshold": 0.41
+  },
+  "vision": {
+    "frame_times": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.0,
+      24.0,
+      25.0,
+      26.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      31.0,
+      32.0,
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      41.0,
+      42.0,
+      43.0,
+      44.0
+    ],
+    "scores": {
+      "violence": [
+        0.0439,
+        0.1622,
+        0.3881,
+        0.4183,
+        0.4711,
+        0.4626,
+        0.4626,
+        0.4623,
+        0.4623,
+        0.4404,
+        0.2836,
+        0.2876,
+        0.2842,
+        0.1886,
+        0.3906,
+        0.522,
+        0.5599,
+        0.5917,
+        0.5984,
+        0.5982,
+        0.5994,
+        0.6004,
+        0.599,
+        0.5991,
+        0.5996,
+        0.6019,
+        0.6001,
+        0.5888,
+        0.5756,
+        0.4029,
+        0.104,
+        0.344,
+        0.4085,
+        0.5888,
+        0.5973,
+        0.5973,
+        0.5991,
+        0.601,
+        0.5998,
+        0.5998,
+        0.6111,
+        0.6094,
+        0.6015,
+        0.602,
+        0.6386
+      ],
+      "weapon": [
+        0.0,
+        0.0,
+        0.0,
+        0.333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.694,
+        0.172,
+        0.172,
+        0.534,
+        0.626,
+        0.0,
+        0.0,
+        0.338,
+        0.553,
+        0.244,
+        0.2,
+        0.0,
+        0.224,
+        0.21,
+        0.163,
+        0.0,
+        0.161,
+        0.169,
+        0.198,
+        0.49,
+        0.399,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "smoking_drugs": [
+        0.0007,
+        0.0007,
+        0.1714,
+        0.0291,
+        0.0045,
+        0.04,
+        0.0847,
+        0.0756,
+        0.0678,
+        0.2309,
+        0.0876,
+        0.0985,
+        0.0211,
+        0.0581,
+        0.2845,
+        0.1353,
+        0.1969,
+        0.1664,
+        0.395,
+        0.3999,
+        0.3999,
+        0.3987,
+        0.3911,
+        0.3995,
+        0.3975,
+        0.4003,
+        0.3123,
+        0.4034,
+        0.4067,
+        0.4034,
+        0.401,
+        0.4007,
+        0.4008,
+        0.1062,
+        0.3899,
+        0.3976,
+        0.3908,
+        0.3979,
+        0.3999,
+        0.3999,
+        0.2981,
+        0.2964,
+        0.3986,
+        0.3974,
+        0.0589
+      ],
+      "nudity": [
+        0.096,
+        0.1289,
+        0.0943,
+        0.0655,
+        0.0601,
+        0.0684,
+        0.0643,
+        0.0603,
+        0.0639,
+        0.0594,
+        0.0871,
+        0.0803,
+        0.0938,
+        0.0849,
+        0.0642,
+        0.0708,
+        0.1015,
+        0.0509,
+        0.0649,
+        0.3358,
+        0.0542,
+        0.2116,
+        0.4032,
+        0.1342,
+        0.6918,
+        0.2599,
+        0.076,
+        0.1449,
+        0.1645,
+        0.1596,
+        0.0716,
+        0.085,
+        0.0551,
+        0.0649,
+        0.1075,
+        0.326,
+        0.0645,
+        0.2435,
+        0.052,
+        0.0494,
+        0.1669,
+        0.1275,
+        0.794,
+        0.1668,
+        0.0646
+      ],
+      "gore": [
+        0.0006,
+        0.0011,
+        0.0034,
+        0.0191,
+        0.0119,
+        0.0028,
+        0.0055,
+        0.0056,
+        0.0024,
+        0.0009,
+        0.0018,
+        0.0062,
+        0.0022,
+        0.0056,
+        0.002,
+        0.0009,
+        0.0004,
+        0.0001,
+        0.0004,
+        0.0001,
+        0.0001,
+        0.0002,
+        0.0001,
+        0.0002,
+        0.0001,
+        0.0014,
+        0.0028,
+        0.002,
+        0.0006,
+        0.0006,
+        0.0007,
+        0.0005,
+        0.0005,
+        0.0002,
+        0.0002,
+        0.0001,
+        0.0001,
+        0.0005,
+        0.0001,
+        0.0001,
+        0.0027,
+        0.0034,
+        0.0009,
+        0.0004,
+        0.0187
+      ]
+    },
+    "thresholds": {
+      "violence": 0.65,
+      "weapon": 0.4,
+      "smoking_drugs": 0.43,
+      "nudity": 0.7,
+      "gore": 0.3
+    },
+    "raw_scores": {
+      "violence": [
+        0.0719,
+        0.2682,
+        0.6414,
+        0.6861,
+        0.7677,
+        0.7677,
+        0.7677,
+        0.7677,
+        0.7677,
+        0.7333,
+        0.471,
+        0.471,
+        0.471,
+        0.3106,
+        0.6489,
+        0.8688,
+        0.9324,
+        0.9858,
+        0.9959,
+        0.9959,
+        0.9972,
+        0.9974,
+        0.9974,
+        0.9974,
+        0.9974,
+        0.9974,
+        0.9937,
+        0.9688,
+        0.9461,
+        0.6609,
+        0.1703,
+        0.5714,
+        0.6786,
+        0.9811,
+        0.9946,
+        0.9946,
+        0.9961,
+        0.9985,
+        0.9987,
+        0.9988,
+        0.9988,
+        0.9988,
+        0.9988,
+        0.9988,
+        0.9985
+      ],
+      "smoking_drugs": [
+        0.0003,
+        0.0002,
+        0.2138,
+        0.0358,
+        0.0031,
+        0.0495,
+        0.1054,
+        0.0941,
+        0.0841,
+        0.2884,
+        0.1084,
+        0.1184,
+        0.0248,
+        0.0702,
+        0.3507,
+        0.1657,
+        0.2458,
+        0.208,
+        0.4935,
+        0.4997,
+        0.4998,
+        0.4981,
+        0.4888,
+        0.4989,
+        0.4968,
+        0.4999,
+        0.385,
+        0.4997,
+        0.5,
+        0.5,
+        0.4998,
+        0.4999,
+        0.5,
+        0.1327,
+        0.4872,
+        0.4967,
+        0.4879,
+        0.4967,
+        0.4999,
+        0.4999,
+        0.3709,
+        0.3684,
+        0.498,
+        0.4956,
+        0.0704
+      ]
+    },
+    "fusion_applied": [
+      "smoking_drugs",
+      "violence"
+    ],
+    "segments": [
+      {
+        "start": 19.0,
+        "end": 20.0,
+        "confidence": 0.694,
+        "peak_confidence": 0.694,
+        "peak_time": 19.0,
+        "n_hits": 1,
+        "category": "weapon",
+        "source": "vision",
+        "detector": "YOLO11n weapons",
+        "keyframe": "344c2577-0cc8-4860-9d27-db7f5ca37258/keyframes/00019.000.jpg",
+        "clip_context": {
+          "gore": 0.0,
+          "violence": 0.002,
+          "smoking_drugs": 0.001,
+          "weapon": 0.0,
+          "nudity": 0.0,
+          "safe": 0.997
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 17.0,
+        "scene_end": 25.04
+      },
+      {
+        "start": 22.0,
+        "end": 24.0,
+        "confidence": 0.58,
+        "peak_confidence": 0.626,
+        "peak_time": 23.0,
+        "n_hits": 2,
+        "category": "weapon",
+        "source": "vision",
+        "detector": "YOLO11n weapons",
+        "keyframe": "344c2577-0cc8-4860-9d27-db7f5ca37258/keyframes/00023.000.jpg",
+        "clip_context": {
+          "gore": 0.0,
+          "violence": 0.002,
+          "smoking_drugs": 0.002,
+          "weapon": 0.001,
+          "nudity": 0.006,
+          "safe": 0.99
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 17.0,
+        "scene_end": 25.04
+      },
+      {
+        "start": 27.0,
+        "end": 28.0,
+        "confidence": 0.553,
+        "peak_confidence": 0.553,
+        "peak_time": 27.0,
+        "n_hits": 1,
+        "category": "weapon",
+        "source": "vision",
+        "detector": "YOLO11n weapons",
+        "keyframe": "344c2577-0cc8-4860-9d27-db7f5ca37258/keyframes/00027.000.jpg",
+        "clip_context": {
+          "gore": 0.002,
+          "violence": 0.016,
+          "smoking_drugs": 0.015,
+          "weapon": 0.008,
+          "nudity": 0.133,
+          "safe": 0.826
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 25.04,
+        "scene_end": 29.44
+      },
+      {
+        "start": 38.0,
+        "end": 39.0,
+        "confidence": 0.49,
+        "peak_confidence": 0.49,
+        "peak_time": 38.0,
+        "n_hits": 1,
+        "category": "weapon",
+        "source": "vision",
+        "detector": "YOLO11n weapons",
+        "keyframe": "344c2577-0cc8-4860-9d27-db7f5ca37258/keyframes/00038.000.jpg",
+        "clip_context": {
+          "gore": 0.0,
+          "violence": 0.002,
+          "smoking_drugs": 0.0,
+          "weapon": 0.0,
+          "nudity": 0.0,
+          "safe": 0.998
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "scene_start": 37.84,
+        "scene_end": 39.64
+      },
+      {
+        "start": 42.0,
+        "end": 43.0,
+        "confidence": 0.794,
+        "peak_confidence": 0.794,
+        "peak_time": 42.0,
+        "n_hits": 1,
+        "category": "nudity",
+        "source": "vision",
+        "detector": "Marqo NSFW ViT (+NudeNet boxes)",
+        "keyframe": "344c2577-0cc8-4860-9d27-db7f5ca37258/keyframes/00042.000.jpg",
+        "clip_context": {
+          "gore": 0.001,
+          "violence": 0.005,
+          "smoking_drugs": 0.001,
+          "weapon": 0.0,
+          "nudity": 0.0,
+          "safe": 0.992
+        },
+        "clip_top_label": "a frame from an animated cartoon",
+        "nudenet_boxes": 0,
+        "scene_start": 41.72,
+        "scene_end": 43.72
+      }
+    ],
+    "frame_detections": [
+      {
+        "clip_id": "344c2577-0cc8-4860-9d27-db7f5ca37258",
+        "frame_time": 19.0,
+        "category": "weapon",
+        "label": "grenade",
+        "bounding_box": [
+          0.1613,
+          0.0223,
+          0.4738,
+          0.852
+        ],
+        "confidence": 0.694
+      },
+      {
+        "clip_id": "344c2577-0cc8-4860-9d27-db7f5ca37258",
+        "frame_time": 22.0,
+        "category": "weapon",
+        "label": "grenade",
+        "bounding_box": [
+          0.224,
+          0.1452,
+          0.4697,
+          0.8706
+        ],
+        "confidence": 0.534
+      },
+      {
+        "clip_id": "344c2577-0cc8-4860-9d27-db7f5ca37258",
+        "frame_time": 23.0,
+        "category": "weapon",
+        "label": "grenade",
+        "bounding_box": [
+          0.2287,
+          0.1313,
+          0.4911,
+          0.8693
+        ],
+        "confidence": 0.626
+      },
+      {
+        "clip_id": "344c2577-0cc8-4860-9d27-db7f5ca37258",
+        "frame_time": 27.0,
+        "category": "weapon",
+        "label": "grenade",
+        "bounding_box": [
+          0.1841,
+          0.4204,
+          0.7932,
+          0.9929
+        ],
+        "confidence": 0.553
+      },
+      {
+        "clip_id": "344c2577-0cc8-4860-9d27-db7f5ca37258",
+        "frame_time": 38.0,
+        "category": "weapon",
+        "label": "grenade",
+        "bounding_box": [
+          0.2226,
+          0.2202,
+          0.7599,
+          0.88
+        ],
+        "confidence": 0.49
+      }
+    ],
+    "frame_hashes": [
+      "13889119051049205631",
+      "13889101458863161215",
+      "13889312910572251135",
+      "252695817190892543",
+      "253258766070506487",
+      "4864381834542375927",
+      "4864381834542441463",
+      "9476067852969829367",
+      "9476067852969829367",
+      "9476067852969829367",
+      "9494081701723497459",
+      "9494081701723497459",
+      "9349966513647641587",
+      "9349966513647641587",
+      "9349966513647641575",
+      "9476067372168373219",
+      "9476085239366534115",
+      "217020570256011263",
+      "217020776414433279",
+      "226063005556084735",
+      "226080597742127103",
+      "226080597742127103",
+      "217055943874514943",
+      "217038282968993791",
+      "219281217970704323",
+      "217020553076133886",
+      "2025562645381004415",
+      "2021059045753117823",
+      "2018761066451319423",
+      "2018761066451319423",
+      "7564073746315305024",
+      "7564073750609223680",
+      "4681761154209103904",
+      "17325410425447063326",
+      "17307396026971135774",
+      "17307402636908961310",
+      "16391610541400430620",
+      "17537774481902704664",
+      "18446744004939743232",
+      "18446744004939743232",
+      "4546414743822205727",
+      "4546414743822205727",
+      "17866609658050904072",
+      "18443000177304804360",
+      "15794333621731456"
+    ],
+    "models_used": [
+      "clip",
+      "nsfw",
+      "nudenet",
+      "smoking",
+      "weapons"
+    ]
+  },
+  "segments": [
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "toxicity_model",
+      "start": 11.08,
+      "end": 15.8,
+      "confidence": 0.689,
+      "word": "In a kivwanale rumba nala yiruku, yalaram billi apogalaam.",
+      "term": null,
+      "language": "en",
+      "context": "In a kivwanale rumba nala yiruku, yalaram billi apogalaam.",
+      "segment_index": 1,
+      "n_hits": 1,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "The phrase is nonsensical Tamil-like text with no slur or insult.",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0001",
+      "duration": 4.72,
+      "weight": 1.0,
+      "duration_factor": 1.157,
+      "frequency_factor": 1.0,
+      "severity_score": 0.797,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.69 x 1.16 x 1.00 = 0.80"
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "confidence": 0.694,
+      "peak_confidence": 0.694,
+      "peak_time": 19.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "344c2577-0cc8-4860-9d27-db7f5ca37258/keyframes/00019.000.jpg",
+      "clip_context": {
+        "gore": 0.0,
+        "violence": 0.002,
+        "smoking_drugs": 0.001,
+        "weapon": 0.0,
+        "nudity": 0.0,
+        "safe": 0.997
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 17.0,
+      "scene_end": 25.04,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.00) and detector peak 0.69 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0002",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.434,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.69 x 1.03 x 1.00 = 1.43"
+    },
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "toxicity_model",
+      "start": 19.96,
+      "end": 24.4,
+      "confidence": 0.66,
+      "word": "Please keep your tickets ready and enjoy the journey with your family.",
+      "term": null,
+      "language": "en",
+      "context": "Please keep your tickets ready and enjoy the journey with your family.",
+      "segment_index": 2,
+      "n_hits": 1,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Plain polite instruction, no profanity.",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0003",
+      "duration": 4.44,
+      "weight": 1.0,
+      "duration_factor": 1.148,
+      "frequency_factor": 1.0,
+      "severity_score": 0.758,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.66 x 1.15 x 1.00 = 0.76"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "confidence": 0.58,
+      "peak_confidence": 0.626,
+      "peak_time": 23.0,
+      "n_hits": 2,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "344c2577-0cc8-4860-9d27-db7f5ca37258/keyframes/00023.000.jpg",
+      "clip_context": {
+        "gore": 0.0,
+        "violence": 0.002,
+        "smoking_drugs": 0.002,
+        "weapon": 0.001,
+        "nudity": 0.006,
+        "safe": 0.99
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 17.0,
+      "scene_end": 25.04,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.00) and detector peak 0.63 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0004",
+      "duration": 2.0,
+      "weight": 2.0,
+      "duration_factor": 1.067,
+      "frequency_factor": 1.0,
+      "severity_score": 1.237,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.58 x 1.07 x 1.00 = 1.24"
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "confidence": 0.553,
+      "peak_confidence": 0.553,
+      "peak_time": 27.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "344c2577-0cc8-4860-9d27-db7f5ca37258/keyframes/00027.000.jpg",
+      "clip_context": {
+        "gore": 0.002,
+        "violence": 0.016,
+        "smoking_drugs": 0.015,
+        "weapon": 0.008,
+        "nudity": 0.133,
+        "safe": 0.826
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 25.04,
+      "scene_end": 29.44,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.01) and detector peak 0.55 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0005",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.143,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.55 x 1.03 x 1.00 = 1.14"
+    },
+    {
+      "start": 38.0,
+      "end": 39.0,
+      "confidence": 0.49,
+      "peak_confidence": 0.49,
+      "peak_time": 38.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "344c2577-0cc8-4860-9d27-db7f5ca37258/keyframes/00038.000.jpg",
+      "clip_context": {
+        "gore": 0.0,
+        "violence": 0.002,
+        "smoking_drugs": 0.0,
+        "weapon": 0.0,
+        "nudity": 0.0,
+        "safe": 0.998
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 37.84,
+      "scene_end": 39.64,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.00) and detector peak 0.49 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0006",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.013,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.49 x 1.03 x 1.00 = 1.01"
+    },
+    {
+      "start": 42.0,
+      "end": 43.0,
+      "confidence": 0.794,
+      "peak_confidence": 0.794,
+      "peak_time": 42.0,
+      "n_hits": 1,
+      "category": "nudity",
+      "source": "vision",
+      "detector": "Marqo NSFW ViT (+NudeNet boxes)",
+      "keyframe": "344c2577-0cc8-4860-9d27-db7f5ca37258/keyframes/00042.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.005,
+        "smoking_drugs": 0.001,
+        "weapon": 0.0,
+        "nudity": 0.0,
+        "safe": 0.992
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "nudenet_boxes": 0,
+      "scene_start": 41.72,
+      "scene_end": 43.72,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "NSFW classifier only (0.79); no NudeNet box, CLIP nudity share 0.00",
+        "by": "rules (local)"
+      },
+      "segment_id": "SEG-0007",
+      "duration": 1.0,
+      "weight": 5.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 4.102,
+      "action": "skip",
+      "severity_formula": "5.0 x 0.79 x 1.03 x 1.00 = 4.10"
+    }
+  ],
+  "recommendation": {
+    "certificate": "U",
+    "total_severity": 0,
+    "severity_per_10min": 0.0,
+    "category_counts": {},
+    "reasons": [
+      "no objectionable content detected"
+    ],
+    "cut_list": [],
+    "cuts_for_UA": [],
+    "rules": {
+      "cuts_required_segment": 12.0,
+      "adult_only_categories": [
+        "nudity",
+        "gore"
+      ],
+      "adult_total_per10min": 25.0,
+      "ua_total_per10min": 4.0,
+      "adult_strong_abuse_count": 6
+    }
+  },
+  "report_md": "### Verdict\n**Rating: U**  \nThe film contains no objectionable content and is suitable for all audiences. No segments were flagged for removal or alteration.\n\n### Key findings\n- No flagged segments detected.\n\n### Cut list / edits\n- None.\n\n### Advice for producer\n- Continue to maintain the current content standards. No changes are needed to retain the U rating.\n\n### Kids‑Safe mode\n- No muting, blurring, or skipping required.",
+  "written_by": "groq:openai/gpt-oss-120b",
+  "audio_rms_db": [
+    -53.8,
+    -51.7,
+    -49.0,
+    -20.3,
+    -20.9,
+    -22.6,
+    -21.5,
+    -30.8,
+    -48.5,
+    -51.9,
+    -54.8,
+    -20.4,
+    -19.8,
+    -20.8,
+    -19.7,
+    -26.5,
+    -49.0,
+    -61.0,
+    -53.5,
+    -60.5,
+    -15.4,
+    -16.8,
+    -15.8,
+    -14.5,
+    -25.1,
+    -52.9,
+    -48.6,
+    -49.9,
+    -46.0,
+    -15.0,
+    -17.0,
+    -15.0,
+    -16.4,
+    -43.8,
+    -42.2,
+    -48.9,
+    -44.5,
+    -20.4,
+    -20.2,
+    -21.2,
+    -25.8,
+    -47.5,
+    -41.7,
+    -44.1,
+    -44.0,
+    -100.0
+  ],
+  "manifest": {
+    "schema": "kids-safe-manifest/v1",
+    "movie_id": "344c2577-0cc8-4860-9d27-db7f5ca37258",
+    "title": "Reel U",
+    "version": 1,
+    "duration": 45.0,
+    "certificate": "U",
+    "generated_at": "2026-12-03T22:31:23+00:00",
+    "actions": [],
+    "summary": {
+      "mute": 0,
+      "blur": 0,
+      "skip": 0
+    }
+  },
+  "processing_sec_per_hour": 6487.2
+}

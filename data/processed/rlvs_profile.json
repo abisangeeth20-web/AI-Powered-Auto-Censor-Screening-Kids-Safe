@@ -1,0 +1,18 @@
+{
+  "train": {
+    "frames": 7586,
+    "videos": 1366,
+    "violent_videos": 700
+  },
+  "validation": {
+    "frames": 1494,
+    "videos": 293,
+    "violent_videos": 150
+  },
+  "test": {
+    "frames": 1621,
+    "videos": 292,
+    "violent_videos": 150
+  },
+  "video_overlap_train_test": 0
+}

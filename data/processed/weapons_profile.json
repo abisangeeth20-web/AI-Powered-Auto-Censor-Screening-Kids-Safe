@@ -1,0 +1,14 @@
+{
+  "images": {
+    "train": 3761,
+    "test": 465,
+    "val": 440
+  },
+  "classes": [
+    "grenade",
+    "knife",
+    "pistol",
+    "rifle"
+  ],
+  "source": "fcakyon/gun-object-detection (Roboflow, CC BY 4.0)"
+}

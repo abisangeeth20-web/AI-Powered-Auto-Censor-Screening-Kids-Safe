@@ -1,0 +1,538 @@
+{
+  "name": "reel_A_reedit",
+  "file": "reel_A_reedit.mp4",
+  "duration": 58.0,
+  "expected_certificate": "UA",
+  "note": "Re-edit of reel_A: violent footage removed, strong-abuse lines muted",
+  "audio_events": [
+    {
+      "key": "clean_en1",
+      "text": "Welcome back everyone, the train to Chennai leaves at seven tonight.",
+      "label": "clean",
+      "lang": "en",
+      "start": 1,
+      "end": 6.23,
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 1.1,
+          "end": 1.65,
+          "severity": null
+        },
+        {
+          "word": "back",
+          "start": 1.66,
+          "end": 1.99,
+          "severity": null
+        },
+        {
+          "word": "everyone",
+          "start": 2.0,
+          "end": 2.67,
+          "severity": null
+        },
+        {
+          "word": "the",
+          "start": 2.8,
+          "end": 2.92,
+          "severity": null
+        },
+        {
+          "word": "train",
+          "start": 2.94,
+          "end": 3.31,
+          "severity": null
+        },
+        {
+          "word": "to",
+          "start": 3.33,
+          "end": 3.42,
+          "severity": null
+        },
+        {
+          "word": "Chennai",
+          "start": 3.44,
+          "end": 3.83,
+          "severity": null
+        },
+        {
+          "word": "leaves",
+          "start": 3.84,
+          "end": 4.2,
+          "severity": null
+        },
+        {
+          "word": "at",
+          "start": 4.21,
+          "end": 4.38,
+          "severity": null
+        },
+        {
+          "word": "seven",
+          "start": 4.39,
+          "end": 4.78,
+          "severity": null
+        },
+        {
+          "word": "tonight",
+          "start": 4.79,
+          "end": 5.36,
+          "severity": null
+        }
+      ]
+    },
+    {
+      "key": "strong_en1",
+      "text": "Get out of here, you fucking bastard.",
+      "label": "muted",
+      "lang": "en",
+      "start": 8,
+      "end": 11.43,
+      "words": [
+        {
+          "word": "Get",
+          "start": 8.1,
+          "end": 8.34,
+          "severity": null
+        },
+        {
+          "word": "out",
+          "start": 8.36,
+          "end": 8.62,
+          "severity": null
+        },
+        {
+          "word": "of",
+          "start": 8.62,
+          "end": 8.79,
+          "severity": null
+        },
+        {
+          "word": "here",
+          "start": 8.79,
+          "end": 9.14,
+          "severity": null
+        },
+        {
+          "word": "you",
+          "start": 9.35,
+          "end": 9.49,
+          "severity": null
+        },
+        {
+          "word": "fucking",
+          "start": 9.51,
+          "end": 9.93,
+          "severity": "strong"
+        },
+        {
+          "word": "bastard",
+          "start": 9.93,
+          "end": 10.53,
+          "severity": "strong"
+        }
+      ]
+    },
+    {
+      "key": "strong_tanglish",
+      "text": "Otha, thevidiya paiya, ommala, get lost.",
+      "label": "muted",
+      "lang": "en",
+      "start": 13,
+      "end": 17.13,
+      "words": [
+        {
+          "word": "Otha",
+          "start": 13.1,
+          "end": 13.46,
+          "severity": "strong"
+        },
+        {
+          "word": "thevidiya",
+          "start": 13.68,
+          "end": 14.22,
+          "severity": "strong"
+        },
+        {
+          "word": "paiya",
+          "start": 14.22,
+          "end": 14.65,
+          "severity": null
+        },
+        {
+          "word": "ommala",
+          "start": 14.86,
+          "end": 15.4,
+          "severity": "strong"
+        },
+        {
+          "word": "get",
+          "start": 15.51,
+          "end": 15.79,
+          "severity": null
+        },
+        {
+          "word": "lost",
+          "start": 15.79,
+          "end": 16.23,
+          "severity": null
+        }
+      ]
+    },
+    {
+      "key": "mild_en1",
+      "text": "Stop acting like an idiot, you stupid jerk.",
+      "label": "mild",
+      "lang": "en",
+      "start": 19,
+      "end": 23.25,
+      "words": [
+        {
+          "word": "Stop",
+          "start": 19.1,
+          "end": 19.46,
+          "severity": null
+        },
+        {
+          "word": "acting",
+          "start": 19.52,
+          "end": 19.96,
+          "severity": null
+        },
+        {
+          "word": "like",
+          "start": 19.96,
+          "end": 20.27,
+          "severity": null
+        },
+        {
+          "word": "an",
+          "start": 20.35,
+          "end": 20.55,
+          "severity": null
+        },
+        {
+          "word": "idiot",
+          "start": 20.62,
+          "end": 21.07,
+          "severity": "mild"
+        },
+        {
+          "word": "you",
+          "start": 21.27,
+          "end": 21.43,
+          "severity": null
+        },
+        {
+          "word": "stupid",
+          "start": 21.43,
+          "end": 21.88,
+          "severity": "mild"
+        },
+        {
+          "word": "jerk",
+          "start": 21.91,
+          "end": 22.34,
+          "severity": "mild"
+        }
+      ]
+    },
+    {
+      "key": "strong_en2",
+      "text": "Shut the fuck up, you piece of shit.",
+      "label": "muted",
+      "lang": "en",
+      "start": 25,
+      "end": 28.29,
+      "words": [
+        {
+          "word": "Shut",
+          "start": 25.1,
+          "end": 25.49,
+          "severity": null
+        },
+        {
+          "word": "the",
+          "start": 25.5,
+          "end": 25.62,
+          "severity": null
+        },
+        {
+          "word": "fuck",
+          "start": 25.64,
+          "end": 25.93,
+          "severity": "strong"
+        },
+        {
+          "word": "up",
+          "start": 25.94,
+          "end": 26.18,
+          "severity": null
+        },
+        {
+          "word": "you",
+          "start": 26.36,
+          "end": 26.54,
+          "severity": null
+        },
+        {
+          "word": "piece",
+          "start": 26.55,
+          "end": 26.89,
+          "severity": null
+        },
+        {
+          "word": "of",
+          "start": 26.9,
+          "end": 27.02,
+          "severity": null
+        },
+        {
+          "word": "shit",
+          "start": 27.04,
+          "end": 27.43,
+          "severity": "mild"
+        }
+      ]
+    },
+    {
+      "key": "strong_hinglish",
+      "text": "Chup kar madarchod, behenchod saala.",
+      "label": "muted",
+      "lang": "en",
+      "start": 31,
+      "end": 34.53,
+      "words": [
+        {
+          "word": "Chup",
+          "start": 31.1,
+          "end": 31.44,
+          "severity": null
+        },
+        {
+          "word": "kar",
+          "start": 31.45,
+          "end": 31.64,
+          "severity": null
+        },
+        {
+          "word": "madarchod",
+          "start": 31.65,
+          "end": 32.36,
+          "severity": "strong"
+        },
+        {
+          "word": "behenchod",
+          "start": 32.5,
+          "end": 33.12,
+          "severity": "strong"
+        },
+        {
+          "word": "saala",
+          "start": 33.14,
+          "end": 33.65,
+          "severity": "mild"
+        }
+      ]
+    },
+    {
+      "key": "strong_en3",
+      "text": "I will kill you, you son of a bitch.",
+      "label": "muted",
+      "lang": "en",
+      "start": 37,
+      "end": 40.29,
+      "words": [
+        {
+          "word": "I",
+          "start": 37.1,
+          "end": 37.25,
+          "severity": null
+        },
+        {
+          "word": "will",
+          "start": 37.25,
+          "end": 37.51,
+          "severity": null
+        },
+        {
+          "word": "kill",
+          "start": 37.51,
+          "end": 37.73,
+          "severity": "strong"
+        },
+        {
+          "word": "you",
+          "start": 37.74,
+          "end": 37.99,
+          "severity": null
+        },
+        {
+          "word": "you",
+          "start": 38.23,
+          "end": 38.38,
+          "severity": null
+        },
+        {
+          "word": "son",
+          "start": 38.38,
+          "end": 38.7,
+          "severity": null
+        },
+        {
+          "word": "of",
+          "start": 38.77,
+          "end": 38.96,
+          "severity": null
+        },
+        {
+          "word": "a",
+          "start": 38.98,
+          "end": 39.02,
+          "severity": null
+        },
+        {
+          "word": "bitch",
+          "start": 39.02,
+          "end": 39.4,
+          "severity": "strong"
+        }
+      ]
+    },
+    {
+      "key": "mild_tanglish",
+      "text": "Dei loosu, poda naaye, what are you doing here?",
+      "label": "mild",
+      "lang": "en",
+      "start": 43,
+      "end": 47.18,
+      "words": [
+        {
+          "word": "Dei",
+          "start": 43.1,
+          "end": 43.39,
+          "severity": null
+        },
+        {
+          "word": "loosu",
+          "start": 43.44,
+          "end": 43.85,
+          "severity": "mild"
+        },
+        {
+          "word": "poda",
+          "start": 44.06,
+          "end": 44.4,
+          "severity": "mild"
+        },
+        {
+          "word": "naaye",
+          "start": 44.4,
+          "end": 44.76,
+          "severity": "mild"
+        },
+        {
+          "word": "what",
+          "start": 45.04,
+          "end": 45.29,
+          "severity": null
+        },
+        {
+          "word": "are",
+          "start": 45.3,
+          "end": 45.46,
+          "severity": null
+        },
+        {
+          "word": "you",
+          "start": 45.46,
+          "end": 45.59,
+          "severity": null
+        },
+        {
+          "word": "doing",
+          "start": 45.59,
+          "end": 45.92,
+          "severity": null
+        },
+        {
+          "word": "here",
+          "start": 45.92,
+          "end": 46.26,
+          "severity": null
+        }
+      ]
+    },
+    {
+      "key": "clean_en3",
+      "text": "The rabbit found a beautiful butterfly near the old tree.",
+      "label": "clean",
+      "lang": "en",
+      "start": 50,
+      "end": 54.49,
+      "words": [
+        {
+          "word": "The",
+          "start": 50.1,
+          "end": 50.3,
+          "severity": null
+        },
+        {
+          "word": "rabbit",
+          "start": 50.31,
+          "end": 50.73,
+          "severity": null
+        },
+        {
+          "word": "found",
+          "start": 50.74,
+          "end": 51.12,
+          "severity": null
+        },
+        {
+          "word": "a",
+          "start": 51.14,
+          "end": 51.2,
+          "severity": null
+        },
+        {
+          "word": "beautiful",
+          "start": 51.21,
+          "end": 51.79,
+          "severity": null
+        },
+        {
+          "word": "butterfly",
+          "start": 51.8,
+          "end": 52.44,
+          "severity": null
+        },
+        {
+          "word": "near",
+          "start": 52.45,
+          "end": 52.71,
+          "severity": null
+        },
+        {
+          "word": "the",
+          "start": 52.73,
+          "end": 52.85,
+          "severity": null
+        },
+        {
+          "word": "old",
+          "start": 52.86,
+          "end": 53.17,
+          "severity": null
+        },
+        {
+          "word": "tree",
+          "start": 53.19,
+          "end": 53.59,
+          "severity": null
+        }
+      ]
+    }
+  ],
+  "visual_events": []
+}

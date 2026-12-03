@@ -1,0 +1,15 @@
+{
+  "schema": "kids-safe-manifest/v1",
+  "movie_id": "96cb243d-4cc7-4584-b397-79f47baef82d",
+  "title": "Big Buck Bunny 3Min",
+  "version": 1,
+  "duration": 180.0,
+  "certificate": "U",
+  "generated_at": "2026-12-03T22:34:46+00:00",
+  "actions": [],
+  "summary": {
+    "mute": 0,
+    "blur": 0,
+    "skip": 0
+  }
+}

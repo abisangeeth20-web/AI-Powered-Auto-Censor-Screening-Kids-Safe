@@ -1,0 +1,130 @@
+{
+  "table": [
+    {
+      "whisper": "tiny",
+      "test_set": "tts_english",
+      "wer": 0.0972,
+      "n_utterances": 8,
+      "rtf": 1.461
+    },
+    {
+      "whisper": "tiny",
+      "test_set": "tts_tamil",
+      "wer": 0.3939,
+      "n_utterances": 2,
+      "rtf": 1.461
+    },
+    {
+      "whisper": "tiny",
+      "test_set": "tts_hindi",
+      "wer": 1.0,
+      "n_utterances": 1,
+      "rtf": 1.461
+    },
+    {
+      "whisper": "tiny",
+      "test_set": "tts_tanglish",
+      "wer": 0.6,
+      "n_utterances": 2,
+      "rtf": 1.461
+    },
+    {
+      "whisper": "tiny",
+      "test_set": "tts_hinglish",
+      "wer": 1.0,
+      "n_utterances": 1,
+      "rtf": 1.461
+    },
+    {
+      "whisper": "tiny",
+      "test_set": "tears_of_steel_en",
+      "wer": 0.4849,
+      "n_utterances": 76,
+      "rtf": 0.075
+    },
+    {
+      "whisper": "base",
+      "test_set": "tts_english",
+      "wer": 0.0833,
+      "n_utterances": 8,
+      "rtf": 6.763
+    },
+    {
+      "whisper": "base",
+      "test_set": "tts_tamil",
+      "wer": 3.697,
+      "n_utterances": 2,
+      "rtf": 6.763
+    },
+    {
+      "whisper": "base",
+      "test_set": "tts_hindi",
+      "wer": 1.0,
+      "n_utterances": 1,
+      "rtf": 6.763
+    },
+    {
+      "whisper": "base",
+      "test_set": "tts_tanglish",
+      "wer": 0.4667,
+      "n_utterances": 2,
+      "rtf": 6.763
+    },
+    {
+      "whisper": "base",
+      "test_set": "tts_hinglish",
+      "wer": 1.2,
+      "n_utterances": 1,
+      "rtf": 6.763
+    },
+    {
+      "whisper": "base",
+      "test_set": "tears_of_steel_en",
+      "wer": 0.4367,
+      "n_utterances": 76,
+      "rtf": 0.089
+    },
+    {
+      "whisper": "small",
+      "test_set": "tts_english",
+      "wer": 0.0139,
+      "n_utterances": 8,
+      "rtf": 4.231
+    },
+    {
+      "whisper": "small",
+      "test_set": "tts_tamil",
+      "wer": 0.0606,
+      "n_utterances": 2,
+      "rtf": 4.231
+    },
+    {
+      "whisper": "small",
+      "test_set": "tts_hindi",
+      "wer": 0.0667,
+      "n_utterances": 1,
+      "rtf": 4.231
+    },
+    {
+      "whisper": "small",
+      "test_set": "tts_tanglish",
+      "wer": 0.4667,
+      "n_utterances": 2,
+      "rtf": 4.231
+    },
+    {
+      "whisper": "small",
+      "test_set": "tts_hinglish",
+      "wer": 1.0,
+      "n_utterances": 1,
+      "rtf": 4.231
+    },
+    {
+      "whisper": "small",
+      "test_set": "tears_of_steel_en",
+      "wer": 0.3946,
+      "n_utterances": 76,
+      "rtf": 4.795
+    }
+  ]
+}

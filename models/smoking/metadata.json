@@ -1,0 +1,6 @@
+{
+  "deployed": "ensemble_mean",
+  "threshold": 0.24,
+  "yolo_weights": "models/pretrained/smoking_yolo26s.pt (basant18/Smoking-detection-YOLO26s)",
+  "logreg_C": 1.0
+}

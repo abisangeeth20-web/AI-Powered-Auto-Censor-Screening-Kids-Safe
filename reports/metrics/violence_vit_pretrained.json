@@ -1,0 +1,41 @@
+{
+  "model": "vit_pretrained",
+  "threshold": 0.39,
+  "val": {
+    "accuracy": 0.5188,
+    "precision": 0.5155,
+    "recall": 1.0,
+    "f1": 0.6803,
+    "n": 293,
+    "roc_auc": 0.3922,
+    "confusion_matrix": [
+      [
+        2,
+        141
+      ],
+      [
+        0,
+        150
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.4897,
+    "precision": 0.5106,
+    "recall": 0.16,
+    "f1": 0.2437,
+    "n": 292,
+    "roc_auc": 0.4421,
+    "confusion_matrix": [
+      [
+        119,
+        23
+      ],
+      [
+        126,
+        24
+      ]
+    ]
+  },
+  "note": "fine-tuned on full RLVS by its author - likely overlaps our test split (leakage)"
+}

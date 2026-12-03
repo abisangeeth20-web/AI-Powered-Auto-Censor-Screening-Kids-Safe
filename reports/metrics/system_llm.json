@@ -1,0 +1,20 @@
+{
+  "llm_verifier": true,
+  "whisper": "base",
+  "certificate_agreement": 0.857,
+  "movies": 7,
+  "fp_rate_before_verifier": 0.562,
+  "fp_rate_after_verifier": 0.12,
+  "word_timestamp_recall_1s": 0.8,
+  "violent_event_recall_1s": 1.0,
+  "processing_min_per_hour": 37.0,
+  "movie_ids": {
+    "reel_U": "344c2577-0cc8-4860-9d27-db7f5ca37258",
+    "reel_UA": "44a98fb9-573b-44c0-adbf-276baf29c77e",
+    "reel_A": "782034e9-76b7-45e9-aea0-ac08248042ea",
+    "big_buck_bunny_3min": "96cb243d-4cc7-4584-b397-79f47baef82d",
+    "sintel_trailer": "a0a5f91d-8378-4fd0-ab21-8056714daf09",
+    "tears_of_steel": "64db8e25-3926-414f-a3b6-60a539c66aaf",
+    "reel_A_reedit": "22810da3-12f7-45d7-b825-3bfed4183bc6"
+  }
+}

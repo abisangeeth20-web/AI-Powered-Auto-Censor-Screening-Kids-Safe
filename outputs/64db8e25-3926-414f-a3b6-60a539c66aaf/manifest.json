@@ -1,0 +1,663 @@
+{
+  "schema": "kids-safe-manifest/v1",
+  "movie_id": "64db8e25-3926-414f-a3b6-60a539c66aaf",
+  "title": "Tears Of Steel",
+  "version": 1,
+  "duration": 734.167,
+  "certificate": "Cuts required",
+  "generated_at": "2026-12-03T22:42:07+00:00",
+  "actions": [
+    {
+      "start": 23.32,
+      "end": 24.14,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0003"
+      ],
+      "severity": 1.438
+    },
+    {
+      "start": 27.7,
+      "end": 31.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0006"
+      ],
+      "severity": 3.128
+    },
+    {
+      "start": 53.7,
+      "end": 57.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0012"
+      ],
+      "severity": 3.036
+    },
+    {
+      "start": 60.7,
+      "end": 62.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0014"
+      ],
+      "severity": 2.778
+    },
+    {
+      "start": 72.7,
+      "end": 85.3,
+      "action": "blur",
+      "categories": [
+        "violence",
+        "gore"
+      ],
+      "segment_ids": [
+        "SEG-0016",
+        "SEG-0017",
+        "SEG-0019"
+      ],
+      "severity": 9.437
+    },
+    {
+      "start": 92.7,
+      "end": 96.3,
+      "action": "blur",
+      "categories": [
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0021"
+      ],
+      "severity": 7.178
+    },
+    {
+      "start": 116.7,
+      "end": 120.3,
+      "action": "blur",
+      "categories": [
+        "violence",
+        "weapon"
+      ],
+      "segment_ids": [
+        "SEG-0023",
+        "SEG-0024"
+      ],
+      "severity": 8.336
+    },
+    {
+      "start": 124.7,
+      "end": 131.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs",
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0025",
+        "SEG-0026"
+      ],
+      "severity": 8.51
+    },
+    {
+      "start": 134.7,
+      "end": 146.3,
+      "action": "blur",
+      "categories": [
+        "violence",
+        "weapon"
+      ],
+      "segment_ids": [
+        "SEG-0028",
+        "SEG-0030"
+      ],
+      "severity": 8.967
+    },
+    {
+      "start": 161.7,
+      "end": 164.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0033"
+      ],
+      "severity": 3.334
+    },
+    {
+      "start": 192.7,
+      "end": 198.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0035"
+      ],
+      "severity": 3.325
+    },
+    {
+      "start": 201.7,
+      "end": 207.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs",
+        "gore"
+      ],
+      "segment_ids": [
+        "SEG-0038",
+        "SEG-0039"
+      ],
+      "severity": 9.19
+    },
+    {
+      "start": 212.7,
+      "end": 216.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs",
+        "gore"
+      ],
+      "segment_ids": [
+        "SEG-0042",
+        "SEG-0043"
+      ],
+      "severity": 6.832
+    },
+    {
+      "start": 225.7,
+      "end": 235.3,
+      "action": "blur",
+      "categories": [
+        "gore",
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0047",
+        "SEG-0048",
+        "SEG-0049"
+      ],
+      "severity": 7.412
+    },
+    {
+      "start": 238.7,
+      "end": 258.3,
+      "action": "blur",
+      "categories": [
+        "gore",
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0050",
+        "SEG-0051",
+        "SEG-0053"
+      ],
+      "severity": 7.934
+    },
+    {
+      "start": 262.7,
+      "end": 274.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0054"
+      ],
+      "severity": 4.018
+    },
+    {
+      "start": 277.7,
+      "end": 281.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0055"
+      ],
+      "severity": 2.957
+    },
+    {
+      "start": 284.7,
+      "end": 286.3,
+      "action": "blur",
+      "categories": [
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0056"
+      ],
+      "severity": 6.687
+    },
+    {
+      "start": 289.7,
+      "end": 291.3,
+      "action": "blur",
+      "categories": [
+        "gore",
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0058",
+        "SEG-0059"
+      ],
+      "severity": 4.79
+    },
+    {
+      "start": 294.7,
+      "end": 298.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0060"
+      ],
+      "severity": 3.623
+    },
+    {
+      "start": 299.49,
+      "end": 300.09,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0062"
+      ],
+      "severity": 1.706
+    },
+    {
+      "start": 302.7,
+      "end": 308.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0063"
+      ],
+      "severity": 3.801
+    },
+    {
+      "start": 336.7,
+      "end": 341.3,
+      "action": "blur",
+      "categories": [
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0067"
+      ],
+      "severity": 8.262
+    },
+    {
+      "start": 344.7,
+      "end": 347.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0070"
+      ],
+      "severity": 3.443
+    },
+    {
+      "start": 360.07,
+      "end": 360.61,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0073"
+      ],
+      "severity": 1.692
+    },
+    {
+      "start": 368.7,
+      "end": 370.3,
+      "action": "blur",
+      "categories": [
+        "weapon"
+      ],
+      "segment_ids": [
+        "SEG-0075"
+      ],
+      "severity": 1.798
+    },
+    {
+      "start": 371.7,
+      "end": 376.3,
+      "action": "blur",
+      "categories": [
+        "gore",
+        "smoking_drugs",
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0076",
+        "SEG-0077",
+        "SEG-0078"
+      ],
+      "severity": 10.656
+    },
+    {
+      "start": 378.7,
+      "end": 401.3,
+      "action": "blur",
+      "categories": [
+        "gore",
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0080",
+        "SEG-0082"
+      ],
+      "severity": 9.005
+    },
+    {
+      "start": 401.7,
+      "end": 405.3,
+      "action": "blur",
+      "categories": [
+        "gore"
+      ],
+      "segment_ids": [
+        "SEG-0085"
+      ],
+      "severity": 6.534
+    },
+    {
+      "start": 407.7,
+      "end": 415.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs",
+        "gore"
+      ],
+      "segment_ids": [
+        "SEG-0087",
+        "SEG-0088"
+      ],
+      "severity": 10.633
+    },
+    {
+      "start": 410.39,
+      "end": 410.91,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0089"
+      ],
+      "severity": 1.296
+    },
+    {
+      "start": 418.7,
+      "end": 428.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs",
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0090",
+        "SEG-0092"
+      ],
+      "severity": 6.518
+    },
+    {
+      "start": 429.7,
+      "end": 437.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs",
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0093",
+        "SEG-0094"
+      ],
+      "severity": 9.38
+    },
+    {
+      "start": 438.7,
+      "end": 454.3,
+      "action": "blur",
+      "categories": [
+        "violence",
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0095",
+        "SEG-0096"
+      ],
+      "severity": 7.657
+    },
+    {
+      "start": 460.7,
+      "end": 481.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs",
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0098",
+        "SEG-0099",
+        "SEG-0100",
+        "SEG-0101"
+      ],
+      "severity": 12.75
+    },
+    {
+      "start": 482.7,
+      "end": 485.3,
+      "action": "blur",
+      "categories": [
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0102"
+      ],
+      "severity": 6.595
+    },
+    {
+      "start": 491.7,
+      "end": 494.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0104"
+      ],
+      "severity": 3.27
+    },
+    {
+      "start": 497.7,
+      "end": 500.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0105"
+      ],
+      "severity": 2.899
+    },
+    {
+      "start": 502.7,
+      "end": 504.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs",
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0106",
+        "SEG-0107"
+      ],
+      "severity": 6.054
+    },
+    {
+      "start": 506.7,
+      "end": 510.3,
+      "action": "blur",
+      "categories": [
+        "gore",
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0108",
+        "SEG-0109"
+      ],
+      "severity": 10.973
+    },
+    {
+      "start": 517.7,
+      "end": 521.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0110"
+      ],
+      "severity": 3.076
+    },
+    {
+      "start": 524.7,
+      "end": 529.3,
+      "action": "blur",
+      "categories": [
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0111"
+      ],
+      "severity": 7.772
+    },
+    {
+      "start": 541.7,
+      "end": 543.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0113"
+      ],
+      "severity": 2.939
+    },
+    {
+      "start": 552.7,
+      "end": 554.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0114"
+      ],
+      "severity": 2.939
+    },
+    {
+      "start": 556.7,
+      "end": 559.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0115"
+      ],
+      "severity": 3.571
+    },
+    {
+      "start": 561.7,
+      "end": 565.3,
+      "action": "blur",
+      "categories": [
+        "gore"
+      ],
+      "segment_ids": [
+        "SEG-0116"
+      ],
+      "severity": 6.122
+    },
+    {
+      "start": 570.7,
+      "end": 578.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs",
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0117",
+        "SEG-0118"
+      ],
+      "severity": 8.036
+    },
+    {
+      "start": 579.7,
+      "end": 581.3,
+      "action": "blur",
+      "categories": [
+        "gore"
+      ],
+      "segment_ids": [
+        "SEG-0119"
+      ],
+      "severity": 7.254
+    },
+    {
+      "start": 584.7,
+      "end": 586.3,
+      "action": "blur",
+      "categories": [
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0120"
+      ],
+      "severity": 6.928
+    },
+    {
+      "start": 706.7,
+      "end": 731.3,
+      "action": "blur",
+      "categories": [
+        "violence",
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0127",
+        "SEG-0128"
+      ],
+      "severity": 13.738
+    }
+  ],
+  "summary": {
+    "mute": 4,
+    "blur": 46,
+    "skip": 0
+  }
+}

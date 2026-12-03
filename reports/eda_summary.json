@@ -1,0 +1,156 @@
+{
+  "text": {
+    "rows_by_split": {
+      "train": 11799,
+      "val": 2529,
+      "test": 2529
+    },
+    "median_words_by_source": {
+      "dravidian_ta": 9.0,
+      "hasoc_hi": 16.0,
+      "jigsaw_en": 30.0
+    },
+    "lexicon_hit_rate": {
+      "dravidian_ta|0": 0.006,
+      "dravidian_ta|1": 0.073,
+      "hasoc_hi|0": 0.005,
+      "hasoc_hi|1": 0.056,
+      "jigsaw_en|0": 0.018,
+      "jigsaw_en|1": 0.571
+    },
+    "toxic_subtypes_jigsaw": [
+      [
+        "toxic",
+        3291
+      ],
+      [
+        "obscene",
+        1838
+      ],
+      [
+        "insult",
+        1739
+      ],
+      [
+        "severe_toxic",
+        364
+      ],
+      [
+        "identity_hate",
+        313
+      ],
+      [
+        "threat",
+        101
+      ]
+    ],
+    "profile": {
+      "raw_rows": 202386,
+      "raw_by_source": {
+        "dravidian_ta|0": 28618,
+        "dravidian_ta|1": 9283,
+        "hasoc_hi|0": 2390,
+        "hasoc_hi|1": 2524,
+        "jigsaw_en|0": 143346,
+        "jigsaw_en|1": 16225
+      },
+      "raw_nulls": 0,
+      "empty_after_clean_dropped": 15,
+      "label_conflict_texts_dropped": 39,
+      "duplicates_dropped": 1240,
+      "train_rows": 11799,
+      "train_by_source_label": {
+        "dravidian_ta|0": 1750,
+        "dravidian_ta|1": 1750,
+        "hasoc_hi|0": 1651,
+        "hasoc_hi|1": 1748,
+        "jigsaw_en|0": 2450,
+        "jigsaw_en|1": 2450
+      },
+      "val_rows": 2529,
+      "val_by_source_label": {
+        "dravidian_ta|0": 375,
+        "dravidian_ta|1": 375,
+        "hasoc_hi|0": 354,
+        "hasoc_hi|1": 375,
+        "jigsaw_en|0": 525,
+        "jigsaw_en|1": 525
+      },
+      "test_rows": 2529,
+      "test_by_source_label": {
+        "dravidian_ta|0": 375,
+        "dravidian_ta|1": 375,
+        "hasoc_hi|0": 354,
+        "hasoc_hi|1": 375,
+        "jigsaw_en|0": 525,
+        "jigsaw_en|1": 525
+      },
+      "leakage_check_overlap_train_test": 0
+    }
+  },
+  "lexicon": {
+    "terms": 118,
+    "by_language": {
+      "en": 39,
+      "hi-Latn": 30,
+      "ta-Latn": 27,
+      "ta": 12,
+      "hi": 10
+    },
+    "by_severity": {
+      "strong": 74,
+      "mild": 44
+    }
+  },
+  "rlvs": {
+    "train": {
+      "frames": 7586,
+      "videos": 1366,
+      "violent_videos": 700
+    },
+    "validation": {
+      "frames": 1494,
+      "videos": 293,
+      "violent_videos": 150
+    },
+    "test": {
+      "frames": 1621,
+      "videos": 292,
+      "violent_videos": 150
+    },
+    "video_overlap_train_test": 0,
+    "frames_per_clip_test": {
+      "count": 292.0,
+      "mean": 5.55,
+      "std": 7.74,
+      "min": 3.0,
+      "25%": 5.0,
+      "50%": 5.0,
+      "75%": 5.0,
+      "max": 137.0
+    }
+  },
+  "weapons": {
+    "boxes_by_split_class": {
+      "test|grenade": 165,
+      "test|knife": 100,
+      "test|pistol": 114,
+      "test|rifle": 161,
+      "train|grenade": 1413,
+      "train|knife": 845,
+      "train|pistol": 1010,
+      "train|rifle": 1226,
+      "val|grenade": 156,
+      "val|knife": 115,
+      "val|pistol": 109,
+      "val|rifle": 142
+    },
+    "median_box_area": 0.136
+  },
+  "smoking_images": {
+    "train|smoking": 1701,
+    "train|not_smoking": 928,
+    "test|smoking": 188,
+    "test|not_smoking": 103
+  }
+}

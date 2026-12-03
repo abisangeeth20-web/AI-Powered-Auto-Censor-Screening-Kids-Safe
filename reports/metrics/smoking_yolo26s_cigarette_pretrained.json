@@ -1,0 +1,40 @@
+{
+  "model": "yolo26s_cigarette_pretrained",
+  "threshold": 0.1,
+  "val": {
+    "accuracy": 0.566,
+    "precision": 0.8624,
+    "recall": 0.376,
+    "f1": 0.5237,
+    "n": 394,
+    "roc_auc": 0.656,
+    "confusion_matrix": [
+      [
+        129,
+        15
+      ],
+      [
+        156,
+        94
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.5739,
+    "precision": 0.8636,
+    "recall": 0.4043,
+    "f1": 0.5507,
+    "n": 291,
+    "roc_auc": 0.6826,
+    "confusion_matrix": [
+      [
+        91,
+        12
+      ],
+      [
+        112,
+        76
+      ]
+    ]
+  }
+}

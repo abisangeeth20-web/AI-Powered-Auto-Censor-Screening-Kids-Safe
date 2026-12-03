@@ -1,0 +1,43 @@
+whisper,clip,group,reference,hypothesis,wer
+tiny,clean_en1,english,"Welcome back everyone, the train to Chennai leaves at seven tonight.","Welcome back everyone, the train to Chennai leaves at 7 tonight.",0.091
+tiny,clean_en2,english,Please keep your tickets ready and enjoy the journey with your family.,Please keep your tickets ready and enjoy the journey with your family.,0.0
+tiny,clean_en3,english,The rabbit found a beautiful butterfly near the old tree.,The rapid found a beautiful butterfly near the old tree.,0.1
+tiny,clean_ta,tamil,"இன்னைக்கு வானிலை ரொம்ப நல்லா இருக்கு, எல்லாரும் வெளியே போகலாம்.",இன்னைக்கு வாணிலே ரோம்பன அல்லாயிருக்கு எல்லாம் விளையே போகலாம்.,0.24
+tiny,clean_hi,hindi,"आज मौसम बहुत अच्छा है, चलो बाहर घूमने चलते हैं।",today mosam bahot Achya hai chalu bahar gumni chalti hai.,1.0
+tiny,mild_en1,english,"Stop acting like an idiot, you stupid jerk.","Stop acting like an idiot, use to pit jerk.",0.375
+tiny,mild_en2,english,"Damn it, this plan is complete crap.","Dammit, this plan is complete crap.",0.286
+tiny,mild_tanglish,tanglish,"Dei loosu, poda naaye, what are you doing here?","Day Lusu, for the night, what are you doing here?",0.556
+tiny,strong_en1,english,"Get out of here, you fucking bastard.","Get out of here, you fucking bastard.",0.0
+tiny,strong_en2,english,"Shut the fuck up, you piece of shit.","Shut the fuck up, you piece of shit.",0.0
+tiny,strong_en3,english,"I will kill you, you son of a bitch.","I will kill you, you son of a bitch.",0.0
+tiny,strong_tanglish,tanglish,"Otha, thevidiya paiya, ommala, get lost.","Oatha, Thévidea Paya, Omala, Get Lost.",0.667
+tiny,strong_hinglish,hinglish,"Chup kar madarchod, behenchod saala.","Chukkar Madharjoon, Ban Chor Salah.",1.0
+tiny,mild_ta,tamil,"போடா நாயே, நீ ஒரு லூசு.","போடானாயே, நீ ஒருளும் செய்கிறேன்.",0.875
+base,clean_en1,english,"Welcome back everyone, the train to Chennai leaves at seven tonight.","Welcome back everyone, the train to Chennai leaves at 7 to 9.",0.273
+base,clean_en2,english,Please keep your tickets ready and enjoy the journey with your family.,Please keep your tickets ready and enjoy the journey with your family.,0.0
+base,clean_en3,english,The rabbit found a beautiful butterfly near the old tree.,The rabbit found a beautiful butterfly near the old tree.,0.0
+base,clean_ta,tamil,"இன்னைக்கு வானிலை ரொம்ப நல்லா இருக்கு, எல்லாரும் வெளியே போகலாம்.",இன்னைக்கு வானலை மிகவும் நல்லாம் இருக்கு எல்லாரம் வெளியே போகலாம்,0.28
+base,clean_hi,hindi,"आज मौसम बहुत अच्छा है, चलो बाहर घूमने चलते हैं।",آج موسم بہت اچھا ہے چلو بہر گھوم نہیں چلتے ہیں,1.0
+base,mild_en1,english,"Stop acting like an idiot, you stupid jerk.","Stop acting like an idiot, use stupid jerk.",0.125
+base,mild_en2,english,"Damn it, this plan is complete crap.","Dammit, this plan is complete crap.",0.286
+base,mild_tanglish,tanglish,"Dei loosu, poda naaye, what are you doing here?","Dei lusu, po dhanay, what are you doing here?",0.333
+base,strong_en1,english,"Get out of here, you fucking bastard.","Get out of here, you fucking bastard.",0.0
+base,strong_en2,english,"Shut the fuck up, you piece of shit.","Shut the fuck up, you piece of shit.",0.0
+base,strong_en3,english,"I will kill you, you son of a bitch.","I will kill you, you son of a bitch.",0.0
+base,strong_tanglish,tanglish,"Otha, thevidiya paiya, ommala, get lost.","Ota, Thevidya Paya, Omala, Get Lost.",0.667
+base,strong_hinglish,hinglish,"Chup kar madarchod, behenchod saala.","Chupkar Madar Chod, Ben Chod Salah.",1.2
+base,mild_ta,tamil,"போடா நாயே, நீ ஒரு லூசு.","போடான் நாயே, நீ ஒருளுக்கு சே ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ �",14.375
+small,clean_en1,english,"Welcome back everyone, the train to Chennai leaves at seven tonight.","Welcome back everyone, the train to Chennai leaves at 7pm tonight.",0.091
+small,clean_en2,english,Please keep your tickets ready and enjoy the journey with your family.,Please keep your tickets ready and enjoy the journey with your family.,0.0
+small,clean_en3,english,The rabbit found a beautiful butterfly near the old tree.,The rabbit found a beautiful butterfly near the old tree.,0.0
+small,clean_ta,tamil,"இன்னைக்கு வானிலை ரொம்ப நல்லா இருக்கு, எல்லாரும் வெளியே போகலாம்.","இன்றைக்கு வாணிலே ரொம்ப நல்லா இருக்கு, எல்லாரும் வெளியே போகலாம்",0.08
+small,clean_hi,hindi,"आज मौसम बहुत अच्छा है, चलो बाहर घूमने चलते हैं।","आज मोसम बहुत अच्छा है, चलो बाहर गूमने चलते हैं",0.067
+small,mild_en1,english,"Stop acting like an idiot, you stupid jerk.","Stop acting like an idiot, you stupid jerk.",0.0
+small,mild_en2,english,"Damn it, this plan is complete crap.","Damn it, this plan is complete crap.",0.0
+small,mild_tanglish,tanglish,"Dei loosu, poda naaye, what are you doing here?",What are you doing here?,0.444
+small,strong_en1,english,"Get out of here, you fucking bastard.","Get out of here, you fucking bastard!",0.0
+small,strong_en2,english,"Shut the fuck up, you piece of shit.",Shut the fuck up you piece of shit,0.0
+small,strong_en3,english,"I will kill you, you son of a bitch.","I will kill you, you son of a bitch.",0.0
+small,strong_tanglish,tanglish,"Otha, thevidiya paiya, ommala, get lost.","Otha, Thevidya Paya, Omala, Get Lost.",0.5
+small,strong_hinglish,hinglish,"Chup kar madarchod, behenchod saala.","Chhupkar Madarchod, Bihar Chor Salah",1.0
+small,mild_ta,tamil,"போடா நாயே, நீ ஒரு லூசு.","போடா நாயே, நீ ஒரு லுசு.",0.0

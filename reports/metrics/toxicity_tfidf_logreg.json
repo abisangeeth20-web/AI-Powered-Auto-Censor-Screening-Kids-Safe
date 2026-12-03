@@ -1,0 +1,99 @@
+{
+  "model": "tfidf_logreg",
+  "threshold": 0.41,
+  "val": {
+    "accuracy": 0.7936,
+    "precision": 0.7616,
+    "recall": 0.8596,
+    "f1": 0.8077,
+    "n": 2529,
+    "roc_auc": 0.8796,
+    "confusion_matrix": [
+      [
+        911,
+        343
+      ],
+      [
+        179,
+        1096
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.7881,
+    "precision": 0.7468,
+    "recall": 0.8769,
+    "f1": 0.8066,
+    "n": 2529,
+    "roc_auc": 0.8758,
+    "confusion_matrix": [
+      [
+        875,
+        379
+      ],
+      [
+        157,
+        1118
+      ]
+    ]
+  },
+  "test_by_source": {
+    "dravidian_ta": {
+      "accuracy": 0.7507,
+      "precision": 0.6975,
+      "recall": 0.8853,
+      "f1": 0.7803,
+      "n": 750,
+      "roc_auc": 0.8226,
+      "confusion_matrix": [
+        [
+          231,
+          144
+        ],
+        [
+          43,
+          332
+        ]
+      ]
+    },
+    "hasoc_hi": {
+      "accuracy": 0.7106,
+      "precision": 0.679,
+      "recall": 0.8293,
+      "f1": 0.7467,
+      "n": 729,
+      "roc_auc": 0.7827,
+      "confusion_matrix": [
+        [
+          207,
+          147
+        ],
+        [
+          64,
+          311
+        ]
+      ]
+    },
+    "jigsaw_en": {
+      "accuracy": 0.8686,
+      "precision": 0.8437,
+      "recall": 0.9048,
+      "f1": 0.8732,
+      "n": 1050,
+      "roc_auc": 0.9496,
+      "confusion_matrix": [
+        [
+          437,
+          88
+        ],
+        [
+          50,
+          475
+        ]
+      ]
+    }
+  },
+  "best_params": {
+    "C": 1.0
+  }
+}

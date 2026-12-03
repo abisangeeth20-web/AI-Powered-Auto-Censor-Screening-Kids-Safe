@@ -1,0 +1,40 @@
+{
+  "model": "mobilenet_logreg",
+  "threshold": 0.28,
+  "val": {
+    "accuracy": 0.8858,
+    "precision": 0.8897,
+    "recall": 0.936,
+    "f1": 0.9123,
+    "n": 394,
+    "roc_auc": 0.9213,
+    "confusion_matrix": [
+      [
+        115,
+        29
+      ],
+      [
+        16,
+        234
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.7973,
+    "precision": 0.8274,
+    "recall": 0.867,
+    "f1": 0.8468,
+    "n": 291,
+    "roc_auc": 0.8654,
+    "confusion_matrix": [
+      [
+        69,
+        34
+      ],
+      [
+        25,
+        163
+      ]
+    ]
+  }
+}

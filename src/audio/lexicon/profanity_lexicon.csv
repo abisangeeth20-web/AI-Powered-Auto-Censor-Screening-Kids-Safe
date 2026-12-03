@@ -1,0 +1,125 @@
+term,language,severity,note
+fuck,en,strong,
+fucking,en,strong,
+fucker,en,strong,
+motherfucker,en,strong,
+fuck off,en,strong,
+shit,en,mild,
+bullshit,en,mild,
+bitch,en,strong,
+son of a bitch,en,strong,
+bastard,en,strong,
+asshole,en,strong,
+dick,en,strong,
+dickhead,en,strong,
+cunt,en,strong,
+whore,en,strong,
+slut,en,strong,
+prick,en,strong,
+pussy,en,strong,
+cock,en,strong,
+wanker,en,strong,
+retard,en,strong,slur
+nigger,en,strong,slur
+faggot,en,strong,slur
+damn,en,mild,
+goddamn,en,mild,
+hell,en,mild,only flagged in phrases like 'go to hell'
+go to hell,en,mild,
+crap,en,mild,
+jerk,en,mild,
+idiot,en,mild,
+stupid,en,mild,
+moron,en,mild,
+dumbass,en,mild,
+piss off,en,mild,
+shut up,en,mild,
+bloody,en,mild,
+screw you,en,mild,
+kill you,en,strong,threat
+i will kill you,en,strong,threat
+otha,ta-Latn,strong,Tanglish
+ommala,ta-Latn,strong,Tanglish
+oombu,ta-Latn,strong,Tanglish
+punda,ta-Latn,strong,Tanglish
+pundai,ta-Latn,strong,Tanglish
+sunni,ta-Latn,strong,Tanglish
+thevidiya,ta-Latn,strong,Tanglish
+thevdiya,ta-Latn,strong,Tanglish
+koothi,ta-Latn,strong,Tanglish
+otha mavane,ta-Latn,strong,Tanglish
+ommalaoli,ta-Latn,strong,Tanglish
+baadu,ta-Latn,strong,Tanglish
+badu,ta-Latn,strong,Tanglish
+loosu,ta-Latn,mild,Tanglish
+lusu,ta-Latn,mild,Tanglish
+naaye,ta-Latn,mild,Tanglish
+naye,ta-Latn,mild,Tanglish
+poda,ta-Latn,mild,Tanglish (rude 'get lost')
+podi,ta-Latn,mild,Tanglish
+porukki,ta-Latn,mild,Tanglish
+kena,ta-Latn,mild,Tanglish
+kenapayale,ta-Latn,mild,Tanglish
+mutta paiya,ta-Latn,mild,Tanglish
+erumai,ta-Latn,mild,Tanglish
+panni,ta-Latn,mild,Tanglish (pig) - ambiguous with verb 'panni'; needs phrase context
+thayoli,ta-Latn,strong,Tanglish
+ஓத்தா,ta,strong,Tamil script
+ஓம்மால,ta,strong,Tamil script
+தேவடியா,ta,strong,Tamil script
+புண்ட,ta,strong,Tamil script
+கூதி,ta,strong,Tamil script
+சுன்னி,ta,strong,Tamil script
+பாடு,ta,strong,Tamil script (slang sense)
+லூசு,ta,mild,Tamil script
+நாயே,ta,mild,Tamil script
+போடா,ta,mild,Tamil script
+பொறுக்கி,ta,mild,Tamil script
+எருமை,ta,mild,Tamil script
+madarchod,hi-Latn,strong,Hinglish
+behenchod,hi-Latn,strong,Hinglish
+bhenchod,hi-Latn,strong,Hinglish
+bc,hi-Latn,strong,Hinglish abbreviation
+mc,hi-Latn,strong,Hinglish abbreviation
+chutiya,hi-Latn,strong,Hinglish
+chutiye,hi-Latn,strong,Hinglish
+bhosdike,hi-Latn,strong,Hinglish
+bhosdi,hi-Latn,strong,Hinglish
+gaandu,hi-Latn,strong,Hinglish
+gandu,hi-Latn,strong,Hinglish
+randi,hi-Latn,strong,Hinglish
+harami,hi-Latn,strong,Hinglish
+lavde,hi-Latn,strong,Hinglish
+lodu,hi-Latn,strong,Hinglish
+kutta,hi-Latn,mild,Hinglish
+kutte,hi-Latn,mild,Hinglish
+kamina,hi-Latn,mild,Hinglish
+kameene,hi-Latn,mild,Hinglish
+saala,hi-Latn,mild,Hinglish
+saale,hi-Latn,mild,Hinglish
+ullu,hi-Latn,mild,Hinglish
+pagal,hi-Latn,mild,Hinglish
+bewakoof,hi-Latn,mild,Hinglish
+मादरचोद,hi,strong,Devanagari
+बहनचोद,hi,strong,Devanagari
+चूतिया,hi,strong,Devanagari
+भोसड़ी,hi,strong,Devanagari
+गांडू,hi,strong,Devanagari
+रंडी,hi,strong,Devanagari
+हरामी,hi,strong,Devanagari
+कुत्ते,hi,mild,Devanagari
+कमीने,hi,mild,Devanagari
+साला,hi,mild,Devanagari
+mother jodh,hi-Latn,strong,Whisper phonetic spelling of madarchod
+mother chod,hi-Latn,strong,Whisper phonetic spelling of madarchod
+madar chod,hi-Latn,strong,split spelling
+ben jodh,hi-Latn,strong,Whisper phonetic spelling of behenchod
+ben chod,hi-Latn,strong,Whisper phonetic spelling of behenchod
+bhen chod,hi-Latn,strong,split spelling
+behen chod,hi-Latn,strong,split spelling
+chu tiya,hi-Latn,strong,split spelling
+thevidya,ta-Latn,strong,Whisper spelling
+thevdya,ta-Latn,strong,Whisper spelling
+thevidiya paiya,ta-Latn,strong,Tanglish phrase
+otha mavane,ta-Latn,strong,Tanglish phrase
+punda mavane,ta-Latn,strong,Tanglish phrase

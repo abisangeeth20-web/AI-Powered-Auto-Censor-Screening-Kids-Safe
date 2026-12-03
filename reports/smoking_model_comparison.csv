@@ -1,0 +1,4 @@
+model,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,threshold
+ensemble_mean,0.8144,0.8564,0.8564,0.8564,0.8741,0.24
+mobilenet_logreg,0.7973,0.8274,0.867,0.8468,0.8654,0.28
+yolo26s_cigarette_pretrained,0.5739,0.8636,0.4043,0.5507,0.6826,0.1

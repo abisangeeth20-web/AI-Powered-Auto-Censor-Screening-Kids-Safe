@@ -1,0 +1,96 @@
+{
+  "model": "toxic_bert_pretrained",
+  "threshold": 0.1,
+  "val": {
+    "accuracy": 0.743,
+    "precision": 0.8415,
+    "recall": 0.6039,
+    "f1": 0.7032,
+    "n": 2529,
+    "roc_auc": 0.8429,
+    "confusion_matrix": [
+      [
+        1109,
+        145
+      ],
+      [
+        505,
+        770
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.7434,
+    "precision": 0.8323,
+    "recall": 0.6149,
+    "f1": 0.7073,
+    "n": 2529,
+    "roc_auc": 0.8391,
+    "confusion_matrix": [
+      [
+        1096,
+        158
+      ],
+      [
+        491,
+        784
+      ]
+    ]
+  },
+  "test_by_source": {
+    "dravidian_ta": {
+      "accuracy": 0.5627,
+      "precision": 0.5951,
+      "recall": 0.392,
+      "f1": 0.4727,
+      "n": 750,
+      "roc_auc": 0.5989,
+      "confusion_matrix": [
+        [
+          275,
+          100
+        ],
+        [
+          228,
+          147
+        ]
+      ]
+    },
+    "hasoc_hi": {
+      "accuracy": 0.6022,
+      "precision": 0.7607,
+      "recall": 0.3307,
+      "f1": 0.461,
+      "n": 729,
+      "roc_auc": 0.695,
+      "confusion_matrix": [
+        [
+          315,
+          39
+        ],
+        [
+          251,
+          124
+        ]
+      ]
+    },
+    "jigsaw_en": {
+      "accuracy": 0.9705,
+      "precision": 0.9643,
+      "recall": 0.9771,
+      "f1": 0.9707,
+      "n": 1050,
+      "roc_auc": 0.9965,
+      "confusion_matrix": [
+        [
+          506,
+          19
+        ],
+        [
+          12,
+          513
+        ]
+      ]
+    }
+  }
+}

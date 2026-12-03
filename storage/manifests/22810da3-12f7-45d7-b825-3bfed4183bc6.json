@@ -1,0 +1,53 @@
+{
+  "schema": "kids-safe-manifest/v1",
+  "movie_id": "22810da3-12f7-45d7-b825-3bfed4183bc6",
+  "title": "Reel A",
+  "version": 2,
+  "duration": 58.0,
+  "certificate": "UA",
+  "generated_at": "2026-12-03T22:42:30+00:00",
+  "actions": [
+    {
+      "start": 20.45,
+      "end": 21.11,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0006"
+      ],
+      "severity": 1.771
+    },
+    {
+      "start": 21.35,
+      "end": 22.39,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0007",
+        "SEG-0008"
+      ],
+      "severity": 1.773
+    },
+    {
+      "start": 43.31,
+      "end": 44.09,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0011"
+      ],
+      "severity": 1.436
+    }
+  ],
+  "summary": {
+    "mute": 3,
+    "blur": 0,
+    "skip": 0
+  }
+}

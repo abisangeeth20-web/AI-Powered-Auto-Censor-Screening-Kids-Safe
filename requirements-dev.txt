@@ -1,0 +1,8 @@
+# Training / evaluation / notebook extras (on top of requirements.txt)
+-r requirements.txt
+datasets==5.2.0
+edge-tts==7.4.2
+seaborn==0.13.2
+nbconvert==7.17.2
+nbformat==5.11.1
+ipykernel==7.4.0

@@ -1,0 +1,13 @@
+{
+  "arch": {
+    "in_dim": 960,
+    "hidden": 128,
+    "layers": 1,
+    "dropout": 0.3
+  },
+  "threshold": 0.59,
+  "window_sec": 5,
+  "backbone": "torchvision mobilenet_v3_large IMAGENET1K_V2 (frozen)",
+  "fps": 1,
+  "train_data": "RLVS (1 fps frames, flip + brightness augmentation)"
+}

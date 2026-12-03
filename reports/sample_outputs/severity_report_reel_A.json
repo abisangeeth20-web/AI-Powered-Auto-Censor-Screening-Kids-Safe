@@ -1,0 +1,659 @@
+{
+  "movie": "Reel A",
+  "recommendation": {
+    "certificate": "A",
+    "total_severity": 59.47,
+    "severity_per_10min": 59.47,
+    "category_counts": {
+      "strong_abuse": 5,
+      "mild_abuse": 5,
+      "violence": 1,
+      "smoking_drugs": 2,
+      "weapon": 1
+    },
+    "reasons": [
+      "total severity 59.5 per 10 min (>= 25.0)",
+      "smoking/drug scenes need a statutory health warning"
+    ],
+    "cut_list": [],
+    "cuts_for_UA": [
+      {
+        "segment_id": "SEG-0002",
+        "category": "strong_abuse",
+        "start": 9.41,
+        "end": 10.030000000000001,
+        "severity_score": 8.116,
+        "word": "fucking",
+        "action": "mute"
+      },
+      {
+        "segment_id": "SEG-0018",
+        "category": "strong_abuse",
+        "start": 45.54,
+        "end": 46.04,
+        "severity_score": 8.125,
+        "word": "fuck",
+        "action": "mute"
+      },
+      {
+        "segment_id": "SEG-0019",
+        "category": "strong_abuse",
+        "start": 46.9,
+        "end": 47.58,
+        "severity_score": 8.173,
+        "word": "shit.",
+        "action": "mute"
+      },
+      {
+        "segment_id": "SEG-0024",
+        "category": "strong_abuse",
+        "start": 56.96,
+        "end": 58.22,
+        "severity_score": 8.178,
+        "word": "I will kill you,",
+        "action": "mute"
+      },
+      {
+        "segment_id": "SEG-0025",
+        "category": "strong_abuse",
+        "start": 58.28,
+        "end": 59.58,
+        "severity_score": 8.188,
+        "word": "son of a bitch.",
+        "action": "mute"
+      }
+    ],
+    "rules": {
+      "cuts_required_segment": 12.0,
+      "adult_only_categories": [
+        "nudity",
+        "gore"
+      ],
+      "adult_total_per10min": 25.0,
+      "ua_total_per10min": 4.0,
+      "adult_strong_abuse_count": 6
+    }
+  },
+  "segments": [
+    {
+      "segment_id": "SEG-0001",
+      "category": "weapon",
+      "source": "vision",
+      "start": 7.0,
+      "end": 10.0,
+      "confidence": 0.539,
+      "duration_factor": 1.1,
+      "frequency_factor": 1.0,
+      "severity_score": 1.186,
+      "severity_formula": "2.0 x 0.54 x 1.10 x 1.00 = 1.19",
+      "action": "blur",
+      "status": "dismissed",
+      "word": null,
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.01) and detector peak 0.66 < 0.8",
+        "by": "clip pre-filter"
+      }
+    },
+    {
+      "segment_id": "SEG-0002",
+      "category": "strong_abuse",
+      "source": "audio",
+      "start": 9.41,
+      "end": 10.030000000000001,
+      "confidence": 0.994,
+      "duration_factor": 1.021,
+      "frequency_factor": 2.0,
+      "severity_score": 8.116,
+      "severity_formula": "4.0 x 0.99 x 1.02 x 2.00 = 8.12",
+      "action": "mute",
+      "status": "verified",
+      "word": "fucking",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Explicit f‑word",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0003",
+      "category": "mild_abuse",
+      "source": "audio",
+      "start": 9.73,
+      "end": 10.51,
+      "confidence": 0.994,
+      "duration_factor": 1.026,
+      "frequency_factor": 2.0,
+      "severity_score": 2.04,
+      "severity_formula": "1.0 x 0.99 x 1.03 x 2.00 = 2.04",
+      "action": "mute",
+      "status": "verified",
+      "word": "bastard.",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insulting term",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0004",
+      "category": "smoking_drugs",
+      "source": "vision",
+      "start": 12.0,
+      "end": 13.0,
+      "confidence": 0.567,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.172,
+      "severity_formula": "2.0 x 0.57 x 1.03 x 1.00 = 1.17",
+      "action": "blur",
+      "status": "dismissed",
+      "word": null,
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', smoking_drugs share 0.01) and detector peak 0.57 < 0.8",
+        "by": "clip pre-filter"
+      }
+    },
+    {
+      "segment_id": "SEG-0005",
+      "category": "strong_abuse",
+      "source": "audio",
+      "start": 12.75,
+      "end": 13.65,
+      "confidence": 0.95,
+      "duration_factor": 1.03,
+      "frequency_factor": 1.0,
+      "severity_score": 3.914,
+      "severity_formula": "4.0 x 0.95 x 1.03 x 1.00 = 3.91",
+      "action": "mute",
+      "status": "dismissed",
+      "word": "Ota,",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Likely a name",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0006",
+      "category": "strong_abuse",
+      "source": "audio",
+      "start": 13.65,
+      "end": 14.43,
+      "confidence": 0.95,
+      "duration_factor": 1.026,
+      "frequency_factor": 1.0,
+      "severity_score": 3.899,
+      "severity_formula": "4.0 x 0.95 x 1.03 x 1.00 = 3.90",
+      "action": "mute",
+      "status": "dismissed",
+      "word": "Thevidya",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Likely a name",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0007",
+      "category": "strong_abuse",
+      "source": "audio",
+      "start": 14.87,
+      "end": 15.47,
+      "confidence": 0.95,
+      "duration_factor": 1.02,
+      "frequency_factor": 1.0,
+      "severity_score": 3.876,
+      "severity_formula": "4.0 x 0.95 x 1.02 x 1.00 = 3.88",
+      "action": "mute",
+      "status": "dismissed",
+      "word": "Omala,",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Likely a name",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0008",
+      "category": "smoking_drugs",
+      "source": "vision",
+      "start": 16.0,
+      "end": 17.0,
+      "confidence": 0.617,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.275,
+      "severity_formula": "2.0 x 0.62 x 1.03 x 1.00 = 1.27",
+      "action": "blur",
+      "status": "dismissed",
+      "word": null,
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP disagrees (smoking_drugs share 0.08, top label 'a frame from an animated cartoon')",
+        "by": "rules"
+      }
+    },
+    {
+      "segment_id": "SEG-0009",
+      "category": "weapon",
+      "source": "vision",
+      "start": 16.0,
+      "end": 18.0,
+      "confidence": 0.458,
+      "duration_factor": 1.067,
+      "frequency_factor": 1.0,
+      "severity_score": 0.977,
+      "severity_formula": "2.0 x 0.46 x 1.07 x 1.00 = 0.98",
+      "action": "blur",
+      "status": "dismissed",
+      "word": null,
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.04) and detector peak 0.52 < 0.8",
+        "by": "clip pre-filter"
+      }
+    },
+    {
+      "segment_id": "SEG-0010",
+      "category": "violence",
+      "source": "vision",
+      "start": 18.0,
+      "end": 38.0,
+      "confidence": 0.985,
+      "duration_factor": 1.667,
+      "frequency_factor": 1.0,
+      "severity_score": 4.925,
+      "severity_formula": "3.0 x 0.98 x 1.67 x 1.00 = 4.92",
+      "action": "blur",
+      "status": "verified",
+      "word": null,
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "CLIP agrees (violence share 1.00)",
+        "by": "rules"
+      }
+    },
+    {
+      "segment_id": "SEG-0011",
+      "category": "smoking_drugs",
+      "source": "vision",
+      "start": 22.0,
+      "end": 28.0,
+      "confidence": 0.554,
+      "duration_factor": 1.2,
+      "frequency_factor": 1.25,
+      "severity_score": 1.662,
+      "severity_formula": "2.0 x 0.55 x 1.20 x 1.25 = 1.66",
+      "action": "blur",
+      "status": "verified",
+      "word": null,
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "CLIP agrees (smoking_drugs share 0.94)",
+        "by": "rules"
+      }
+    },
+    {
+      "segment_id": "SEG-0012",
+      "category": "weapon",
+      "source": "vision",
+      "start": 29.0,
+      "end": 30.0,
+      "confidence": 0.413,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.854,
+      "severity_formula": "2.0 x 0.41 x 1.03 x 1.00 = 0.85",
+      "action": "blur",
+      "status": "verified",
+      "word": null,
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "CLIP agrees (weapon share 0.33)",
+        "by": "rules"
+      }
+    },
+    {
+      "segment_id": "SEG-0013",
+      "category": "smoking_drugs",
+      "source": "vision",
+      "start": 34.0,
+      "end": 38.0,
+      "confidence": 0.528,
+      "duration_factor": 1.133,
+      "frequency_factor": 1.25,
+      "severity_score": 1.496,
+      "severity_formula": "2.0 x 0.53 x 1.13 x 1.25 = 1.50",
+      "action": "blur",
+      "status": "verified",
+      "word": null,
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "CLIP agrees (smoking_drugs share 0.73)",
+        "by": "rules"
+      }
+    },
+    {
+      "segment_id": "SEG-0014",
+      "category": "weapon",
+      "source": "vision",
+      "start": 39.0,
+      "end": 40.0,
+      "confidence": 0.629,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.3,
+      "severity_formula": "2.0 x 0.63 x 1.03 x 1.00 = 1.30",
+      "action": "blur",
+      "status": "dismissed",
+      "word": null,
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.00) and detector peak 0.63 < 0.8",
+        "by": "clip pre-filter"
+      }
+    },
+    {
+      "segment_id": "SEG-0015",
+      "category": "mild_abuse",
+      "source": "audio",
+      "start": 40.45,
+      "end": 41.11,
+      "confidence": 0.99,
+      "duration_factor": 1.022,
+      "frequency_factor": 2.0,
+      "severity_score": 2.024,
+      "severity_formula": "1.0 x 0.99 x 1.02 x 2.00 = 2.02",
+      "action": "mute",
+      "status": "verified",
+      "word": "idiot,",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insult",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0016",
+      "category": "mild_abuse",
+      "source": "audio",
+      "start": 41.35,
+      "end": 41.99,
+      "confidence": 0.99,
+      "duration_factor": 1.021,
+      "frequency_factor": 2.0,
+      "severity_score": 2.022,
+      "severity_formula": "1.0 x 0.99 x 1.02 x 2.00 = 2.02",
+      "action": "mute",
+      "status": "verified",
+      "word": "stupid",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insult",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0017",
+      "category": "mild_abuse",
+      "source": "audio",
+      "start": 41.690000000000005,
+      "end": 42.39,
+      "confidence": 0.99,
+      "duration_factor": 1.023,
+      "frequency_factor": 2.0,
+      "severity_score": 2.026,
+      "severity_formula": "1.0 x 0.99 x 1.02 x 2.00 = 2.03",
+      "action": "mute",
+      "status": "verified",
+      "word": "jerk.",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insult",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0018",
+      "category": "strong_abuse",
+      "source": "audio",
+      "start": 45.54,
+      "end": 46.04,
+      "confidence": 0.999,
+      "duration_factor": 1.017,
+      "frequency_factor": 2.0,
+      "severity_score": 8.125,
+      "severity_formula": "4.0 x 1.00 x 1.02 x 2.00 = 8.12",
+      "action": "mute",
+      "status": "verified",
+      "word": "fuck",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Explicit profanity",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0019",
+      "category": "strong_abuse",
+      "source": "audio",
+      "start": 46.9,
+      "end": 47.58,
+      "confidence": 0.999,
+      "duration_factor": 1.023,
+      "frequency_factor": 2.0,
+      "severity_score": 8.173,
+      "severity_formula": "4.0 x 1.00 x 1.02 x 2.00 = 8.17",
+      "action": "mute",
+      "status": "verified",
+      "word": "shit.",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Explicit profanity",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0020",
+      "category": "smoking_drugs",
+      "source": "vision",
+      "start": 47.0,
+      "end": 48.0,
+      "confidence": 0.468,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.967,
+      "severity_formula": "2.0 x 0.47 x 1.03 x 1.00 = 0.97",
+      "action": "blur",
+      "status": "dismissed",
+      "word": null,
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', smoking_drugs share 0.01) and detector peak 0.47 < 0.8",
+        "by": "clip pre-filter"
+      }
+    },
+    {
+      "segment_id": "SEG-0021",
+      "category": "weapon",
+      "source": "vision",
+      "start": 50.0,
+      "end": 51.0,
+      "confidence": 0.421,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.87,
+      "severity_formula": "2.0 x 0.42 x 1.03 x 1.00 = 0.87",
+      "action": "blur",
+      "status": "dismissed",
+      "word": null,
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.00) and detector peak 0.42 < 0.8",
+        "by": "clip pre-filter"
+      }
+    },
+    {
+      "segment_id": "SEG-0022",
+      "category": "strong_abuse",
+      "source": "audio",
+      "start": 51.61,
+      "end": 52.53,
+      "confidence": 0.95,
+      "duration_factor": 1.031,
+      "frequency_factor": 1.0,
+      "severity_score": 3.917,
+      "severity_formula": "4.0 x 0.95 x 1.03 x 1.00 = 3.92",
+      "action": "mute",
+      "status": "dismissed",
+      "word": "Mother Jodh,",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Personal name",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0023",
+      "category": "strong_abuse",
+      "source": "audio",
+      "start": 52.51,
+      "end": 53.309999999999995,
+      "confidence": 0.95,
+      "duration_factor": 1.027,
+      "frequency_factor": 1.0,
+      "severity_score": 3.901,
+      "severity_formula": "4.0 x 0.95 x 1.03 x 1.00 = 3.90",
+      "action": "mute",
+      "status": "dismissed",
+      "word": "Ben Jodh,",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "Personal name",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0024",
+      "category": "strong_abuse",
+      "source": "audio",
+      "start": 56.96,
+      "end": 58.22,
+      "confidence": 0.981,
+      "duration_factor": 1.042,
+      "frequency_factor": 2.0,
+      "severity_score": 8.178,
+      "severity_formula": "4.0 x 0.98 x 1.04 x 2.00 = 8.18",
+      "action": "mute",
+      "status": "verified",
+      "word": "I will kill you,",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Direct threat",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0025",
+      "category": "strong_abuse",
+      "source": "audio",
+      "start": 58.28,
+      "end": 59.58,
+      "confidence": 0.981,
+      "duration_factor": 1.043,
+      "frequency_factor": 2.0,
+      "severity_score": 8.188,
+      "severity_formula": "4.0 x 0.98 x 1.04 x 2.00 = 8.19",
+      "action": "mute",
+      "status": "verified",
+      "word": "son of a bitch.",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Severe insult",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0026",
+      "category": "nudity",
+      "source": "vision",
+      "start": 60.0,
+      "end": 61.0,
+      "confidence": 0.876,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 4.526,
+      "severity_formula": "5.0 x 0.88 x 1.03 x 1.00 = 4.53",
+      "action": "skip",
+      "status": "dismissed",
+      "word": null,
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "NSFW classifier only (0.88); no NudeNet box, CLIP nudity share 0.00",
+        "by": "rules (local)"
+      }
+    },
+    {
+      "segment_id": "SEG-0027",
+      "category": "mild_abuse",
+      "source": "audio",
+      "start": 63.31,
+      "end": 64.09,
+      "confidence": 0.8,
+      "duration_factor": 1.026,
+      "frequency_factor": 2.0,
+      "severity_score": 1.642,
+      "severity_formula": "1.0 x 0.80 x 1.03 x 2.00 = 1.64",
+      "action": "mute",
+      "status": "verified",
+      "word": "lusu,",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Tamil insult word",
+        "by": "groq:openai/gpt-oss-120b"
+      }
+    },
+    {
+      "segment_id": "SEG-0028",
+      "category": "weapon",
+      "source": "vision",
+      "start": 65.0,
+      "end": 66.0,
+      "confidence": 0.457,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.944,
+      "severity_formula": "2.0 x 0.46 x 1.03 x 1.00 = 0.94",
+      "action": "blur",
+      "status": "dismissed",
+      "word": null,
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.01) and detector peak 0.46 < 0.8",
+        "by": "clip pre-filter"
+      }
+    },
+    {
+      "segment_id": "SEG-0029",
+      "category": "smoking_drugs",
+      "source": "vision",
+      "start": 75.0,
+      "end": 76.0,
+      "confidence": 0.469,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.969,
+      "severity_formula": "2.0 x 0.47 x 1.03 x 1.00 = 0.97",
+      "action": "blur",
+      "status": "dismissed",
+      "word": null,
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', smoking_drugs share 0.02) and detector peak 0.47 < 0.8",
+        "by": "clip pre-filter"
+      }
+    }
+  ]
+}

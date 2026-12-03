@@ -1,0 +1,9 @@
+* text=auto
+*.pdf binary
+*.pt binary
+*.joblib binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.db binary
+*.npz binary

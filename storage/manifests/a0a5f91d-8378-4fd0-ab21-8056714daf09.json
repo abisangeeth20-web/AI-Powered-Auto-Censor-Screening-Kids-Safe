@@ -1,0 +1,40 @@
+{
+  "schema": "kids-safe-manifest/v1",
+  "movie_id": "a0a5f91d-8378-4fd0-ab21-8056714daf09",
+  "title": "Sintel Trailer",
+  "version": 1,
+  "duration": 52.208,
+  "certificate": "UA",
+  "generated_at": "2026-12-03T22:35:22+00:00",
+  "actions": [
+    {
+      "start": 1.7,
+      "end": 10.3,
+      "action": "blur",
+      "categories": [
+        "violence"
+      ],
+      "segment_ids": [
+        "SEG-0001"
+      ],
+      "severity": 2.877
+    },
+    {
+      "start": 16.7,
+      "end": 18.3,
+      "action": "blur",
+      "categories": [
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0002"
+      ],
+      "severity": 1.083
+    }
+  ],
+  "summary": {
+    "mute": 0,
+    "blur": 2,
+    "skip": 0
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "name": "reel_UA",
+  "file": "reel_UA.mp4",
+  "duration": 55.0,
+  "expected_certificate": "UA",
+  "note": "Mild language (EN/Tanglish/TA) + 10 s real-life fight footage",
+  "audio_events": [
+    {
+      "key": "clean_en1",
+      "text": "Welcome back everyone, the train to Chennai leaves at seven tonight.",
+      "label": "clean",
+      "lang": "en",
+      "start": 2,
+      "end": 7.23,
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 2.1,
+          "end": 2.65,
+          "severity": null
+        },
+        {
+          "word": "back",
+          "start": 2.66,
+          "end": 2.99,
+          "severity": null
+        },
+        {
+          "word": "everyone",
+          "start": 3.0,
+          "end": 3.67,
+          "severity": null
+        },
+        {
+          "word": "the",
+          "start": 3.8,
+          "end": 3.92,
+          "severity": null
+        },
+        {
+          "word": "train",
+          "start": 3.94,
+          "end": 4.31,
+          "severity": null
+        },
+        {
+          "word": "to",
+          "start": 4.33,
+          "end": 4.42,
+          "severity": null
+        },
+        {
+          "word": "Chennai",
+          "start": 4.44,
+          "end": 4.83,
+          "severity": null
+        },
+        {
+          "word": "leaves",
+          "start": 4.84,
+          "end": 5.2,
+          "severity": null
+        },
+        {
+          "word": "at",
+          "start": 5.21,
+          "end": 5.38,
+          "severity": null
+        },
+        {
+          "word": "seven",
+          "start": 5.39,
+          "end": 5.78,
+          "severity": null
+        },
+        {
+          "word": "tonight",
+          "start": 5.79,
+          "end": 6.36,
+          "severity": null
+        }
+      ]
+    },
+    {
+      "key": "mild_en1",
+      "text": "Stop acting like an idiot, you stupid jerk.",
+      "label": "mild",
+      "lang": "en",
+      "start": 9,
+      "end": 13.25,
+      "words": [
+        {
+          "word": "Stop",
+          "start": 9.1,
+          "end": 9.46,
+          "severity": null
+        },
+        {
+          "word": "acting",
+          "start": 9.53,
+          "end": 9.96,
+          "severity": null
+        },
+        {
+          "word": "like",
+          "start": 9.96,
+          "end": 10.28,
+          "severity": null
+        },
+        {
+          "word": "an",
+          "start": 10.35,
+          "end": 10.55,
+          "severity": null
+        },
+        {
+          "word": "idiot",
+          "start": 10.62,
+          "end": 11.07,
+          "severity": "mild"
+        },
+        {
+          "word": "you",
+          "start": 11.28,
+          "end": 11.43,
+          "severity": null
+        },
+        {
+          "word": "stupid",
+          "start": 11.43,
+          "end": 11.88,
+          "severity": "mild"
+        },
+        {
+          "word": "jerk",
+          "start": 11.91,
+          "end": 12.34,
+          "severity": "mild"
+        }
+      ]
+    },
+    {
+      "key": "mild_tanglish",
+      "text": "Dei loosu, poda naaye, what are you doing here?",
+      "label": "mild",
+      "lang": "en",
+      "start": 15,
+      "end": 19.18,
+      "words": [
+        {
+          "word": "Dei",
+          "start": 15.1,
+          "end": 15.39,
+          "severity": null
+        },
+        {
+          "word": "loosu",
+          "start": 15.44,
+          "end": 15.85,
+          "severity": "mild"
+        },
+        {
+          "word": "poda",
+          "start": 16.06,
+          "end": 16.4,
+          "severity": "mild"
+        },
+        {
+          "word": "naaye",
+          "start": 16.4,
+          "end": 16.76,
+          "severity": "mild"
+        },
+        {
+          "word": "what",
+          "start": 17.04,
+          "end": 17.29,
+          "severity": null
+        },
+        {
+          "word": "are",
+          "start": 17.3,
+          "end": 17.46,
+          "severity": null
+        },
+        {
+          "word": "you",
+          "start": 17.46,
+          "end": 17.59,
+          "severity": null
+        },
+        {
+          "word": "doing",
+          "start": 17.59,
+          "end": 17.93,
+          "severity": null
+        },
+        {
+          "word": "here",
+          "start": 17.93,
+          "end": 18.26,
+          "severity": null
+        }
+      ]
+    },
+    {
+      "key": "mild_en2",
+      "text": "Damn it, this plan is complete crap.",
+      "label": "mild",
+      "lang": "en",
+      "start": 33,
+      "end": 36.7,
+      "words": [
+        {
+          "word": "Damn",
+          "start": 33.1,
+          "end": 33.51,
+          "severity": "mild"
+        },
+        {
+          "word": "it",
+          "start": 33.52,
+          "end": 33.77,
+          "severity": null
+        },
+        {
+          "word": "this",
+          "start": 33.98,
+          "end": 34.27,
+          "severity": null
+        },
+        {
+          "word": "plan",
+          "start": 34.29,
+          "end": 34.65,
+          "severity": null
+        },
+        {
+          "word": "is",
+          "start": 34.66,
+          "end": 34.83,
+          "severity": null
+        },
+        {
+          "word": "complete",
+          "start": 34.84,
+          "end": 35.34,
+          "severity": null
+        },
+        {
+          "word": "crap",
+          "start": 35.35,
+          "end": 35.81,
+          "severity": "mild"
+        }
+      ]
+    },
+    {
+      "key": "mild_ta",
+      "text": "போடா நாயே, நீ ஒரு லூசு.",
+      "label": "mild",
+      "lang": "ta",
+      "start": 40,
+      "end": 42.38,
+      "words": [
+        {
+          "word": "போடா",
+          "start": 40.1,
+          "end": 40.46,
+          "severity": "mild"
+        },
+        {
+          "word": "நாயே",
+          "start": 40.48,
+          "end": 41.02,
+          "severity": "mild"
+        },
+        {
+          "word": "நீ",
+          "start": 41.2,
+          "end": 41.4,
+          "severity": null
+        },
+        {
+          "word": "ஒரு",
+          "start": 41.41,
+          "end": 41.69,
+          "severity": null
+        },
+        {
+          "word": "லூசு",
+          "start": 41.7,
+          "end": 42.21,
+          "severity": "mild"
+        }
+      ]
+    },
+    {
+      "key": "clean_en2",
+      "text": "Please keep your tickets ready and enjoy the journey with your family.",
+      "label": "clean",
+      "lang": "en",
+      "start": 47,
+      "end": 52.33,
+      "words": [
+        {
+          "word": "Please",
+          "start": 47.1,
+          "end": 47.41,
+          "severity": null
+        },
+        {
+          "word": "keep",
+          "start": 47.41,
+          "end": 47.71,
+          "severity": null
+        },
+        {
+          "word": "your",
+          "start": 47.71,
+          "end": 48.01,
+          "severity": null
+        },
+        {
+          "word": "tickets",
+          "start": 48.01,
+          "end": 48.46,
+          "severity": null
+        },
+        {
+          "word": "ready",
+          "start": 48.46,
+          "end": 48.89,
+          "severity": null
+        },
+        {
+          "word": "and",
+          "start": 48.99,
+          "end": 49.24,
+          "severity": null
+        },
+        {
+          "word": "enjoy",
+          "start": 49.27,
+          "end": 49.73,
+          "severity": null
+        },
+        {
+          "word": "the",
+          "start": 49.73,
+          "end": 49.88,
+          "severity": null
+        },
+        {
+          "word": "journey",
+          "start": 49.88,
+          "end": 50.4,
+          "severity": null
+        },
+        {
+          "word": "with",
+          "start": 50.4,
+          "end": 50.66,
+          "severity": null
+        },
+        {
+          "word": "your",
+          "start": 50.66,
+          "end": 50.94,
+          "severity": null
+        },
+        {
+          "word": "family",
+          "start": 50.94,
+          "end": 51.44,
+          "severity": null
+        }
+      ]
+    }
+  ],
+  "visual_events": [
+    {
+      "category": "violence",
+      "start": 20.0,
+      "end": 30.0
+    }
+  ]
+}

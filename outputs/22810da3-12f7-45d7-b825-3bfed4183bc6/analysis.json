@@ -1,0 +1,899 @@
+{
+  "movie": {
+    "id": "22810da3-12f7-45d7-b825-3bfed4183bc6",
+    "title": "Reel A",
+    "version": 2,
+    "parent_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+    "duration": 58.0,
+    "sha256": "9759ef56020f20732f59392bab0b9a3fb068ba1ca3444541b30b3164e357e749",
+    "file_name": "reel_A_reedit.mp4",
+    "language": "en",
+    "s3_key": "raw/22810da3-12f7-45d7-b825-3bfed4183bc6/reel_A_reedit.mp4"
+  },
+  "video_path": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\data\\samples\\reel_A_reedit.mp4",
+  "work_dir": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\outputs\\22810da3-12f7-45d7-b825-3bfed4183bc6",
+  "info": {
+    "path": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\data\\samples\\reel_A_reedit.mp4",
+    "duration": 58.0,
+    "fps": 25.0,
+    "width": 640,
+    "height": 360,
+    "frames": 1450,
+    "has_audio": true,
+    "sha256": "9759ef56020f20732f59392bab0b9a3fb068ba1ca3444541b30b3164e357e749"
+  },
+  "wav_path": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\outputs\\22810da3-12f7-45d7-b825-3bfed4183bc6\\audio.wav",
+  "scenes": [
+    [
+      0.0,
+      5.76
+    ],
+    [
+      5.76,
+      10.4
+    ],
+    [
+      10.4,
+      11.8
+    ],
+    [
+      11.8,
+      12.76
+    ],
+    [
+      12.76,
+      15.56
+    ],
+    [
+      15.56,
+      17.28
+    ],
+    [
+      17.28,
+      18.0
+    ],
+    [
+      18.0,
+      23.88
+    ],
+    [
+      23.88,
+      25.44
+    ],
+    [
+      25.44,
+      28.08
+    ],
+    [
+      28.08,
+      33.32
+    ],
+    [
+      33.32,
+      36.56
+    ],
+    [
+      36.56,
+      39.28
+    ],
+    [
+      39.28,
+      41.68
+    ],
+    [
+      41.68,
+      42.68
+    ],
+    [
+      42.68,
+      43.84
+    ],
+    [
+      43.84,
+      46.64
+    ],
+    [
+      46.64,
+      50.8
+    ],
+    [
+      50.8,
+      52.48
+    ],
+    [
+      52.48,
+      53.96
+    ],
+    [
+      53.96,
+      55.32
+    ],
+    [
+      55.32,
+      57.96
+    ],
+    [
+      57.96,
+      58.0
+    ]
+  ],
+  "audio": {
+    "segments": [],
+    "flags": [],
+    "words": [],
+    "language": "en"
+  },
+  "vision": {
+    "frame_hashes": [
+      "4573963076661936128",
+      "4573967440348708864",
+      "2251165494311733248",
+      "4575023383070197760",
+      "4548001304404115456",
+      "4548001304237115392",
+      "9187126640609648640",
+      "9187126640609648640",
+      "9187126640609648640",
+      "9187126640341213184",
+      "9187109048423604224",
+      "4575023383074588674",
+      "18445613758339358720",
+      "4565978834780094464",
+      "4574986034034591744",
+      "4574988198698108928",
+      "18444483443036258304",
+      "18446735243120476160",
+      "16138640434093096960",
+      "10304235947418976256",
+      "14987979559754006528",
+      "16140901063554498560",
+      "16710597586702041088",
+      "18430937459985481728",
+      "4412891649005537280",
+      "4403954835674843136",
+      "18446734740779175968",
+      "18446734740745621536",
+      "18445608840872333344",
+      "4421898831215151104",
+      "4403866840522246144",
+      "4403866840522246144",
+      "4421846020298328064",
+      "4429809355263574016",
+      "9223319053258001728",
+      "18446620445676996865",
+      "18446691090104388865",
+      "18446735170243412160",
+      "18446735170243412160",
+      "18446735170243412160",
+      "9155694415284350241",
+      "9160074869613079841",
+      "18446735225837846528",
+      "17830719839602410255",
+      "18446735224256593920",
+      "18446735224248205312",
+      "18446744021966520320",
+      "4557423166329723004",
+      "4557430862927894648",
+      "4557424227187039838",
+      "4557424227187039838",
+      "18446726374149332992",
+      "18446726374149332992",
+      "4557430806741255244",
+      "18446726374149332992",
+      "18446743966335377408",
+      "4557430772513642565",
+      "4557430772582318157"
+    ],
+    "frame_times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "scores": {},
+    "segments": []
+  },
+  "audio_rms_db": [
+    -58.6,
+    -20.3,
+    -21.0,
+    -22.7,
+    -21.6,
+    -31.0,
+    -55.6,
+    -44.8,
+    -46.8,
+    -60.0,
+    -56.0,
+    -54.5,
+    -66.9,
+    -61.8,
+    -56.9,
+    -69.1,
+    -62.3,
+    -59.2,
+    -100.0,
+    -16.4,
+    -15.7,
+    -19.1,
+    -25.1,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -15.8,
+    -18.3,
+    -14.9,
+    -23.1,
+    -100.0,
+    -100.0,
+    -100.0,
+    -20.4,
+    -20.2,
+    -21.2,
+    -25.9,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0
+  ],
+  "segments": [
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "confidence": 0.678,
+      "peak_confidence": 0.678,
+      "peak_time": 2.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "22810da3-12f7-45d7-b825-3bfed4183bc6/changed_000/keyframes/00002.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.015,
+        "smoking_drugs": 0.01,
+        "weapon": 0.017,
+        "nudity": 0.045,
+        "safe": 0.911
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.02) and detector peak 0.68 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "revalidated": true,
+      "segment_id": "SEG-0001",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.401,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.68 x 1.03 x 1.00 = 1.40"
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "confidence": 0.481,
+      "peak_confidence": 0.481,
+      "peak_time": 0.0,
+      "n_hits": 1,
+      "category": "smoking_drugs",
+      "source": "vision",
+      "detector": "YOLO26s cigarette + MobileNet LR",
+      "keyframe": "22810da3-12f7-45d7-b825-3bfed4183bc6/changed_001/keyframes/00000.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.016,
+        "smoking_drugs": 0.019,
+        "weapon": 0.008,
+        "nudity": 0.038,
+        "safe": 0.917
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', smoking_drugs share 0.02) and detector peak 0.48 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "revalidated": true,
+      "segment_id": "SEG-0002",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.994,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.48 x 1.03 x 1.00 = 0.99"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "confidence": 0.624,
+      "peak_confidence": 0.624,
+      "peak_time": 4.0,
+      "n_hits": 1,
+      "category": "smoking_drugs",
+      "source": "vision",
+      "detector": "YOLO26s cigarette + MobileNet LR",
+      "keyframe": "22810da3-12f7-45d7-b825-3bfed4183bc6/changed_001/keyframes/00004.000.jpg",
+      "clip_context": {
+        "gore": 0.004,
+        "violence": 0.022,
+        "smoking_drugs": 0.108,
+        "weapon": 0.044,
+        "nudity": 0.081,
+        "safe": 0.741
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP disagrees (smoking_drugs share 0.13, top label 'a frame from an animated cartoon')",
+        "by": "rules"
+      },
+      "revalidated": true,
+      "segment_id": "SEG-0003",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 1.29,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.62 x 1.03 x 1.00 = 1.29"
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "confidence": 0.468,
+      "peak_confidence": 0.468,
+      "peak_time": 5.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "22810da3-12f7-45d7-b825-3bfed4183bc6/changed_001/keyframes/00005.000.jpg",
+      "clip_context": {
+        "gore": 0.004,
+        "violence": 0.024,
+        "smoking_drugs": 0.075,
+        "weapon": 0.059,
+        "nudity": 0.125,
+        "safe": 0.713
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP disagrees (weapon share 0.08, top label 'a frame from an animated cartoon')",
+        "by": "rules"
+      },
+      "revalidated": true,
+      "segment_id": "SEG-0004",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.967,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.47 x 1.03 x 1.00 = 0.97"
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "confidence": 0.629,
+      "peak_confidence": 0.629,
+      "peak_time": 39.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00039.000.jpg",
+      "clip_context": {
+        "gore": 0.0,
+        "violence": 0.001,
+        "smoking_drugs": 0.0,
+        "weapon": 0.0,
+        "nudity": 0.0,
+        "safe": 0.998
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 38.0,
+      "scene_end": 43.88,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.00) and detector peak 0.63 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0005",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.63 x 1.03 x 1.00 = 1.30",
+      "carried_from": "SEG-0014",
+      "severity_score": 1.3
+    },
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 20.45,
+      "end": 21.11,
+      "confidence": 0.99,
+      "word": "idiot,",
+      "term": "idiot",
+      "language": "en",
+      "context": "Stop acting like an idiot, use stupid jerk.",
+      "segment_index": 3,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insult",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0006",
+      "duration": 0.66,
+      "weight": 1.0,
+      "duration_factor": 1.022,
+      "frequency_factor": 1.75,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.99 x 1.02 x 1.75 = 1.77",
+      "carried_from": "SEG-0015",
+      "severity_score": 1.771
+    },
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 21.35,
+      "end": 21.99,
+      "confidence": 0.99,
+      "word": "stupid",
+      "term": "stupid",
+      "language": "en",
+      "context": "Stop acting like an idiot, use stupid jerk.",
+      "segment_index": 3,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insult",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0007",
+      "duration": 0.64,
+      "weight": 1.0,
+      "duration_factor": 1.021,
+      "frequency_factor": 1.75,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.99 x 1.02 x 1.75 = 1.77",
+      "carried_from": "SEG-0016",
+      "severity_score": 1.769
+    },
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 21.69,
+      "end": 22.39,
+      "confidence": 0.99,
+      "word": "jerk.",
+      "term": "jerk",
+      "language": "en",
+      "context": "Stop acting like an idiot, use stupid jerk.",
+      "segment_index": 3,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Insult",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0008",
+      "duration": 0.7,
+      "weight": 1.0,
+      "duration_factor": 1.023,
+      "frequency_factor": 1.75,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.99 x 1.02 x 1.75 = 1.77",
+      "carried_from": "SEG-0017",
+      "severity_score": 1.773
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "confidence": 0.447,
+      "peak_confidence": 0.447,
+      "peak_time": 3.0,
+      "n_hits": 1,
+      "category": "smoking_drugs",
+      "source": "vision",
+      "detector": "YOLO26s cigarette + MobileNet LR",
+      "keyframe": "22810da3-12f7-45d7-b825-3bfed4183bc6/changed_002/keyframes/00003.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.012,
+        "smoking_drugs": 0.011,
+        "weapon": 0.012,
+        "nudity": 0.058,
+        "safe": 0.907
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', smoking_drugs share 0.01) and detector peak 0.45 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "revalidated": true,
+      "segment_id": "SEG-0009",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.924,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.45 x 1.03 x 1.00 = 0.92"
+    },
+    {
+      "start": 39.0,
+      "end": 40.0,
+      "confidence": 0.4,
+      "peak_confidence": 0.4,
+      "peak_time": 3.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "22810da3-12f7-45d7-b825-3bfed4183bc6/changed_004/keyframes/00003.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.005,
+        "smoking_drugs": 0.005,
+        "weapon": 0.009,
+        "nudity": 0.013,
+        "safe": 0.967
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.01) and detector peak 0.40 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "revalidated": true,
+      "segment_id": "SEG-0010",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "severity_score": 0.827,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.40 x 1.03 x 1.00 = 0.83"
+    },
+    {
+      "category": "mild_abuse",
+      "source": "audio",
+      "detector": "lexicon",
+      "start": 43.31,
+      "end": 44.09,
+      "confidence": 0.8,
+      "word": "lusu,",
+      "term": "loosu",
+      "language": "ta-Latn",
+      "context": "Dei lusu, po dhanay, what are you doing here?",
+      "segment_index": 7,
+      "n_hits": 1,
+      "status": "verified",
+      "verifier": {
+        "verdict": "confirmed",
+        "reason": "Tamil insult word",
+        "by": "groq:openai/gpt-oss-120b"
+      },
+      "segment_id": "SEG-0011",
+      "duration": 0.78,
+      "weight": 1.0,
+      "duration_factor": 1.026,
+      "frequency_factor": 1.75,
+      "action": "mute",
+      "severity_formula": "1.0 x 0.80 x 1.03 x 1.75 = 1.44",
+      "carried_from": "SEG-0027",
+      "severity_score": 1.436
+    },
+    {
+      "start": 45.0,
+      "end": 46.0,
+      "confidence": 0.457,
+      "peak_confidence": 0.457,
+      "peak_time": 65.0,
+      "n_hits": 1,
+      "category": "weapon",
+      "source": "vision",
+      "detector": "YOLO11n weapons",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00065.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.008,
+        "smoking_drugs": 0.004,
+        "weapon": 0.006,
+        "nudity": 0.006,
+        "safe": 0.975
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 63.84,
+      "scene_end": 66.64,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', weapon share 0.01) and detector peak 0.46 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0012",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.46 x 1.03 x 1.00 = 0.94",
+      "carried_from": "SEG-0028",
+      "severity_score": 0.944
+    },
+    {
+      "start": 55.0,
+      "end": 56.0,
+      "confidence": 0.469,
+      "peak_confidence": 0.469,
+      "peak_time": 75.0,
+      "n_hits": 1,
+      "category": "smoking_drugs",
+      "source": "vision",
+      "detector": "YOLO26s cigarette + MobileNet LR",
+      "keyframe": "782034e9-76b7-45e9-aea0-ac08248042ea/keyframes/00075.000.jpg",
+      "clip_context": {
+        "gore": 0.001,
+        "violence": 0.004,
+        "smoking_drugs": 0.017,
+        "weapon": 0.011,
+        "nudity": 0.015,
+        "safe": 0.953
+      },
+      "clip_top_label": "a frame from an animated cartoon",
+      "scene_start": 73.96,
+      "scene_end": 75.32,
+      "status": "dismissed",
+      "verifier": {
+        "verdict": "dismissed",
+        "reason": "CLIP pre-filter: scene looks safe ('a frame from an animated cartoon', smoking_drugs share 0.02) and detector peak 0.47 < 0.8",
+        "by": "clip pre-filter"
+      },
+      "segment_id": "SEG-0013",
+      "duration": 1.0,
+      "weight": 2.0,
+      "duration_factor": 1.033,
+      "frequency_factor": 1.0,
+      "action": "blur",
+      "severity_formula": "2.0 x 0.47 x 1.03 x 1.00 = 0.97",
+      "carried_from": "SEG-0029",
+      "severity_score": 0.969
+    }
+  ],
+  "recommendation": {
+    "certificate": "UA",
+    "total_severity": 6.75,
+    "severity_per_10min": 6.75,
+    "category_counts": {
+      "mild_abuse": 4
+    },
+    "reasons": [
+      "total severity 6.7 per 10 min (>= 4.0)"
+    ],
+    "cut_list": [],
+    "cuts_for_UA": [],
+    "rules": {
+      "cuts_required_segment": 12.0,
+      "adult_only_categories": [
+        "nudity",
+        "gore"
+      ],
+      "adult_total_per10min": 25.0,
+      "ua_total_per10min": 4.0,
+      "adult_strong_abuse_count": 6
+    }
+  },
+  "use_llm": true,
+  "lite": false,
+  "revalidation": {
+    "original_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+    "changed_ranges": [
+      [
+        7,
+        12
+      ],
+      [
+        12,
+        18
+      ],
+      [
+        24,
+        29
+      ],
+      [
+        30,
+        35
+      ],
+      [
+        36,
+        41
+      ]
+    ],
+    "changed_seconds": 26.0,
+    "new_duration": 58.0,
+    "old_duration": 78.0,
+    "reanalysed_fraction": 0.448,
+    "removed_segments": [
+      "SEG-0002",
+      "SEG-0003",
+      "SEG-0006",
+      "SEG-0007",
+      "SEG-0008",
+      "SEG-0010",
+      "SEG-0011",
+      "SEG-0012",
+      "SEG-0013",
+      "SEG-0018",
+      "SEG-0019",
+      "SEG-0020",
+      "SEG-0022",
+      "SEG-0023",
+      "SEG-0025"
+    ],
+    "carried_segments": 7,
+    "new_flags": 6,
+    "previous_certificate": "A"
+  },
+  "report_md": "### Verdict  \n**Rating: UA** – The film contains mild verbal abuse that pushes the overall severity above the threshold for a U rating. The language is limited to a few isolated profanities, which are muted in the recommended edit, keeping the content suitable for viewers aged 12 and above with parental guidance.\n\n### Key findings  \n- **00:00:20.4‑00:00:21.1** – Mild abuse (“i****,”) – severity 1.771  \n- **00:00:21.4‑00:00:22.0** – Mild abuse (“s****d”) – severity 1.769  \n- **00:00:21.7‑00:00:22.4** – Mild abuse (“j***.”) – severity 1.773  \n- **00:00:43.3‑00:00:44.1** – Mild abuse (“l***,”) – severity 1.436  \n\n### Cut list / edits  \n- **None** – All flagged segments are to be muted rather than cut.\n\n### Advice for producer  \n- Replace or soften the profane words with milder alternatives to lower the overall severity score; this could allow a U rating.  \n- Keep profanity limited to a single instance and ensure any remaining mild abuse is brief and context‑appropriate.\n\n### Kids‑Safe mode  \n- The following words will be **muted** in the Kids‑Safe version: “i****,” “s****d,” “j***.”, and “l***,”. No visual blurring is required.",
+  "written_by": "groq:openai/gpt-oss-120b",
+  "manifest": {
+    "schema": "kids-safe-manifest/v1",
+    "movie_id": "22810da3-12f7-45d7-b825-3bfed4183bc6",
+    "title": "Reel A",
+    "version": 2,
+    "duration": 58.0,
+    "certificate": "UA",
+    "generated_at": "2026-12-03T22:43:44+00:00",
+    "actions": [
+      {
+        "start": 20.45,
+        "end": 21.11,
+        "action": "mute",
+        "categories": [
+          "mild_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0006"
+        ],
+        "severity": 1.771
+      },
+      {
+        "start": 21.35,
+        "end": 22.39,
+        "action": "mute",
+        "categories": [
+          "mild_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0007",
+          "SEG-0008"
+        ],
+        "severity": 1.773
+      },
+      {
+        "start": 43.31,
+        "end": 44.09,
+        "action": "mute",
+        "categories": [
+          "mild_abuse"
+        ],
+        "segment_ids": [
+          "SEG-0011"
+        ],
+        "severity": 1.436
+      }
+    ],
+    "summary": {
+      "mute": 3,
+      "blur": 0,
+      "skip": 0
+    }
+  },
+  "timings": {
+    "total": 20.78
+  },
+  "processing_sec_per_hour": 1289.8,
+  "certificate": {
+    "id": "ACB-20261203-7085547C",
+    "rating": "UA",
+    "signature": "9b3e0104447e9f648c066bd5e5507984669b8e8d05c9a133f2ea00d7ea0a653c",
+    "pdf": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\outputs\\22810da3-12f7-45d7-b825-3bfed4183bc6\\ACB-20261203-7085547C.pdf",
+    "location": "E:\\Excercise\\AI-Powered Auto Censor Screening & Kids-Safe\\storage\\certificates\\ACB-20261203-7085547C.pdf",
+    "issued_by": "Censor Officer (demo)"
+  }
+}

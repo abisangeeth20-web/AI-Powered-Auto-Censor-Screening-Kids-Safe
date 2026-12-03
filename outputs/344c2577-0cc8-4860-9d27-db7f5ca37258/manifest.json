@@ -1,0 +1,15 @@
+{
+  "schema": "kids-safe-manifest/v1",
+  "movie_id": "344c2577-0cc8-4860-9d27-db7f5ca37258",
+  "title": "Reel U",
+  "version": 1,
+  "duration": 45.0,
+  "certificate": "U",
+  "generated_at": "2026-12-03T22:31:23+00:00",
+  "actions": [],
+  "summary": {
+    "mute": 0,
+    "blur": 0,
+    "skip": 0
+  }
+}

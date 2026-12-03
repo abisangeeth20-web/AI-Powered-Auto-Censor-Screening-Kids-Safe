@@ -1,0 +1,15 @@
+{
+  "deployed_model": "tfidf_logreg",
+  "light_model": "tfidf_logreg",
+  "threshold": 0.41,
+  "hybrid_threshold": 0.41,
+  "hybrid_thresholds": {
+    "tfidf_logreg": 0.41
+  },
+  "selection": "highest validation F1 among trained models",
+  "languages": [
+    "en",
+    "hi",
+    "ta (Tamil script + Tanglish)"
+  ]
+}

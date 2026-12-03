@@ -1,0 +1,9 @@
+{
+  "name": "big_buck_bunny_3min",
+  "file": "big_buck_bunny_3min.mp4",
+  "expected_certificate": "U",
+  "note": "Animated comedy, no dialogue, slapstick only",
+  "audio_events": [],
+  "visual_events": [],
+  "human_rating_only": true
+}

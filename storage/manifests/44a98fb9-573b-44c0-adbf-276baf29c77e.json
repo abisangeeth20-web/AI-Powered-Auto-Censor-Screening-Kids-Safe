@@ -1,0 +1,90 @@
+{
+  "schema": "kids-safe-manifest/v1",
+  "movie_id": "44a98fb9-573b-44c0-adbf-276baf29c77e",
+  "title": "Reel Ua",
+  "version": 1,
+  "duration": 55.0,
+  "certificate": "UA",
+  "generated_at": "2026-12-03T22:32:03+00:00",
+  "actions": [
+    {
+      "start": 10.46,
+      "end": 11.12,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0004"
+      ],
+      "severity": 1.887
+    },
+    {
+      "start": 11.76,
+      "end": 12.38,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0005"
+      ],
+      "severity": 1.884
+    },
+    {
+      "start": 15.2,
+      "end": 16.08,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0007"
+      ],
+      "severity": 1.647
+    },
+    {
+      "start": 19.7,
+      "end": 30.3,
+      "action": "blur",
+      "categories": [
+        "violence",
+        "smoking_drugs"
+      ],
+      "segment_ids": [
+        "SEG-0008",
+        "SEG-0009"
+      ],
+      "severity": 3.996
+    },
+    {
+      "start": 35.11,
+      "end": 35.87,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0011"
+      ],
+      "severity": 1.735
+    },
+    {
+      "start": 40.05,
+      "end": 42.15,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0012"
+      ],
+      "severity": 0.884
+    }
+  ],
+  "summary": {
+    "mute": 5,
+    "blur": 1,
+    "skip": 0
+  }
+}

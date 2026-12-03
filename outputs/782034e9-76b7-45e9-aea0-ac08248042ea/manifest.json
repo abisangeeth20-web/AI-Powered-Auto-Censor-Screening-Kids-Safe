@@ -1,0 +1,132 @@
+{
+  "schema": "kids-safe-manifest/v1",
+  "movie_id": "782034e9-76b7-45e9-aea0-ac08248042ea",
+  "title": "Reel A",
+  "version": 1,
+  "duration": 78.0,
+  "certificate": "A",
+  "generated_at": "2026-12-03T22:32:59+00:00",
+  "actions": [
+    {
+      "start": 9.41,
+      "end": 10.51,
+      "action": "mute",
+      "categories": [
+        "strong_abuse",
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0002",
+        "SEG-0003"
+      ],
+      "severity": 8.116
+    },
+    {
+      "start": 17.7,
+      "end": 38.3,
+      "action": "blur",
+      "categories": [
+        "violence",
+        "smoking_drugs",
+        "weapon"
+      ],
+      "segment_ids": [
+        "SEG-0010",
+        "SEG-0011",
+        "SEG-0012",
+        "SEG-0013"
+      ],
+      "severity": 4.925
+    },
+    {
+      "start": 40.45,
+      "end": 41.11,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0015"
+      ],
+      "severity": 2.024
+    },
+    {
+      "start": 41.35,
+      "end": 42.39,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0016",
+        "SEG-0017"
+      ],
+      "severity": 2.026
+    },
+    {
+      "start": 45.54,
+      "end": 46.04,
+      "action": "mute",
+      "categories": [
+        "strong_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0018"
+      ],
+      "severity": 8.125
+    },
+    {
+      "start": 46.9,
+      "end": 47.58,
+      "action": "mute",
+      "categories": [
+        "strong_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0019"
+      ],
+      "severity": 8.173
+    },
+    {
+      "start": 56.96,
+      "end": 58.22,
+      "action": "mute",
+      "categories": [
+        "strong_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0024"
+      ],
+      "severity": 8.178
+    },
+    {
+      "start": 58.28,
+      "end": 59.58,
+      "action": "mute",
+      "categories": [
+        "strong_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0025"
+      ],
+      "severity": 8.188
+    },
+    {
+      "start": 63.31,
+      "end": 64.09,
+      "action": "mute",
+      "categories": [
+        "mild_abuse"
+      ],
+      "segment_ids": [
+        "SEG-0027"
+      ],
+      "severity": 1.642
+    }
+  ],
+  "summary": {
+    "mute": 8,
+    "blur": 1,
+    "skip": 0
+  }
+}
