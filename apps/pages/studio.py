@@ -112,5 +112,5 @@ if src_path is not None:
         k[1].metric("Dismissed by verifier", sum(s["status"] == "dismissed" for s in state["segments"]))
         k[2].metric("Severity / 10 min", rec["severity_per_10min"])
         k[3].metric("Processing (s per hour of movie)", state["processing_sec_per_hour"])
-        st.page_link("apps/pages/review.py", label="Review segments, cut list & certificate →", icon="🧑‍⚖️")
+        st.page_link("apps/pages/review.py", label="Review segments, cut list & certificate →", icon="⚖️")
         st.page_link("apps/pages/player.py", label="Watch in the Kids-Safe player →", icon="📺")

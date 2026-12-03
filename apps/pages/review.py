@@ -10,7 +10,7 @@ from apps.common import (CATEGORY_LABEL, cert_badge, list_analyses, load_analysi
 from src.config import CATEGORIES, SAMPLES_DIR, STORAGE_DIR
 from src.utils import fmt_ts, resolve_output_path
 
-st.title("🧑‍⚖️ Review, cut list & certificate")
+st.title("⚖️ Review, cut list & certificate")
 mid = pick_movie("review_movie")
 if not mid:
     st.stop()

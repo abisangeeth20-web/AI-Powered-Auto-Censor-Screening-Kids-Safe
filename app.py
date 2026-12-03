@@ -25,7 +25,7 @@ pages = {
     "Censor Board": [
         st.Page("apps/pages/home.py", title="How it works", icon="🛡️"),
         st.Page("apps/pages/studio.py", title="Censor Studio (upload & analyse)", icon="🎬"),
-        st.Page("apps/pages/review.py", title="Review, Cuts & Certificate", icon="🧑‍⚖️"),
+        st.Page("apps/pages/review.py", title="Review, Cuts & Certificate", icon="⚖️"),
         st.Page("apps/pages/certificates.py", title="Certificates & Verify", icon="📜"),
     ],
     "Analytics": [
