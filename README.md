@@ -1,4 +1,4 @@
-# AI-Powered Auto Censor Screening & Kids-Safe Streaming Platform
+# 🛡️ CineGuard - AI-Powered Auto Censor Screening & Kids-Safe Streaming Platform
 
 An AI censor board that watches **100 % of a movie with deep-learning models**, lets an **LLM re-check only the
 flagged parts**, scores every segment with **explainable rules**, recommends **U / UA / A / Cuts required**, revalidates
@@ -50,15 +50,16 @@ Full details: [reports/Model_Evaluation_Report.md](reports/Model_Evaluation_Repo
 [reports/EDA_Report.md](reports/EDA_Report.md) · executed notebook:
 [notebooks/Censor_Pipeline_Walkthrough.ipynb](notebooks/Censor_Pipeline_Walkthrough.ipynb)
 
-## Streamlit app (8 pages)
+## Streamlit app - CineGuard (9 pages, OTT-style dark theme)
 
 | Page | What you can do |
 |---|---|
+| Browse (home) | OTT shelf: featured hero, poster rows by rating (U / UA / A / under review), Kids / Teens / Adults profiles that hide unsuitable titles |
 | Overview | backend status (S3/local, RDS/SQLite, Groq/rules), recent screenings, architecture |
-| Censor Studio | upload a movie or pick a sample, choose language / Whisper size / lite mode / LLM, run the full pipeline with live progress |
+| Censor Studio | upload a movie or pick a sample, choose language / Whisper size / lite mode / LLM, run the full pipeline with an animated 7-agent stepper |
 | Review, Cuts & Certificate | AI verdict + LLM report, interactive timeline, approve / dismiss / re-label segments (re-scored by rules, audit-logged), key frames (nudity always blurred), transcript with word table, cut list download, issue certificate PDF, **revalidate a re-edit** |
 | Certificates & Verify | all issued certificates; verify ID + signature + file SHA-256 |
-| Kids-Safe Player | HTML5 player with in-player Kids-Safe toggle and Kids/Teens profile, colour-coded filter timeline, live action log, manifest download |
+| Kids-Safe Player | cinema view with title card, rating, content-advisory chips, mute/blur/skip counts; HTML5 player with in-player Kids-Safe toggle and Kids/Teens profile, colour-coded filter timeline, live action log, manifest download |
 | Dashboard | KPIs, certificate mix, categories, severity per movie, verifier outcomes, full audit log |
 | Insights | findings computed live from the screenings + model metrics, and recommendations for boards, producers and OTT platforms |
 | Model Performance | every spec metric with tables, ROC / confusion matrices, WER and system metrics |

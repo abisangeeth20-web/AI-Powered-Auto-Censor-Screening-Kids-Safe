@@ -3,10 +3,28 @@ from pathlib import Path
 
 import streamlit as st
 
-from apps.common import cert_badge, is_cloud, list_analyses, playable_copy
+from apps.catalog import advisory, poster_path
+from apps.common import is_cloud, list_analyses, playable_copy
+from apps.theme import badge, chips, topbar
 from src.config import GROQ_API_KEY, SAMPLES_DIR, STORAGE_DIR
 
-st.title("🎬 Censor Studio - upload & screen a movie")
+topbar("Censor Studio · upload a film and watch the AI censor board screen it")
+st.title("🎬 Censor Studio")
+
+STEPS = [("preprocess", "🎞️", "Preprocess", "FFmpeg · scenes"), ("audio_agent", "🎧", "Audio Agent", "Whisper + toxicity"),
+         ("vision_agent", "👁️", "Vision Agent", "DL frame models"), ("collect_flags", "🚩", "Collect flags", "shared state"),
+         ("context_verifier", "🧠", "Context Verifier", "Groq LLM / VLM"), ("scoring", "⚖️", "Scoring Agent", "explainable rules"),
+         ("certification_agent", "📜", "Certification", "LLM report")]
+
+
+def stepper_html(status: dict, notes: dict) -> str:
+    cells = []
+    for key, ic, name, sub in STEPS:
+        st_ = status.get(key, "wait")
+        label = {"wait": sub, "run": notes.get(key, "running..."), "done": "✓ done"}[st_]
+        cells.append(f"<div class='cg-step {st_}'><div class='ic'>{ic}</div><div class='nm'>{name}</div>"
+                     f"<div class='st'>{label}</div></div>")
+    return "<div class='cg-steps'>" + "".join(cells) + "</div>"
 cloud = is_cloud()
 MAX_MB = 60 if cloud else 2000
 
@@ -30,6 +48,12 @@ with c2:
     st.caption("Samples: Blender open movies (CC BY) and synthetic test reels with ground truth "
                "(TTS dialogue + RLVS test-split fight footage).")
 
+st.markdown("<div class='cg-row-title'>The AI censor board</div><div class='cg-row-sub'>Seven LangChain agents "
+            "screen every word and every frame - watch them light up while your film is processed</div>",
+            unsafe_allow_html=True)
+idle = st.empty()
+idle.markdown(stepper_html({}, {}), unsafe_allow_html=True)
+
 src_path = None
 if up is not None:
     if up.size > MAX_MB * 1024 * 1024:
@@ -48,26 +72,41 @@ if src_path is not None:
     if st.button("🚀 Run AI screening", type="primary"):
         from src.agents.orchestrator import analyse_movie
 
-        steps = {"preprocess": "Preprocessing - FFmpeg audio, scenes", "audio_agent": "Audio Agent - Whisper + toxicity",
-                 "vision_agent": "Vision Agent - frames through DL models", "collect_flags": "Collecting flags",
-                 "context_verifier": "Context Verifier - LLM re-checks flagged parts",
-                 "scoring": "Scoring Agent - rule-based severity", "certification_agent": "Certification Agent - report"}
-        with st.status("Screening...", expanded=True) as status:
-            ph = st.empty()
+        order = [k for k, *_ in STEPS]
+        status_map, notes = {}, {}
+        idle.empty()
+        ph = st.empty()
+        ph.markdown(stepper_html(status_map, notes), unsafe_allow_html=True)
 
-            def progress(step, t):
-                ph.write(f"**{steps.get(step, step)}**" + (f" - {t:.0f}s processed" if t else ""))
+        def progress(step, t):
+            if step not in order:
+                return
+            idx = order.index(step)
+            for k in order[:idx]:
+                if not (step == "vision_agent" and k == "audio_agent" and status_map.get(k) == "run"):
+                    status_map[k] = "done"
+            status_map[step] = "run"
+            if t is not None:
+                notes[step] = f"{t:.0f}s of film screened"
+            ph.markdown(stepper_html(status_map, notes), unsafe_allow_html=True)
 
-            t0 = time.time()
+        t0 = time.time()
+        with st.spinner("The AI censor board is screening every word and every frame..."):
             state = analyse_movie(src_path, title or Path(src_path).stem, None if language == "auto-detect" else language,
                                   lite=lite, use_llm=use_llm, whisper_size=whisper, progress=progress)
-            status.update(label=f"Done in {time.time() - t0:.0f}s", state="complete")
+        ph.markdown(stepper_html({k: "done" for k in order}, notes), unsafe_allow_html=True)
+        st.success(f"Screening finished in {time.time() - t0:.0f}s")
         list_analyses.clear()
         playable_copy(state)
         st.session_state["current_movie"] = state["movie"]["id"]
         rec = state["recommendation"]
-        st.markdown(cert_badge(rec["certificate"], "AI recommendation"), unsafe_allow_html=True)
-        st.write("; ".join(rec["reasons"]))
+        poster_path(state)
+        st.markdown(f"""<div class="cg-panel"><div class="cg-eyebrow">AI recommendation</div>
+<div style="display:flex;gap:14px;align-items:center;margin:8px 0">{badge(rec['certificate'], '1.6rem')}
+<span style="font-size:1.4rem;font-weight:800;color:#fff">{title or Path(src_path).stem}</span></div>
+<div>{chips(advisory(state), safe_note=True)}</div>
+<div class="cg-syn" style="font-size:.95rem">{'; '.join(rec['reasons'])}</div></div>""", unsafe_allow_html=True)
+        st.write("")
         k = st.columns(4)
         k[0].metric("Flagged segments", len(state["segments"]))
         k[1].metric("Dismissed by verifier", sum(s["status"] == "dismissed" for s in state["segments"]))

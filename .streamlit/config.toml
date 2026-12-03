@@ -3,5 +3,8 @@ enableStaticServing = true
 maxUploadSize = 2000
 
 [theme]
-base = "light"
-primaryColor = "#6b63c4"
+base = "dark"
+primaryColor = "#7c5cff"
+backgroundColor = "#07070d"
+secondaryBackgroundColor = "#12121c"
+textColor = "#ececf4"

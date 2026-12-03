@@ -13,23 +13,23 @@ from __future__ import annotations
 import json
 
 TEMPLATE = r"""
-<div id="wrap" style="font-family:system-ui,Segoe UI,sans-serif;color:#eee;background:#111;padding:10px;border-radius:12px">
+<div id="wrap" style="font-family:system-ui,Segoe UI,sans-serif;color:#eee;background:linear-gradient(180deg,#14141f,#0b0b12);padding:14px;border-radius:18px;border:1px solid #26263c">
   <div style="display:flex;gap:12px;align-items:center;margin-bottom:8px;flex-wrap:wrap">
     <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-weight:600">
       <span>Kids-Safe</span>
-      <span id="sw" style="width:48px;height:26px;border-radius:13px;background:#1b8a3a;position:relative;display:inline-block;transition:.2s">
+      <span id="sw" style="width:48px;height:26px;border-radius:13px;background:#7c5cff;position:relative;display:inline-block;transition:.2s">
         <span id="knob" style="position:absolute;top:3px;left:25px;width:20px;height:20px;border-radius:50%;background:white;transition:.2s"></span>
       </span>
       <span id="swtxt">ON</span>
     </label>
     <select id="profile" style="background:#222;color:#eee;border:1px solid #444;border-radius:6px;padding:3px 6px">
-      <option value="kids">Kids profile (U) - filter everything</option>
-      <option value="teens">Teens profile (UA) - only strong content</option>
+      <option value="kids" __KSEL__>Kids profile (U) - filter everything</option>
+      <option value="teens" __TSEL__>Teens profile (UA) - only strong content</option>
     </select>
     <span id="badge" style="margin-left:auto;padding:3px 10px;border-radius:10px;background:#333;font-size:13px">ready</span>
   </div>
   <div style="position:relative">
-    <video id="v" src="__SRC__" controls preload="metadata" style="width:100%;max-height:__H__px;background:black;border-radius:8px;transition:filter .15s"></video>
+    <video id="v" src="__SRC__" poster="__POSTER__" controls preload="metadata" style="width:100%;max-height:__H__px;background:black;border-radius:12px;transition:filter .15s;box-shadow:0 20px 60px rgba(0,0,0,.6)"></video>
     <div id="overlay" style="display:none;position:absolute;top:10px;left:10px;background:rgba(0,0,0,.65);padding:4px 10px;border-radius:8px;font-size:13px"></div>
   </div>
   <div id="bar" style="position:relative;height:14px;background:#2a2a2a;border-radius:7px;margin-top:8px;overflow:hidden;cursor:pointer"></div>
@@ -43,7 +43,7 @@ TEMPLATE = r"""
 const M = __MANIFEST__;
 const v = document.getElementById('v'), badge = document.getElementById('badge'), ov = document.getElementById('overlay');
 const TEEN = new Set(['strong_abuse','nudity','gore','violence']);
-let on = true, profile = 'kids', userMuted = false, applied = {mute:false, blur:false};
+let on = __ON__, profile = '__PROFILE__', userMuted = false, applied = {mute:false, blur:false};
 const COLORS = {mute:'#e6b800', blur:'#ff7f0e', skip:'#d62728'};
 function active(a){ return profile === 'kids' || a.categories.some(c => TEEN.has(c)); }
 function drawBar(){
@@ -60,7 +60,7 @@ function drawBar(){
 }
 function log(msg){ const l=document.getElementById('log'); l.innerHTML = `<div>${new Date().toLocaleTimeString()} - ${msg}</div>` + l.innerHTML; }
 function setSwitch(){
-  document.getElementById('sw').style.background = on ? '#1b8a3a' : '#666';
+  document.getElementById('sw').style.background = on ? '#7c5cff' : '#555';
   document.getElementById('knob').style.left = on ? '25px' : '3px';
   document.getElementById('swtxt').textContent = on ? 'ON' : 'OFF';
   if(!on){ v.style.filter=''; if(applied.mute){ v.muted = userMuted; } applied={mute:false,blur:false}; ov.style.display='none'; badge.textContent='Kids-Safe off - original movie'; badge.style.background='#444'; }
@@ -98,6 +98,10 @@ setSwitch(); requestAnimationFrame(tick);
 """
 
 
-def player_html(video_url: str, manifest: dict, max_height: int = 420) -> str:
+def player_html(video_url: str, manifest: dict, max_height: int = 420, profile: str = "kids", on: bool = True,
+                poster_url: str = "") -> str:
+    profile = "teens" if profile == "teens" else "kids"
     return (TEMPLATE.replace("__SRC__", video_url).replace("__H__", str(max_height))
-            .replace("__MANIFEST__", json.dumps(manifest)))
+            .replace("__MANIFEST__", json.dumps(manifest)).replace("__POSTER__", poster_url).replace("__ON__", "true" if on else "false")
+            .replace("__PROFILE__", profile).replace("__KSEL__", "selected" if profile == "kids" else "")
+            .replace("__TSEL__", "selected" if profile == "teens" else ""))

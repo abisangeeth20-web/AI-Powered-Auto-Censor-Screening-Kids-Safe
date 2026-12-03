@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-PAGES = ["home", "studio", "review", "player", "dashboard", "insights", "models", "certificates"]
+PAGES = ["browse", "home", "studio", "review", "player", "dashboard", "insights", "models", "certificates"]
 
 
 def test_pages_render():
