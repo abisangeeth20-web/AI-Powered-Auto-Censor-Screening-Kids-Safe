@@ -43,7 +43,7 @@ with left:
     if url is None:
         st.error("The video file for this title is not available on this server.")
     else:
-        poster = f"/app/static/posters/{mid}.jpg" if item["poster"] else ""
+        poster = f"app/static/posters/{mid}.jpg" if item["poster"] else ""
         components.html(player_html(url, manifest, max_height=500, profile=profile, on=profile != "adults",
                                     poster_url=poster), height=650)
 with right:

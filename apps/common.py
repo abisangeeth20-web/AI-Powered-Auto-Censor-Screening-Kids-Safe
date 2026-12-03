@@ -133,7 +133,7 @@ def playable_copy(state: dict) -> str | None:
         else:
             subprocess.run([ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(src), "-c:v", "libx264", "-preset",
                             "veryfast", "-crf", "26", "-c:a", "aac", str(target)], check=True)
-    return f"/app/static/videos/{mid}.mp4"
+    return f"app/static/videos/{mid}.mp4"   # relative: works locally and under /~/+/ on Streamlit Cloud
 
 
 def backend_status() -> dict:
