@@ -7,3 +7,4 @@
 *.jpg binary
 *.db binary
 *.npz binary
+*.ipynb linguist-documentation
