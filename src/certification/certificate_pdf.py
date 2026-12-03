@@ -19,9 +19,10 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
 from reportlab.pdfgen import canvas
 
+from src.config import _secret
 from src.utils import fmt_ts
 
-CERT_SECRET = os.getenv("CERT_SECRET", "dev-secret-change-me").encode()
+CERT_SECRET = (_secret("CERT_SECRET") or "dev-secret-change-me").encode()
 RATING_COLORS = {"U": "#1b8a3a", "UA": "#d48a00", "A": "#c0262d"}
 RATING_TEXT = {"U": "Unrestricted public exhibition", "UA": "Parental guidance for children below 12/13/16",
                "A": "Restricted to adults (18+)"}
